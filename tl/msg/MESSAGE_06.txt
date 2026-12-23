@@ -1,0 +1,270 @@
+@6000
+Which scenario?
+
+@6001
+Choose the daimyo you will play.
+
+@6002
+Start with 0 players?
+
+@6003
+Please insert a new disc in Drive 1.
+
+@6004
+Formatting the disc.
+
+@6005
+Formatting the disc failed.
+
+@6006
+Creating the save data.
+
+@6007
+The save disc has been created.
+
+@6008
+Create a save disc.
+
+@6009
+Game Level\n Message Speed\n Mouse Speed\n Other Clans' Battles\n Music\n Sound Effects\n Volume
+
+@6010
+Is everything all right?
+
+@6011
+None / Demo Play
+
+@6012
+Please choose {021a}\n  daimyo (now 0/8)
+
+@6013
+In %d, %s, {020164} ended a life full of turmoil.
+
+@6014
+In %d, %s, {020164} left this world without achieving the unification of the land...
+
+@6015
+In %d, %s, {020164} lost the castle and went into the wilds.
+
+@6016
+He was %d years old.
+
+@6017
+Whom will you name as heir?
+
+@6018
+{020364} seems dissatisfied.
+
+@6019
+{020264} succeeded {020164} and became a daimyo.
+
+@6020
+The {020165} clan has fallen.
+
+@6021
+Try to unify the land once more?
+
+@6022
+In %u, %s, the age of gekokujō came to an end...
+
+@6023
+We hold no special policy and will deal with matters as they arise.
+
+@6024
+Leave everything to me.
+
+@6024.1
+Entrust it all to me.
+
+@6025
+...Leave it all to me...
+
+@6025.1
+Have no worry. Leave it all to this {C1}.
+
+@6025.2
+I have my own thoughts, so leave everything to me.
+
+@6025.3
+I will surely meet your expectations. Please leave everything to me.
+
+@6025.4
+Trusting my ability, leave all matters to me here.
+
+@6026
+Our army will focus on domestic development in {021a} to improve our finances.
+
+@6027
+Our army will push ahead with domestic development across our territory.
+
+@6028
+...Developing the area below {021a}... is that so?...
+
+@6028.1
+I think developing {021a} would be good. What say you, {C4}?
+
+@6028.2
+I would like to build up the realm around {021a}.
+
+@6028.3
+For steady corps income, let us develop {021a}.
+
+@6028.4
+The land below {021a} is very rich. Please allow development there.
+
+@6029
+Development...\nIs that so?...
+
+@6029.1
+I think developing one of our castles would be good. What say you, {C4}?
+
+@6029.2
+I would like to build up the realm somewhere in the corps' domain.
+
+@6029.3
+For steady corps income, let us pursue domestic development.
+
+@6029.4
+I have a base in mind. Please allow development.
+
+@6030
+We intend to build up our military in {021a}.
+
+@6031
+To prepare against enemies nearby, we make military strengthening our army's policy.
+
+@6032
+...Building up arms in {021a}... is that so?...
+
+@6032.1
+Our present strength is lacking. Let us build up the military around {021a}.
+
+@6032.2
+To gather strength, please allow a military build-up centred on {021a}.
+
+@6032.3
+I would like to build up the military with {021a} as our base.
+
+@6033
+Building up arms...\nIs that so?...
+
+@6033.1
+Our present strength is lacking. We intend to build up our whole army.
+
+@6033.2
+To gather strength, please allow a military build-up.
+
+@6033.3
+I would like a military build-up without tying it to one base.
+
+@6034
+Our corps will defend against the mighty enemy toward {021a}.
+
+@6035
+Considering our surroundings, our army will hold a pure defence in every castle.
+
+@6036
+...Total defence against {021a}... is that so?...
+
+@6036.1
+I think we should harden our defences against attack from {021a}.
+
+@6036.2
+The enemy toward {021a} is strong, so we have no choice but to defend.
+
+@6036.3
+To be fully ready against {021a}, let us strengthen our defences.
+
+@6037
+Total defence...\nIs that so?...
+
+@6037.1
+I would like us to defend, so we can hold against attack from anywhere.
+
+@6037.2
+To prepare against enemies on every side, I think the whole army should defend.
+
+@6037.3
+To hold what we have whatever happens, let us defend.
+
+@6038
+We will focus on training the talent needed to govern our growing lands.
+
+@6039
+...Training talent... is that so?...
+
+@6039.1
+To build a body of retainers to support our clan, let us train talent.
+
+@6039.2
+To build a fine body of retainers, please let me focus on training talent.
+
+@6039.3
+Nation-building begins with people-building. I wish to train talent.
+
+@6039.4
+I would like to educate the retainers so they can serve better.
+
+@6040
+Our army will make an all-out attack on {021a}.
+
+@6041
+We will take castles one after another, starting with those we can seize.
+
+@6042
+...Conquering {021a}... is that so?...
+
+@6042.1
+{C4}, the time to take {021a} has come! Give the order!
+
+@6042.2
+The chance has come! Give the order to attack {021a}!
+
+@6042.3
+Preparations to attack {021a} are perfect. Please allow us to march.
+
+@6042.4
+There is no hesitation now. This is the chance to take {021a}!
+
+@6043
+Attack...\nIs that so?...
+
+@6043.1
+{C4}, our corps is fully ready! Allow us to strike out!
+
+@6043.2
+Nothing stands in our way. I would like to go on the offensive.
+
+@6043.3
+We are fully ready to attack any enemy castle. Please allow us to march.
+
+@6043.4
+There is no hesitation now. This is the perfect chance to go on the offensive!
+
+@6044
+My lord, the order to attack {021a} has been given. Will you come along?
+
+@6045
+The time to attack {021a} seems to have come. Now, march!
+
+@6046
+{021a} has been attacked! Send reinforcements!
+
+@6047
+Troops of the {020365} clan are at {021a}?! Insolent... March out!
+
+@6048
+My lord, {021a} has been attacked. What should our army do?
+
+@6049
+It would be a disaster if {020365} took {021a}. We side with the {020465} clan.
+
+@6050
+We side with the {020365} clan and join the attack on {021a}... March out.
+
+@6051
+The {020365} and {020465} quarrel, is it... Let us watch from the sidelines...
+
+@6052
+We have no need to involve ourselves in this war.
+

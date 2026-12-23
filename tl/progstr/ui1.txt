@@ -1,0 +1,445 @@
+PROG:80016184	-
+PROG:8001618c	-
+PROG:800161ac	Search by which item?
+PROG:800161c8	Please choose.
+PROG:80016228	-
+PROG:8001629c	Choose the range of stats to search.
+PROG:800162c4	Choose the trait rank to search.
+PROG:800162f4	No officers match.
+PROG:8001630c	Choose an officer.
+PROG:80016324	Choose a princess.
+PROG:80016338	-
+PROG:8001635c	-
+PROG:8001637c	-
+PROG:80016398	-
+PROG:800163bc	-
+PROG:800163d8	Choose the first letter of the name.
+PROG:80016400	Choose a search method.
+PROG:80016420	Name   Stat
+PROG:80016474	\nThe Court lets you\ninherit %s
+PROG:80016498	The Court refused to let\nyou inherit the title
+PROG:800164c4	Organise: %s
+PROG:800164d8	-
+PROG:800164e4	-
+PROG:800164f8	-
+PROG:80016504	-
+PROG:80016580	-
+PROG:800165a0	-
+PROG:800165c0	-
+PROG:800165e0	No %s selected
+PROG:800165f8	Ungoverned
+PROG:80016604	Tourney
+PROG:80016610	Conquer
+PROG:8001661c	Train Staff
+PROG:80016628	Defend
+PROG:80016634	Build Army
+PROG:80016640	Develop
+PROG:8001664c	Delegate
+PROG:80016658	Mil./War
+PROG:80016664	Dom./War
+PROG:80016670	Dom./Mil.
+PROG:8001667c	End commands.\nIs that all right?\n 
+PROG:800166a8	This castle belongs to\nno corps
+PROG:800166d0	%s rose to %d (+%d)
+PROG:800166ec	%s rose slightly
+PROG:80016710	Ironclad
+PROG:80016720	Cannon
+PROG:8001672c	Guns
+PROG:80016738	Each
+PROG:80016744	Honnōji Incident (1582)
+PROG:80016764	Anti-Nobunaga Net (1571)
+PROG:80016784	Battle of Okehazama (1560)
+PROG:800167a4	Nobunaga's Birth (1534)
+PROG:800167c4	{@25}OK
+PROG:800167d0	{@23}Movies
+PROG:800167dc	{@30}BGM
+# in-game Config buttons 800167d0-800167e8: "{C0}%s{CF}" into 17-byte slots (0x80040118) -> label <= 10 bytes incl. {@N} (3 bytes) (session 19)
+PROG:800167e8	Other Wars
+PROG:800167f4	Skip{@62}
+PROG:80016800	Ask
+PROG:8001680c	Show{@62}
+PROG:80016818	OFF
+PROG:80016824	Mono
+PROG:80016830	Stereo
+PROG:80016848	Adjust the settings.
+PROG:80016874	-
+PROG:800168bc	{C6}Index{CF}
+PROG:800168c8	{C6}Controls Help{CF}
+PROG:800168e0	Command Help
+PROG:800168f0	Allotment
+PROG:800168fc	Council
+PROG:80016908	Pre-War
+PROG:80016914	Number Entry
+PROG:80016924	Sort List
+PROG:80016934	List (multiple)
+PROG:80016948	List (single)
+PROG:8001695c	Overview
+PROG:80016968	Map Mode
+PROG:80016974	War Screen
+PROG:80016980	Strategy
+PROG:800169a0	Rename Castle
+PROG:800169ac	Edit Princess
+PROG:800169b8	Edit Officer
+PROG:800169c4	Create Officer
+PROG:800169d4	Aptitude
+PROG:800169e0	Uprising
+PROG:800169ec	Allies
+PROG:800169f8	Gun Apt.
+PROG:80016a04	Gunsmiths
+PROG:80016a10	Strategy Cmds
+PROG:80016a20	War Commands
+PROG:80016a30	Navy Apt.
+PROG:80016a3c	Castle Cmds
+PROG:80016a48	Info Commands
+PROG:80016a58	Eff. Stat
+PROG:80016a64	Intl. Port
+PROG:80016a70	Corps Commands
+PROG:80016a80	M.Gun Apt.
+PROG:80016a90	Cav. Apt.
+PROG:80016a9c	Options
+PROG:80016aac	Inf. Apt.
+PROG:80016ab8	In the Index: moves the\ncursor right, or flips to\nthe next page. In an entry:\ngoes to the next page.
+PROG:80016b28	In the Index: moves the\ncursor left, or flips to\nthe previous page. In an\nentry: goes back a page.
+PROG:80016b98	In the Index: moves the\ncursor down. In an entry:\nmoves the cursor to the\nnext linked item (purple).
+PROG:80016c04	In the Index: moves the\ncursor up. In an entry:\nmoves the cursor to the\nprevious linked item\n(purple).
+PROG:80016c70	In an entry: shows the\nnext linked item (purple).\nNot used in the Index.
+PROG:80016cc8	In an entry: shows the\nprevious linked item\n(purple). Not used in\nthe Index.
+PROG:80016d20	In the Index: shows the\nentry for the item at the\ncursor. In an entry: shows\nthe linked item (purple).
+PROG:80016d90	Cancels Command Help.
+PROG:80016db4	Not used in\nCommand Help.
+PROG:80016dd8	Command Help\n* Try pressing the\nbutton you want to\nlearn about.\n* Press START to quit.
+PROG:80016e34	Not used on the\nAllotment screen.
+PROG:80016e50	The castle at the cursor\nbecomes a castle of the\ncorps now being allotted.
+PROG:80016e90	Confirms ending the\nallotment. Choose "OK" to\nreturn to the corps\nselection screen.
+PROG:80016ee8	Allotment screen\n* Try pressing the\nbutton you want to\nlearn about.\n* Press START to quit.
+PROG:80016f3c	Moves the cursor to the\nopposite column.
+PROG:80016f60	Gives orders to the corps\nat the cursor. On "Quit",\nthis ends the council.
+PROG:80016fc0	Not used on the\nCouncil screen.
+PROG:80016fdc	Council screen\n* Try pressing the\nbutton you want to\nlearn about.\n* Press START to quit.
+PROG:80017030	When declaring a stance or\nsetting pre-war policy,\nmoves the cursor from the\ncastle list to the items.\nOtherwise not used.
+PROG:800170a0	When declaring a stance or\nsetting pre-war policy,\nmoves the cursor from the\nitems to the castle list.\nOtherwise not used.
+PROG:80017110	Not used on the\nPre-War screen.
+PROG:8001712c	When confirming a sortie,\nthis means "Sortie". When\nstating a stance or\nplanning diplomacy, it\nselects the item at the cursor.
+PROG:80017194	When confirming a sortie\nor planning diplomacy,\nthis cancels. Not used\nwhen you are drawn into a\nwar and must state a stance.
+PROG:80017208	Shows information on the\ncastle at the cursor.
+PROG:80017230	Pre-War screen\n* Try pressing the\nbutton you want to\nlearn about.\n* Press START to quit.
+PROG:80017284	Moves the cursor one digit\nright. On the rightmost\ndigit, shows the minimum\nvalue.
+PROG:800172e0	Moves the cursor one digit\nleft. On the leftmost\ndigit, alternates between\nthe maximum and minimum.
+PROG:8001734c	Lowers the digit at the\ncursor by 1.
+PROG:80017374	Raises the digit at the\ncursor by 1.
+PROG:8001739c	Shows the minimum value.
+PROG:800173b4	Shows the maximum value.
+PROG:800173cc	Lowers the top digit\nby 1.
+PROG:800173ec	Raises the top digit\nby 1.
+PROG:8001740c	Confirms the number.
+PROG:80017424	Cancels the number\nentry.
+PROG:80017444	Not used on the\nNumber Entry screen.
+PROG:80017464	Number Entry screen\n* Try pressing the\nbutton you want to\nlearn about.\n* Press START to quit.
+PROG:800174bc	Ends sorting.
+PROG:800174d4	Sorts the list from high\nto low by the item at\nthe cursor.
+PROG:8001750c	Not used when\nsorting a list.
+PROG:80017530	Sort List\n* Try pressing the\nbutton you want to\nlearn about.\n* Press START to quit.
+PROG:8001758c	When choosing several, picks\nitems automatically from the\ntop. If any are already\nchosen, clears them all.
+PROG:80017600	Not used in\nList (multiple).
+PROG:80017624	On a selectable item, toggles\nit chosen / not chosen.\nOn "OK", ends the\nselection.
+PROG:80017694	List (multiple)\n* Try pressing the\nbutton you want to\nlearn about.\n* Press START to quit.
+PROG:800176f0	Flips the list page.
+PROG:80017718	Switches the items\nshown.
+PROG:8001773c	Not used in\nList (single).
+PROG:80017760	Switches the list between\n"Details", which shows all\nitems, and "Brief", which\nshows only some.
+PROG:800177bc	Selects the item at\nthe cursor.
+PROG:800177e4	Cancels the list.
+PROG:80017804	Lets you choose how the\nitems in the list are\nsorted.
+PROG:80017844	List (single)\n* Try pressing the\nbutton you want to\nlearn about.\n* Press START to quit.
+PROG:800178a0	Moves the cursor\nright.
+PROG:800178bc	Moves the cursor\nleft.
+PROG:800178d8	Moves the cursor\ndown.
+PROG:800178f4	Moves the cursor\nup.
+PROG:80017910	Scrolls to the right.
+PROG:80017928	Scrolls to the left.
+PROG:80017940	Not used on the\nOverview Map.
+PROG:8001795c	Selects the castle at\nthe cursor.
+PROG:8001797c	Cancels the Overview\nMap.
+PROG:8001799c	Cycles through:\n1. Your corps numbers and\nallies' crests.\n2. All crests.\n3. Map only.
+PROG:80017a08	Overview Map\n* Try pressing the\nbutton you want to\nlearn about.\n* Press START to quit.
+PROG:80017a5c	Moves the cursor right.\nAt the right edge of the\nstrategy map, switches to\nthe map on the right.
+PROG:80017ac0	Moves the cursor left.\nAt the left edge of the\nstrategy map, switches to\nthe map on the left.
+PROG:80017b24	Moves the cursor down.\nAt the bottom edge of the\nstrategy map, switches to\nthe map below.
+PROG:80017b88	Moves the cursor up.\nAt the top edge of the\nstrategy map, switches to\nthe map above.
+PROG:80017bec	Not used in\nMap Mode.
+PROG:80017c0c	Selects the castle at the\ncursor. If you pick a\n1st Corps castle, you can\ngive it commands.
+PROG:80017c74	Returns to the Strategy screen.
+PROG:80017c8c	With a castle selected,\nswitches between the castle\nand corps windows. Not\nused while choosing a castle.
+PROG:80017cfc	Map Mode\n* Try pressing the\nbutton you want to\nlearn about.\n* Press START to quit.
+PROG:80017d54	Delegates the war instead\nof giving commands\nyourself. Once delegated,\nit cannot be undone until\nthe war ends.
+PROG:80017db8	Moves the cursor right.\nAt the right edge of the\nwar screen, the screen\nscrolls.
+PROG:80017e18	Moves the cursor left.\nAt the left edge of the\nwar screen, the screen\nscrolls.
+PROG:80017e78	Moves the cursor down.\nAt the bottom edge of the\nwar screen, the screen\nscrolls.
+PROG:80017ed8	Moves the cursor up.\nAt the top edge of the\nwar screen, the screen\nscrolls.
+PROG:80017f38	Moves the cursor to a 1st\nCorps unit that has not\nyet been given a command.
+PROG:80017f80	Not used on the\nWar screen.
+PROG:80017f9c	Shows clan information so\nyou can check how the war\nis going.
+PROG:80017fd4	If there is a unit at the\ncursor that has not yet\nacted, opens command entry\nfor that unit.
+PROG:80018038	Confirms ending your turn.\nChoose "OK" to end the\nturn, or "No" to\ncontinue.
+PROG:8001809c	Shows unit information if\nthere is a unit at the\ncursor, otherwise terrain\ninformation.
+PROG:800180f4	War screen\n* Try pressing the\nbutton you want to\nlearn about.\n* Press START to quit.
+PROG:80018148	Enters "Map Mode". Move the\ncursor on the strategy map\nto choose a castle to\ncommand or to view.
+PROG:800181b8	Shows the "Castle\nCommands".
+PROG:800181d8	Shows the "Options".\nSave, load and change the\ngame settings.
+PROG:80018228	Shows the "Info Commands".\nShows information on\nclans, officers and more.
+PROG:80018270	Shows the "Corps\nCommands".
+PROG:80018290	Chooses another 1st Corps\ncastle so you can enter\ncommands for it.
+PROG:800182d0	Shows the prices for\nbuying and selling rice,\nhorses and guns, and for\nhiring troops.
+PROG:80018308	Shows the Overview Map.\nSee every clan in Japan,\nor move the cursor to pick\na castle to command or view.
+PROG:8001837c	Used to choose and confirm\ncommands and items.\nWhen the command icons are\nshown, the O button is\nnot used.
+PROG:800183e8	Confirms ending Strategy\nCommands. Choose "OK" to\nfinish, or "No" to\ncontinue.
+PROG:80018450	Switches between the\ncorps window and the\ncastle window.
+PROG:8001848c	Strategy screen\n* Try pressing the\nbutton you want to\nlearn about.\n* Press START to quit.
+PROG:800184e0	* Rename a castle.\n* After entering the name, choose\nthe castle type.
+PROG:80018528	* Change the face and name of a @108@.\n* Choosing one from the @108@ list\nopens the Princess Edit screen.\n* Choose an item to edit it.\n* Item / What you can edit\nFace / Choose the graphic\nName / Enter text
+PROG:800185e8	@052@ / A-C\n@048@ / 10-200\n@116@ / SABCDE\n@123@ / 1-100\n@129@ / 1-100\nLifespan / 0-7 (7 = longest)\nSkills / has @024@ or not\n* Other data cannot be edited.
+PROG:80018690	* Edit officer data.\n* Choose the castle holding the\nofficer to see the officer list.\nChoose an officer to open the\nOfficer Edit screen.\n* Choose an item to edit it.\n* Item / What you can edit\nFace / Choose the graphic\nFamily/Given Name / Enter text\nSex / M or F\nAge / 12-80
+PROG:80018798	@052@ / A-C\n@048@ / 10-200\n@116@ / SABCDE\n@123@ / 1-100\n@129@ / 1-100\nLifespan / 0-7 (7 = longest)\nSkills / has @024@ or not\n* Other data is set automatically.
+PROG:80018848	* Create a new officer. He becomes\na Captain.\n* Choose the castle where he will\nbe created to open the Officer\nEdit screen.\n* Choose an item to edit it.\n* Item / What you can edit\nFace / Choose the graphic\nFamily/Given Name / Enter text\nSex / M or F\nAge / 12-80
+PROG:80018940	[@039@ cost: 0]\n* Edit data on officers, castles and more.\n* Other clans' data can be edited too.\n* There are four kinds of Edit:\n[@142@]\n[@143@]\n[@144@]\n[@145@]
+PROG:80018a60	%s: %s
+PROG:80018a6c	%s was captured and\nsent to %s
+PROG:80018a8c	A failure...
+PROG:80018a9c	Joint Attack
+PROG:80018aa8	Cannon Atk.
+PROG:80018ab4	Gun Attack
+PROG:80018ac0	Attack
+PROG:80018acc	Choose an envoy.
+PROG:80018ae4	Keep Neutral
+PROG:80018af4	Win Over
+PROG:80018b04	Choose the officers to send out.
+PROG:80018b20	%s\nsorties from %s.
+PROG:80018b2c	Do you want to watch this war?\n 
+PROG:80018b4c	No more can sortie.
+PROG:80018b68	Plain (out)
+PROG:80018b74	Plain (in)
+PROG:80018b80	Mtn. (High)
+PROG:80018b8c	Mtn. (Mid)
+PROG:80018b98	Mtn. (Low)
+PROG:80018ba4	Inf%2d\n
+PROG:80018bb0	Cav%2d\n
+PROG:80018bbc	Gun%2d\n
+PROG:80018bc8	Send out?\n 
+PROG:80018bf0	Assassinate whom?
+PROG:80018c04	Cannot inspire without troops.
+PROG:80018c24	%s Tactics
+PROG:80018c30	%2d left
+PROG:80018c48	{C0}Navy{CF}%s
+PROG:80018c58	{C0}Guns{CF}%s
+PROG:80018c68	%6s %12s Cp.
+PROG:80018c94	Choose the castle for the uprising.
+PROG:80018cb4	{C0}Crush by Force
+PROG:80018cc4	{C0}Plead Hardship
+PROG:80018cd4	{C0}Give Rice
+PROG:80018ce4	{C0}Give Gold
+PROG:80018cf4	How will you persuade them?
+PROG:80018d10	Not enough gold.
+PROG:80018d20	Not enough rice.
+PROG:80018d30	How much will you give?
+PROG:80018d44	%s will\nsucceed as head.\n 
+PROG:80018d84	%s %s\nrenamed to\n%s %s
+PROG:80018da0	{C0}%4d %s{CF} 
+PROG:80018dc0	{C0}AP:%3d{CF} 
+PROG:80018dcc	{C0}Guns{CF}%2d
+PROG:80018e00	There is no castle here.
+PROG:80018f78	-
+PROG:80018f84	-
+PROG:80018f90	-
+PROG:80018f9c	-
+PROG:80018fa8	-
+PROG:80018fb4	-
+PROG:80018fc0	-
+PROG:80018fd0	-
+PROG:80018fe0	-
+PROG:80018fec	-
+PROG:80018ffc	-
+PROG:80019008	-
+PROG:80019014	-
+PROG:80019020	-
+PROG:8001902c	-
+PROG:80019038	-
+PROG:80019044	-
+PROG:80019050	-
+PROG:8001905c	-
+PROG:80019068	-
+PROG:80019074	Checking the Memory Card. Please wait.
+PROG:800190ac	The Memory Card is not formatted. You cannot save or load as it is.
+PROG:800190f8	No Memory Card is inserted. You cannot save or load as it is.
+PROG:80019144	The Memory Card has too little space. You cannot save or load as it is.
+PROG:800191b4	How much %s will you %s?
+PROG:800191cc	-
+PROG:800191d8	-
+PROG:800191e4	-
+PROG:800191f0	%u %s,\n%s has\nunited the realm!
+PROG:8001921c	Save Disc
+PROG:8001922c	%s already holds\n%s rank or higher
+PROG:80019254	%s     %d
+PROG:80019270	%s Cp. %s
+PROG:80019298	{C2}M.Gun OK{CF}
+PROG:800192ac	Calling{CF}
+PROG:800192d0	{CF}Kin
+PROG:800192dc	{C2}No princesses{CF}
+PROG:800192f0	{C2}No treasures{CF}
+PROG:80019308	{C2}Fictional person{CF}
+PROG:80019320	{C0}{@13}Main{CF}{@48}%s
+PROG:80019330	{C0}{@7}Daimyo{CF}{@48}%s
+PROG:80019340	{C0}{@7}Domain{CF}{@48}%d
+PROG:80019350	{C0}{@10}Corps{CF}{@48}%d
+PROG:80019360	{C0}{@4}Officers{CF}{@48}%d
+PROG:80019370	{C0}{@10}Court{CF}{@48}%d
+PROG:80019380	{C0}{@8}Merch.{CF}{@48}%d
+PROG:80019390	{C0}{@7}Troops{CF}{@48}%ld
+PROG:800193a0	{C0}Gold{CF}{@32}%ld
+PROG:800193b0	{C0}{@12}G.Net{CF}{@48}%ld
+PROG:800193c0	{C0}{@12}G.Net{C3}{@48}%ld{CF}
+PROG:800193d4	{C0}{@2}Horse{CF}{@40}%ld
+PROG:800193e4	{C0}Rice{CF}{@32}%ld
+PROG:800193f4	{C0}{@12}R.Net{CF}{@48}%ld
+PROG:80019404	{C0}{@12}R.Net{C3}{@48}%ld{CF}
+PROG:80019418	{C0}{@4}Guns{CF}{@40}%ld
+PROG:80019478	{C0}POL{CF}%3d {C0}PolT{CF}%3d {C0}CHA{CF}%3d
+PROG:800194a4	{C0}WAR{CF}%3d {C0}WarT{CF}%3d {C0}AMB{CF}%3d
+PROG:800194d0	{C0}INT{CF}%3d {C0}IntT{CF}%3d
+PROG:800194ec	Release   Behead
+PROG:80019500	%s was captured
+PROG:80019540	Sortie against\nthem.\nAll right?\n{@16}=Sortie\n{@16}=Cancel\n{@16}=Castle Info
+PROG:80019588	{@16}={@48}side{@88}={@120}side{@160}=Neutral{@232}=Stay Out
+PROG:800195ac	The policies of all clans are as shown on the left.
+PROG:800195d0	Negotiate with\nwhich daimyo?\n\n{@16}=OK\n{@16}=Skip
+PROG:80019610	Decide a policy.
+PROG:80019628	Keep Neutral
+PROG:80019638	Win Over
+PROG:80019648	Stay Out
+PROG:80019658	Neutral
+PROG:80019668	{C0}%s Dip.
+PROG:80019674	{C0}%sPlan
+PROG:80019680	Target: 
+PROG:800196a0	The %s army attacked\n%s.
+PROG:800196bc	Not enough rice.
+PROG:800196d0	No castle can be attacked.
+PROG:800196f0	Choose the castle\nto attack.
+PROG:80019710	Honnōji Incident (1582)
+PROG:80019730	Anti-Nobunaga Net (1571)
+PROG:80019750	Battle of Okehazama (1560)
+PROG:80019770	Nobunaga's Birth (1534)
+PROG:800197ac	Choose the daimyo you will play.\nUp to 8 can be chosen.
+PROG:80019a88	Daimyo
+PROG:80019a94	Officer
+PROG:80019aa4	-
+PROG:80019ae0	Choose an officer.
+PROG:80019b10	No more can be chosen.
+PROG:80019b54	-
+PROG:80019b64	Too small.
+PROG:80019b74	Too large.
+PROG:80019e74	{C0}Guns{CF}
+PROG:80019e80	{C0}Horse{CF}
+PROG:80019ea4	{C0}Corps{CF}
+PROG:80019eb0	No supplies.
+PROG:80019ec4	Cannot transport.
+PROG:80019ed8	Set %s's %s to how much?
+PROG:80019ef4	-
+PROG:80019f50	Daimyo
+PROG:80019f5c	-
+PROG:80019f98	No more can be chosen.
+PROG:80019ff4	{C0}Delegate
+PROG:8001a004	{C0}None
+PROG:8001a010	{C0}Develop
+PROG:8001a020	{C0}Dom.
+PROG:8001a02c	{C0}Build Army
+PROG:8001a03c	{C0}Mil.
+PROG:8001a048	{C0}Defend
+PROG:8001a058	{C0}Dom./Mil.
+PROG:8001a068	{C0}Train Staff
+PROG:8001a078	{C0}War
+PROG:8001a084	{C0}Conquer
+PROG:8001a094	{C0}Dom./War
+PROG:8001a0a4	{C0}Mil./War
+PROG:8001a0b4	Choose the orders.
+PROG:8001a0d4	Choose what is forbidden.
+PROG:8001a0f4	Seat
+PROG:8001a100	Forbidden
+PROG:8001a10c	Target
+PROG:8001a118	Orders
+PROG:8001a124	Commander
+PROG:8001a134	Corps
+PROG:8001a144	-
+PROG:8001a150	-
+PROG:8001a15c	-
+PROG:8001a198	No more can be chosen.
+PROG:8001a208	Choose the %s Corps seat.
+PROG:8001a22c	No %s Corps.
+PROG:8001a244	Choose the new corps commander.
+PROG:8001a264	That corps\nalready exists.
+PROG:8001a284	Choose %s Corps commander.
+PROG:8001a2a8	Choose the corps to form.
+PROG:8001a2cc	Choose the corps to reappoint.
+PROG:8001a330	Is that all right?\n 
+PROG:8001a344	Cannot choose the 1st Corps.
+PROG:8001a35c	Choose the corps to swap.
+PROG:8001a3a4	Troops still remain, but\n 
+PROG:8001a3c0	is that all right?
+PROG:8001a3d4	{C0}No change
+PROG:8001a3e0	{C0}Inf.
+PROG:8001a3ec	{C0}Cav.
+PROG:8001a3f8	{C0}Guns
+PROG:8001a404	{C0}M.Gun
+PROG:8001a410	Which unit type?
+PROG:8001a428	How many troops?
+PROG:8001a440	-
+PROG:8001a44c	-
+PROG:8001a458	{C0}Last Orders
+PROG:8001a464	{C0}Last Forb.
+PROG:8001a470	{C0}Target
+PROG:8001a47c	Choose the target castle.
+PROG:8001a494	{C0}Info
+PROG:8001a4a0	{C0}Change
+PROG:8001a4ac	{C0}OK
+PROG:8001a4b8	Approve?
+PROG:8001a4c8	Choose the corps to give orders to.
+PROG:8001a508	No %s Corps.
+PROG:8001a57c	Effect
+PROG:8001a588	Owner
+PROG:8001a598	Type
+PROG:8001a5a4	-
+PROG:8001a5e0	No more can be chosen.
+PROG:8001a640	Give it to whom?
+PROG:8001a654	Which treasure will you give?
+PROG:8001a66c	Which title will you give?
+PROG:8001a684	{C0}All Gold
+PROG:8001a690	{C0}Gold Each
+PROG:8001a69c	{C0}Total Rice
+PROG:8001a6a8	{C0}Alms Rice
+PROG:8001a6b4	{C0}Alms Gold
+PROG:8001a6c0	{C0}Draft
+PROG:8001a6cc	{C0}AP
+PROG:8001a6d8	{C0}New Rank
+PROG:8001a6e8	{C0}Reward
+PROG:8001a6f8	{C0}Amount
+PROG:8001a708	Treasure
+PROG:8001a714	Title
+PROG:8001a720	Tea
+PROG:8001a72c	Tourney
+PROG:8001a738	Debate
+PROG:8001a744	{C0}Merch.{CF} %s
+PROG:8001a758	{C0}Officer{CF} %s
+PROG:8001a76c	{C0}Item{CF} %s
+PROG:8001a780	{C0}Item{CF} %s
+PROG:8001a794	{C0}Qty{CF} %u
+PROG:8001a7a8	{C0}Gold{CF} %lu
+PROG:8001a7bc	{C0}Daimyo{CF} %s
+PROG:8001a7d0	{C0}Envoy{CF} %s
+PROG:8001a7e4	{C0}Gift{CF} Gold: %lu
+PROG:8001a7fc	{C0}Princess{CF}%s
+PROG:8001a810	{C0}Groom{CF} %s
+PROG:8001a824	{C0}Partner{CF} %s
+PROG:8001a838	{C0}Enemy{CF} %s
+PROG:8001a84c	{C0}Target{CF} %s
+PROG:8001a860	{C0}Funds{CF} %lu
+PROG:8001a874	{C0}Target{CF} %s
+PROG:8001a888	{C0}Agent{CF} %s
+PROG:8001a89c	{C0}Target{CF} %s

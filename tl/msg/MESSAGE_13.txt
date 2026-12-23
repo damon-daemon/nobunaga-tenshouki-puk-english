@@ -1,0 +1,531 @@
+@13000
+What?!...
+
+@13001
+...Why, though?!
+
+@13002
+This is the castle of {020164}, {02010e64}...\n{020266}, wife of {020166}, raised a certain matter with him...
+
+@13003
+...By the way, my lord, do you know of a monk called "Muhen"?
+
+@13004
+Mu... bō? Never heard of him... What sort of man is he?
+
+@13005
+They say he cures the sick at once, even those the doctors gave up on.
+
+@13006
+Hmm... A monk with strange and wondrous powers, then.
+
+@13007
+Yes. They say he always performs his secret rite at the hour of the Ox...
+
+@13008
+They say the market before his gate is in an uproar from dusk every day.
+
+@13009
+...Very well! I shall go and meet this Muhen!
+
+@13010
+...So you are Muhen.
+
+@13011
+{020166} rose slowly and studied Muhen's face, body and dress in minute detail.
+
+@13012
+Hmm... I see nothing different from myself...
+
+@13013
+You there, Muhen! Where were you born?
+
+@13014
+I have no birthplace...
+
+@13015
+What...? Do you claim you are not of Japan?!
+
+@13016
+Then are you a Chinese, an Indian, or a monster?!
+
+@13017
+Guards! Prepare a fire at once to burn him!
+
+@13018
+If you are no man, fire should be nothing to you!
+
+@13019
+...Wait, I beg you! I was born at Haguro in Dewa!
+
+@13020
+Hmph! Then heal a sick man here and now!
+
+@13021
+After a while a foot soldier was carried before Muhen. Muhen sat beside him and desperately began to chant the spell of his secret rite, but...
+
+@13022
+...He is not cured... You lying monk!
+
+@13023
+P-please, forgive me!
+
+@13024
+Enraged, {020166} had Muhen's head shaved, paraded him through the town and banished him. That night...
+
+@13025
+Ha ha... I wish Nō could have seen that monk's pale face.
+
+@13026
+My lord... About that Muhen...
+
+@13027
+They say that when his rite was for a woman...
+
+@13028
+...he performed a lewd practice called "navel comparing".
+
+@13029
+...That fraud of a monk! I cannot forgive him at all now!!
+
+@13030
+...Muhen was later brought before {020166} again, questioned even more harshly, and beheaded...
+
+@13031
+Since allying with {020264}, {02010e64} lord {020164} had deepened the bond by taking {020266}'s daughter, Princess {020666}, as bride for his own heir {020464}.
+
+@13032
+Yet relations with his wife, Princess {020566}, grew cold. She was an adopted daughter of Imagawa Yoshimoto and hated the {020265} clan. This tangled web of relations would bring calamity upon the {020165} clan...
+
+@13033
+Well done, {020366}. Was Lord {020266} in good spirits?
+
+@13034
+My lord! A, a grave matter!
+
+@13035
+Calm yourself, {020366}! This is not like you. What is the grave matter?
+
+@13036
+Lord {020266} says the young lord and Lady Tsukiyama must die by seppuku at once...
+
+@13037
+The young lord's wife wrote out their crimes and sent them to Lord {020266}.
+
+@13038
+{020366}, who happened to be at {02020e64} as an envoy, was questioned about the 12 charges Princess {020666} had sent.
+
+@13039
+...Speak.
+
+@13040
+...After a hawking trip, he put a rope round a monk's neck and dragged him to death behind a horse...
+
+@13041
+...Next...
+
+@13042
+He was angered by Sakakibara Yasumasa's remonstrance and tried to shoot him dead...
+
+@13043
+He cut down a maid of his wife's and tore her mouth apart with his hands...
+
+@13044
+Lady Tsukiyama is in league with the {020865} clan to destroy the {020165} and {020265}...
+
+@13045
+...Enough... ...And what did Lord {020266} say?
+
+@13046
+His mother, who hates the {020265} clan, plots to join the {020865} clan...
+
+@13047
+If his own mother asks for help, {020466}'s heart is sure to waver...
+
+@13048
+He will surely ruin the {020165} clan later, so have them commit seppuku...
+
+@13049
+Not hesitate! ...I see... {020466} is also Lord {020266}'s son-in-law...
+
+@13050
+{020366}! Why did you not defend yourself?!
+
+@13051
+Th-that is... ...because it was all true...
+
+@13052
+It is a retainer's duty to speak for his lord!
+
+@13053
+Do not fuss over what is past, {020766}. My mind is already made up.
+
+@13054
+Make {020464} and Princess {020566} commit seppuku?
+
+@13055
+...I am going to {020466}! Everyone, follow me!
+
+@13056
+You are under suspicion, so you are confined. Leave here at once...
+
+@13057
+It seems Princess {020666} sent Lord {020266} a list of your crimes.
+
+@13058
+What?! ...What crimes could I have committed?
+
+@13059
+{020166} told him every charge he had heard from {020366}. As he listened to each one, {020466}'s face slowly turned pale...
+
+@13060
+...And you still say there is nothing suspicious?!
+
+@13061
+Wait, I beg you! I have never been in contact with the {020865}!
+
+@13062
+I will not listen! Guards! Drag this scoundrel away!!
+
+@13063
+Hmph... I must reprimand the princess for her rashness... I shall go to her!
+
+@13064
+Father-in-law, has something happened?
+
+@13065
+...{020466} has been banished from this castle...
+
+@13066
+...Your father had his suspicions...
+
+@13067
+!... Father-in-law, please send me to {02020e64}!!
+
+@13068
+I will go and plead my husband's innocence!
+
+@13069
+It is true that I wrote my grumbles to my father at {02020e64}...
+
+@13070
+But to me, {020466} is my one and only precious husband.
+
+@13071
+My rashness was the cause of this. Please let me make amends!
+
+@13072
+...Princess, it was I who decided {020466}'s punishment. Bear with it...
+
+@13073
+Father-in-law! Father-in-law!!
+
+@13074
+So {020466} was not disliked by the princess... That eases my mind a little...
+
+@13075
+Meanwhile, Princess {020566} was flustered at news of {020466}'s confinement. Just as she was thinking of how to defend him, a messenger came from {020166}.
+
+@13076
+The old lord wishes to talk with you about the young lord.
+
+@13077
+I understand. I shall prepare at once.
+
+@13078
+Princess {020566} climbed into her palanquin happily. The party rested at a place close to {02010e64}. At the very moment she tried to step out of the palanquin!
+
+@13079
+Milady... Forgive me!
+
+@13080
+Ahh! Th-this is... on {020166}'s orders... or Princess {020666}'s...
+
+@13081
+It is for the sake of the {020165} clan, milady. Forgive me!
+
+@13082
+As long as the {020165} house... stands... I will curse... it...
+
+@13083
+Thus Princess {020566} (Lady Tsukiyama) left this world full of bitterness. She too was a victim of an age of war. A few days later, {020764} came as a messenger to {020466}, who was under confinement.
+
+@13084
+I see... Mother is gone... Then I cannot go on living either.
+
+@13085
+{020766}, I am about to commit seppuku, so I trust you to be my second.
+
+@13086
+{020766}, tell Father only this: that I, {020466}, never...
+
+@13087
+...was in secret league with the {020865}. I wish him to believe that...
+
+@13088
+Young lord!
+
+@13089
+Now... are you ready? Do not fail...
+
+@13090
+!... Young lord!! Forgive me!!
+
+@13091
+Young lord!! Ohh...
+
+@13092
+Thus the {020466} incident came to a close. Princess {020566} was reasoned with by {020166} and returned to the {020265} clan...
+
+@13093
+...Such cruel treatment... I can bear it no longer!
+
+@13094
+To all commanders! Secure your domains firmly!
+
+@13095
+A few days later... {020166}, Princess {020566} and {020466} sat together...
+
+@13096
+I believed Lord {020266} was the man to lead Japan to peace, and so I endured...
+
+@13097
+...But I have reached my limit... {020466}, my wife... I, {020166}...
+
+@13098
+...mean to break with Lord {020266} and fight him. Will you lend me your strength?
+
+@13099
+What are you saying, Father! I was ready for this from the start.
+
+@13100
+I too have long awaited those words...
+
+@13101
+We shall return Princess {020666} to Lord {020266}... I cannot bear to kill her.
+
+@13102
+I agree. It would be best not to shed needless blood.
+
+@13103
+I will do all as you say...
+
+@13104
+Until now, our days were spent only watching Lord {020266}'s face...
+
+@13105
+From today, the {020165} clan will join forces and fight to the end!
+
+@13106
+Against {020266}, who meddled even in the politics of other houses, {020166} at last declared a break. What will become of the {020165} clan now...?
+
+@13107
+It was summer of the year {021f}... A rumour spread in the {020165} clan that "{020364} plans a rebellion". {020166} believed in {020366}, but was troubled over how to respond. One day...
+
+@13108
+So it is you, {020266}... What is it you wish to say?
+
+@13109
+Actually, {020366} has invited me to a drinking party...
+
+@13110
+I think it is the perfect chance to put {020366} out of the way...
+
+@13111
+...Are you saying you would be the assassin?
+
+@13112
+Yes. I also trust {020366}, but...
+
+@13113
+{020366} is a man who has already betrayed our lord once...
+
+@13114
+If the rumour grows, it may become the truth...
+
+@13115
+You may be right... ...Very well. I grant my permission...
+
+@13116
+I have no intention of coming back alive.
+
+@13117
+Please wipe out my {020265} clan.
+
+@13118
+This was solely the doing of me, {020266}. Our lord knew nothing...
+
+@13119
+If you destroy my house, all will see it that way...
+
+@13120
+{020266}... ...Forgive me...
+
+@13121
+A few days later... {020266} accepted {020366}'s invitation and went to {02030e64}. The two began boating on Nojiri Pond near the castle...
+
+@13122
+...Phew, I seem to have drunk too much... I think I shall have a swim.
+
+@13123
+Will you join me, Lord {020266}?
+
+@13124
+...Now!
+
+@13125
+Just as {020266} entered the pond!
+
+@13126
+{020364}! On suspicion of rebellion, I execute you!
+
+@13127
+What?! Do you believe that rumour?!
+
+@13128
+Gah!... You... shall go with me...!
+
+@13129
+I was ready for that... Please go to the underworld without restraint...
+
+@13130
+...The two vanished into Nojiri Pond, still entangled. The incident was reported to {020166} at once.
+
+@13131
+A grave matter! Lord {020266} has murdered {020366} by treachery!
+
+@13132
+What?! What of the two of them?! ...Both drowned?!
+
+@13133
+...Curse you, {020266}... How dare you kill my precious retainer!
+
+@13134
+{020466}! Go to {02020e64} at once and wipe out the {020265} clan!
+
+@13135
+{020266}... Is this all right?... Forgive me...
+
+@13136
+The {020265} clan was destroyed by the army {020166} sent. Thus the incident reached a settlement of sorts. Yet there are many conjectures about it, and the truth lies in darkness...
+
+@13137
+Then, after you...\n...Ah!
+
+@13138
+I am sorry. This tea bowl can no longer be used.
+
+@13139
+My nasal drip fell into it.
+
+@13140
+Is that all? It is no trouble at all.
+
+@13141
+{020166}! You know about my illness.
+
+@13142
+...{020266}, you once said this to me...
+
+@13143
+..."Men are not moved by money. Unless you treat them with sincerity, no matter how high a stipend you give, they will not submit in their hearts, and will be useless in a crisis."
+
+@13144
+...Those words moved me deeply. Since then, for you, {020266}...
+
+@13145
+...I have resolved that I would give my life. Now, then...
+
+@13146
+Without hesitation, {020166} drained in one gulp the tea that still held {020266}'s nasal drip.
+
+@13147
+{020166}... I am deeply touched by your heart.
+
+@13148
+...For your sake, I, {020266}, would throw away my life at any time.
+
+@13149
+{020266}...
+
+@13150
+The friendship between {020164} and {020264} lasted until both of them died.
+
+@13151
+...And so, at the time of this battle...
+
+@13152
+......\nI am sorry... Please excuse me for a moment.
+
+@13153
+Hey, {020266}! Where are you going?!
+
+@13154
+T-to relieve myself!
+
+@13155
+Phew... Sorry to keep you waiting.
+
+@13156
+......\n{020266}! Sit down there!
+
+@13157
+Y-yes...
+
+@13158
+{020266}... What am I talking to you about now?
+
+@13159
+...? About war, is it not?
+
+@13160
+This is an age of war... You know how vital talk of war is, do you not?
+
+@13161
+Yes... I understand.
+
+@13162
+...Then why leave in the middle of it! You fool!
+
+@13163
+We are discussing war, a grave matter of state!
+
+@13164
+Wet yourself if you must, but listen to talk of war to the end, earnestly!!
+
+@13165
+...Understood... I shall be careful from now on...
+
+@13166
+Good, if you understand. Now, let us continue. Listen well.
+
+@13167
+Well now... time for a meal, I think.
+
+@13168
+Oh ho... This looks delicious. Well, let us eat.
+
+@13169
+Let us eat! First, soup over the rice... Oh, not enough soup.
+
+@13170
+!... Ah... Will the {020165} house end with me, too?
+
+@13171
+...Listen well, {020266}. In a lifetime, a man eats many, many times.
+
+@13172
+So the amount of soup one pours on rice is naturally trained.
+
+@13173
+...You poured soup on your rice twice just now.
+
+@13174
+With such clumsiness, you will never judge men well.
+
+@13175
+If you cannot judge men, you cannot keep good warriors... This is an age of war.
+
+@13176
+At this rate, once I die, the {020165} house will be wiped out in no time.
+

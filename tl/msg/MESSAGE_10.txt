@@ -1,0 +1,687 @@
+@10000
+...The art of war... ...Truly, it is all a warrior needs...
+
+@10000.1
+It is unfitting for one like me to speak of strategy, but I beg your pardon.
+
+@10000.2
+Learn this and your heads taken on the field will surely double.
+
+@10000.3
+This is strategy from the continent. Listen well and be grateful.
+
+@10000.4
+The ancient art of war, refined by my own hand. I shall teach it to you.
+
+@10000.5
+How to win battles, how to avoid defeat: the wisdom of the ancients. Learn it.
+
+@10000.6
+Want to win battles? I will teach you how. First, relax, relax.
+
+@10000.7
+Learn tactics on the field and make your name known throughout the land.
+
+@10000.8
+Many mighty men lost their lands for want of strategy. Learn it well.
+
+@10000.9
+Master strategy and you will lead ten thousand as one. Study hard.
+
+@10001
+Studying strategy is the duty of a retainer in this warring age. Do it well.
+
+@10001.1
+Sharpen your gift for war with strategy, and serve the {020365} clan better.
+
+@10001.2
+I will teach you the finer points of tactics myself.
+
+@10002
+To spread our family's name, we ought to study strategy well.
+
+@10002.1
+For our clan to survive these wars, strategy is necessary.
+
+@10002.2
+We both serve the {020365} clan. Let us study strategy and serve our lord.
+
+@10003
+...And I thought no one would learn my art of war...
+
+@10003.1
+A good teacher means better learning. {C7} is a lucky one.
+
+@10003.2
+I shall teach you. Rest easy and learn strategy.
+
+@10003.3
+No one in the {020365} clan teaches strategy better than I.
+
+@10004
+...I see... ...This applies to governing a realm too...
+
+@10004.1
+Indeed... I am impressed. Please teach me more.
+
+@10004.2
+Teach me more! Such an enjoyable subject goes straight into my head.
+
+@10004.3
+As expected of learning from the continent. I never tire of studying it.
+
+@10004.4
+Imported from the continent, you say? That is all? Nothing special.
+
+@10004.5
+Strategy applies not only to war, but to governing and to the way of men.
+
+@10004.6
+Ho, ho, I see. It seems I have a gift for strategy.
+
+@10004.7
+Learning this much is easy for me.
+
+@10004.8
+I have it already. I long to try it on the battlefield.
+
+@10004.9
+I feared it would be beyond me at first, but it was not.
+
+@10005
+Excellent. This will help in governing too.
+
+@10005.1
+The wisdom of the ancients: I have grasped a part of it.
+
+@10005.2
+There is much to learn about winning and avoiding battles, and it is worth the effort.
+
+@10006
+Learning from {C4} is most efficient indeed.
+
+@10006.1
+It is easy to ask kin what I do not understand. It goes well.
+
+@10006.2
+With this much learned, I can face my kin with pride.
+
+@10007
+...I do not understand... ...How could this help in war?
+
+@10007.1
+It is so deep. I cannot hope to match it.
+
+@10007.2
+Ah, how tiresome. I can serve without knowing strategy.
+
+@10007.3
+The art of deceiving men... of killing men... A wretched study...
+
+@10007.4
+Forgive me, but I cannot see that this is of any use.
+
+@10007.5
+If I cannot take in even this much, I cannot face my lord.
+
+@10007.6
+...............Er, I was not asleep. Not at all.
+
+@10007.7
+Ah, wait... Once more, that part... Hmm... How difficult...
+
+@10007.8
+Even if I wished to use it in war or governing, it will not stay in my head...
+
+@10007.9
+My head is already full. I cannot take in any more.
+
+@10008
+...I am completely out of my depth... I do not want the clan to find out...
+
+@10008.1
+I cannot take in more... Reluctantly, we must stop for today.
+
+@10008.2
+It is no use... I am out of my depth. I have lost confidence in war and governing alike...
+
+@10009
+...Reaching the level of {C4} will take a while yet...
+
+@10009.1
+...This is hard going... I seem to have stained my family's name...
+
+@10010
+...War... governing... ...I may do even better now...
+
+@10010.1
+Today's lesson was most useful. Please teach me again.
+
+@10010.2
+That was instructive. I long to put it into practice at once.
+
+@10010.3
+Now I have come closer to Sun Tzu and Wu Tzu of old.
+
+@10010.4
+It is almost too easy to believe a realm can turn on so simple a study.
+
+@10010.5
+Thank you for the lesson. War and governing will go even better now.
+
+@10010.6
+"Begin with the plan." "War is deception." Yes, I have learned them all.
+
+@10010.7
+Now I can serve even better. My thanks.
+
+@10010.8
+I can hardly believe I mastered it so easily.
+
+@10010.9
+I am grateful for your teaching. I will practise at once.
+
+@10011
+I have taken the wisdom of the ancients to heart. I will put it to use in governing at once.
+
+@10011.1
+War, governing... strategy is truly a useful study.
+
+@10012
+...Strategy is not a study suited to me...
+
+@10012.1
+...I am sorry... I was an unworthy pupil...
+
+@10012.2
+Learning was never meant for me after all.
+
+@10012.3
+Learning is only a way to kill men. It does not suit me.
+
+@10012.4
+Strategy is not worth such reverence... That is why I remember nothing.
+
+@10012.5
+I hate to admit it... but perhaps I started too late.
+
+@10012.6
+Well, well. I did not think it would be this difficult.
+
+@10012.7
+Not even one art of war mastered... How pitiful...
+
+@10012.8
+...Never mind. I will serve in some way other than strategy.
+
+@10012.9
+A thousand years of wisdom indeed. It cannot be learned in a day.
+
+@10013
+...Sorry to waste your time... Strategy is difficult...
+
+@10013.1
+Nothing to show for it... A grave matter for the head of the {020165} clan...
+
+@10014
+...Even a silent hawk... ...teaches many things...
+
+@10014.1
+It is presumptuous of me to be your instructor, but I ask for your favour.
+
+@10014.2
+In the end it is the hawk that catches the prey. Take it easy.
+
+@10014.3
+Hawking is a warrior's pastime. Let us ride out and survey the land.
+
+@10014.4
+Just follow behind me and you will be fine.
+
+@10014.5
+The aim of hawking is to ride the fields and hills, see the domain and sharpen your sense for war.
+
+@10014.6
+From the hawk itself to how to eat the catch, ask me anything...
+
+@10014.7
+Even a good hawk cannot show its power under a poor master. Learn well.
+
+@10014.8
+The beauty of hawking is that you survey the land and hone your battle sense for fun.
+
+@10014.9
+Learn hawking and war and governing will go better too.
+
+@10015
+I will teach you myself. Learn well.
+
+@10015.1
+Survey the domain, learn to govern; ride the hills, hone your battle sense. I will show you how.
+
+@10015.2
+Do not hold back just because I am your instructor.
+
+@10016
+With {C5}, teaching is a pleasure. Shall we go?
+
+@10016.1
+Treat even this hawk like your own kin, and you will surely gain something.
+
+@10016.2
+Just us {C161}. Trust me, and I shall show you what hawking is.
+
+@10017
+There is nothing to worry about... ...Leave it to me...
+
+@10017.1
+I am the surest hand at hawking in the whole clan. You may rely on me.
+
+@10017.2
+You will learn more from me than from anyone else.
+
+@10017.3
+Hawking is my speciality. I will teach you from the beginning.
+
+@10018
+...{C154}, a big one... ...What a dutiful hawk...
+
+@10018.1
+We survey the domain and hone our battle sense at once. Two birds with one stone.
+
+@10018.2
+This is fun! I can hardly believe it is training.
+
+@10018.3
+We see the land and sharpen our battle sense. It is well made.
+
+@10018.4
+A good master makes a good hawk. Such results must be thanks to the master's calibre.
+
+@10018.5
+{C154}, caught another! The same hawk, yet how different with a different hand!
+
+@10018.6
+{C154}, I did it! Look! A big one, a big one!
+
+@10018.7
+Riding the fields and surveying the land, hawking brings many gains.
+
+@10018.8
+I think I am starting to understand how to handle a hawk.
+
+@10018.9
+{C151} I could do this all day and never tire.
+
+@10019
+With one success after another, this hawk seems like one of my retainers.
+
+@10019.1
+Prey simply drops into your hand. I wish conquering a realm were like this.
+
+@10019.2
+To survey my domain and enjoy myself... I would do this every day.
+
+@10020
+I have improved a great deal. That must be thanks to the example set by {C4}.
+
+@10020.1
+So dutiful, this creature. Beast though it is, it feels like one of the family.
+
+@10020.2
+A great hunt! Tonight the whole clan shall feast!
+
+@10021
+...Late... ............ ...Not back yet?...
+
+@10021.1
+Perhaps my heart is lacking... Things do not go as I wish.
+
+@10021.2
+Ah, how tiresome. I can serve without hawking.
+
+@10021.3
+No catch again... A beast cannot understand human courtesy after all...
+
+@10021.4
+Even with all my heart, it is only a beast. Of course it goes badly.
+
+@10021.5
+...Why will this hawk not listen to me?...
+
+@10021.6
+Not back yet? ...Strange... ...Perhaps dawdling somewhere...
+
+@10021.7
+Rushed like this, I cannot survey the land at all...
+
+@10021.8
+The instructor's hawk is such a fine one. Whereas mine...
+
+@10021.9
+Ow, ouch, ouch! This creature has
+
+@10021.10
+\sbitten me!
+
+@10021.11
+\sbitten me, the wretch!
+
+@10021.12
+\sbitten me, it has!
+
+@10021.13
+\sbitten me, the brute!
+
+@10022
+A hawk that will not work... I should have it cut down...
+
+@10022.1
+Is this all the game?... Reluctantly, we stop for today.
+
+@10022.2
+So little game... Perhaps the land of my domain is poor...
+
+@10023
+Before {C4}, such a sorry sight... How shameful...
+
+@10023.1
+At this rate, the hawk and I will be a laughing stock to the clan...
+
+@10024
+...War... ...governing... ...This helps greatly...
+
+@10024.1
+A good catch, and the land surveyed too. Thank you.
+
+@10024.2
+{C151}, a great hunt! Please join me again next time.
+
+@10024.3
+Surveying the land, riding the fields... hunting teaches more than the hunt itself.
+
+@10024.4
+Without a good master the hawk does not thrive. I seem to be a good master.
+
+@10024.5
+I have become one with the hawk. All thanks to my instructor.
+
+@10024.6
+Hawking is fun... no, excellent training, indeed. {C151}
+
+@10024.7
+Let me take the hawk's work as my own example.
+
+@10024.8
+Beyond the catch, surveying the domain will help in governing.
+
+@10024.9
+Understand the hawk's heart, understand the people's heart. That is what I take from this.
+
+@10025
+Treat retainers as you treat the hawk. That is the lesson.
+
+@10025.1
+A good or poor master decides how well his servants work.
+
+@10026
+............ ...Tired... ............
+
+@10026.1
+I was simply not in the right frame of mind for hawking.
+
+@10026.2
+I have no use for something that is neither play nor training.
+
+@10026.3
+Being fed by a beast, as it were... I cannot like it.
+
+@10026.4
+If the hawk is poor, nothing can be done. That is all there is to it...
+
+@10026.5
+I am not yet a complete person. A hawk has taught me...
+
+@10026.6
+Dear me... I have lost my supper tonight...
+
+@10026.7
+To be scorned by a hawk means my training is lacking.
+
+@10026.8
+I cannot even control one hawk... I am losing confidence in keeping my people safe...
+
+@10026.9
+A warrior who cannot master hawking... How shameful...
+
+@10027
+Handling a hawk and handling retainers are not the same...
+
+@10027.1
+Little game and only toil left. I feel as if I lost a battle...
+
+@10028
+...The abacus... ...is a tool of arithmetic... ...Arithmetic runs through all things...
+
+@10028.1
+I am only a humble practitioner, but I shall teach you.
+
+@10028.2
+This abacus is for calculating numbers beyond the fingers of your hands.
+
+@10028.3
+A tool from the continent is just right for an instructor like me.
+
+@10028.4
+With some talent you will handle this tool in no time.
+
+@10028.5
+Fraud comes from logic, logic from arithmetic. The abacus teaches much.
+
+@10028.6
+Ever been cheated of money by a merchant? Then you should learn this.
+
+@10028.7
+There is plenty that needs calculating. Be sure to learn it.
+
+@10028.8
+From counting koku to a sake shop's bill, one abacus is all you need.
+
+@10028.9
+Learn the abacus and counting on your fingers will seem childish.
+
+@10029
+A man who cannot count cannot be trusted with governing. Apply yourself.
+
+@10029.1
+Having no abacus skills in the clan is a disgrace. Never neglect this.
+
+@10029.2
+Rice, gold, foot soldiers, horses, matchlocks: all need counting.
+
+@10030
+Both for serving the clan and for the family's living, counting is essential.
+
+@10030.1
+I will teach {C4} with special care and patience.
+
+@10030.2
+Learning the abacus may awaken a new talent in you.
+
+@10031
+Watch my fingers... ............ ...Watch closely...
+
+@10031.1
+The abacus is my speciality. I am just the right instructor.
+
+@10031.2
+Why am I a master of the abacus?... Training, of course.
+
+@10031.3
+Can you keep up with my abacus, said to be swift as the wind?
+
+@10032
+............ {C151}......... ...It is done...
+
+@10032.1
+Here is the answer. Correct? This too is thanks to your guidance.
+
+@10032.2
+How handy. Counting on fingers seems foolish now.
+
+@10032.3
+Correct again? This is too easy. Make it a little harder.
+
+@10032.4
+I am quite used to it now. I could even calculate without the abacus.
+
+@10032.5
+This will surely help with koku and gold calculations.
+
+@10032.6
+I have the answer. {C154}, correct? Oh, so very easy. {C151}
+
+@10032.7
+If I may begin... Here is the answer. Oh, easy, easy.
+
+@10032.8
+Sums are so easy this way. The abacus is truly fearsome.
+
+@10032.9
+{C154}, correct again. I was poor at arithmetic, but have improved a lot.
+
+@10033
+Compared to other things, the abacus is nothing... Correct again.
+
+@10033.1
+Skilled like this, I will not trouble the clan with extra work.
+
+@10033.2
+These problems are easier by counting on fingers. Make them harder.
+
+@10034
+{C4}, give me a harder problem.
+
+@10034.1
+I have improved a great deal. {C4}, shall we race to solve them?
+
+@10034.2
+{C151}, easy, easy. Quickly, the next problem.
+
+@10035
+...Slow... ............ ...and wrong, too...
+
+@10035.1
+I understand how it works, but my fingers cannot keep up.
+
+@10035.2
+Flicking these tiny beads one by one is tedious.
+
+@10035.3
+Which problem is this?... What, only this many solved?
+
+@10035.4
+To be scolded over a difference of one or two. How unfair.
+
+@10035.5
+This digit goes like so... carry the 1... Ah... a mistake...
+
+@10035.6
+...What time is it?... Ah, no, I have lost count.
+
+@10035.7
+...If I may begin... ...Ah... the digit... ...It is hopeless...
+
+@10035.8
+Do not talk to me... ...I have lost count...
+
+@10035.9
+My... my fingers... They have cramped... A rest, please...
+
+@10036
+Does {C5} do such tedious work all the time? ...
+
+@10036.1
+Daimyo fighting over provinces, struggling with such tiny beads...
+
+@10036.2
+If I may begin... If I may begin... Ah... it goes nowhere...
+
+@10037
+This {C1} cannot do it as well as {C4}.
+
+@10037.1
+{C4}, please speak a little more slowly.
+
+@10038
+............ ...I have confidence in arithmetic now...
+
+@10038.1
+Thank you for your patient guidance. I am confident in arithmetic now.
+
+@10038.2
+I feel I can do the sums I hated. {C151}
+
+@10038.3
+Perhaps I have an affinity for things from the continent.
+
+@10038.4
+Arithmetic holds no fear now. Next I shall cheat the merchants.
+
+@10038.5
+Now merchants will no longer cheat me.
+
+@10038.6
+The click of the abacus sounds pleasant now.
+
+@10038.7
+Now I have a skill the others in the clan lack.
+
+@10038.8
+With confidence in arithmetic, governing will go better too.
+
+@10038.9
+Even the tedious koku sums go much faster now.
+
+@10039
+Now I need not feel inferior to the others in the clan.
+
+@10039.1
+From now on I can work out my own domain's taxes and tribute.
+
+@10040
+...Arithmetic is beyond me after all... ...Hopeless...
+
+@10040.1
+My apologies... I wasted your time...
+
+@10040.2
+Tonight I shall be haunted by abacus beads.
+
+@10040.3
+Such a lowly foreign tool does not suit me... That is all.
+
+@10040.4
+I heard the abacus was hard, but not this hard... I was naive.
+
+@10040.5
+I fear I will be uneasy bargaining with merchants...
+
+@10040.6
+All I can use this abacus for is scratching my back...
+
+@10040.7
+With these fingers, I would need a bigger abacus to flick the beads.
+
+@10040.8
+Serving as I do now is enough, abacus or no abacus.
+
+@10040.9
+I know people have strengths and weaknesses, but I cannot accept such a poor result.
+
+@10041
+I have never heard of anyone conquering a realm with an abacus. Without it...
+
+@10041.1
+No head for the abacus, I could never be a merchant... I am a born daimyo after all.
+

@@ -1,0 +1,300 @@
+@15000
+Amemori Yahyōe\n?-?
+
+@15001
+Asai retainer. Served Asai Hisamasa as a go-between and held weight among the Asai retainers. As a banner commander of the Asai he distinguished himself in the wars with the Rokkaku.
+
+@15002
+Wakizaka Yasuharu\n1554-1626
+
+@15003
+One of the Seven Spears of Shizugatake. Followed Hideyoshi's Chūgoku campaign and killed the "Red Demon" Akai Naomasa. Switched from West to East at Sekigahara and kept his fief afterwards.
+
+@15004
+Tanaka Yoshimasa\n1548-1609
+
+@15005
+First lord of Yanagawa, Chikugo. Recommended by Ishida Mitsunari, he became Hidetsugu's chief retainer with 100,000 koku, then Hideyoshi's direct vassal after Hidetsugu's suicide. Sided with the East at Sekigahara and captured Mitsunari.
+
+@15006
+Terasawa Hirotaka\n1563-1633
+
+@15007
+Toyotomi retainer. Helped build Nagoya Castle in Hizen, the base for the Korean campaign. After Hideyoshi's death he befriended Tokugawa Ieyasu and sided with the East at Sekigahara.
+
+@15008
+Mashita Nagamori\n1545-1615
+
+@15009
+Toyotomi retainer; one of the Five Magistrates, skilled at land surveys. Handled administration and military affairs in Korea. Took his own life, taking responsibility when his son Moritsugu joined the castle side in the Ōsaka campaigns.
+
+@15010
+Miyabe Keijun\n1528-1599
+
+@15011
+A Hieizan monk who returned to lay life and served Asai Nagamasa. Surrendered to Nobunaga's Odani army and led Hideyoshi's Chūgoku campaign vanguard. After the war he became lord of Tottori Castle.
+
+@15012
+Kutsuki Tanetsuna\n?-?
+
+@15013
+When Miyoshi Motonaga stormed Kyōto, he sheltered the fleeing Shogun Ashikaga Yoshiharu in his residence. In the Gamō Hidenori-Takasato dispute he backed Takasato for the Rokkaku.
+
+@15014
+Shinjō Naotada\n1542-1620
+
+@15015
+Toyotomi retainer. Formerly under Ashikaga Yoshiharu, then Nobunaga and Hideyoshi; went to Korea in the Bunroku campaign. Skilled in letters and arms, famed as a warrior who knew right conduct.
+
+@15016
+Toda Katsushige\n?-1600
+
+@15017
+Served Niwa Nagahide and Nagashige, then Hideyoshi after his house's internal strife. Fought in the Kyūshū and Odawara campaigns. Joined the West at Sekigahara and died in battle.
+
+@15018
+Shindō Sadaharu\n?-1551
+
+@15019
+Senior retainer called, with the Gotō, one of the "Two Fujis of the Rokkaku". Handled talks with the Hongan-ji and shogunate and mediated the Enryakuji-Hokke dispute; a skilled diplomat.
+
+@15020
+Rokkaku Yoshiharu\n1545-1612
+
+@15021
+Eldest son of Rokkaku Yoshikata. Killed the senior Gotō house and lost his retainers' trust. Beaten by Nobunaga's march on the capital, he fled to the Takeda. After Takeda fell he became one of Hideyoshi's companions.
+
+@15022
+Yamazaki Kataie\n1547-1591
+
+@15023
+Rokkaku retainer. Fell out with his lord Yoshiharu and left to serve Nobunaga. After Honnōji he served Hideyoshi, fought at Komaki-Nagakute and became lord of Sanda Castle, Settsu.
+
+@15024
+Mikumo Sadamochi\n?-?
+
+@15025
+Rokkaku retainer. The Mikumo were an old Kōka local house based at Mikumo, hereditary Rokkaku retainers. Fought Shibata Katsuie in the Battle of Yasugawa and died.
+
+@15026
+Mikumo Shigemochi\n1540-1603
+
+@15027
+Second son of Mikumo Sadamochi; took over the house after his brother Kenmochi died. Signed the "Rokkaku Code" with his father. After the Rokkaku fell he was a rōnin, later serving Oda Nobukatsu and Gamō Ujisato.
+
+@15028
+Kawada Nagachika\n?-1581
+
+@15029
+Uesugi retainer from Ōmi. Kenshin saw his talent on a visit to the capital and brought him to Echigo. Contributed greatly to Kenshin's Hokuriku campaigns. Kagekatsu grieved deeply at his death.
+
+@15030
+Gamō Sadahide\n1508-1579
+
+@15031
+Rokkaku retainer. Won fame as Sadayori's vanguard everywhere. In the 1563 Kannonji Disturbance he mediated between his lord Yoshiharu and the retainers.
+
+@15032
+Gamō Katahide\n1534-1584
+
+@15033
+Rokkaku senior retainer who signed the "Rokkaku Code". Resisted Nobunaga's march on the capital and lost. Sent his heir Ujisato as hostage for peace and kept his fief.
+
+@15034
+Mitsubuchi Harukazu\n1500-1570
+
+@15035
+Father of Hosokawa Fujitaka. A shogunate magistrate who served three shoguns, Yoshiharu, Yoshiteru and Yoshiaki. When Hosokawa Harumoto invaded Kyōto he defended but lost and fled to Ōmi.
+
+@15036
+Kyōgoku Takatomo\n1572-1622
+
+@15037
+Son of Kyōgoku Takayoshi; full brother of Takatsugu. Served Hideyoshi and joined the East at Sekigahara. After the war he persuaded his brother, who had fled to Kōyasan, to serve the Tokugawa.
+
+@15038
+Naitō Kunisada\n?-1553
+
+@15039
+Hosokawa retainer. Grew steadily more independent, then turned on Harumoto for Miyoshi Nagayoshi. On Nagayoshi's order he attacked the Hatano of Tamba, but lost and died.
+
+@15040
+Hatano Munetaka\n?-?
+
+@15041
+A brave general nicknamed "Tamba Demon". Went to dissuade his ally Asakura Yoshikage from fighting Oda Nobunaga, but was caught in the battle and killed.
+
+@15042
+Hatano Harumichi\n?-?
+
+@15043
+Took advantage of the Hosokawa house's feud to firm his hold on Tamba. Sided with the Hosokawa in the Harumoto-Nagayoshi war. Held Yakami Castle but surrendered to Matsunaga Hisahide of the Miyoshi.
+
+@15044
+Hatano Munenaga\n?-1579
+
+@15045
+Hatano kinsman, called the West Hatano. Based at Hikami Castle, he helped the main line rule Tamba. Attacked by Akechi Mitsuhide's Tamba force and beaten; Munenaga and his son killed themselves.
+
+@15046
+Momii Norinari\n?-1576
+
+@15047
+Hatano retainer, famed for bravery; with "Red Demon" Akai Naomasa he was called the "Blue Demon". Resisted Hideyoshi's Chūgoku army but lost and died at Momii Castle.
+
+@15048
+Miyoshi Masanaga\n?-1549
+
+@15049
+Hosokawa retainer. Slandered Miyoshi Nagayoshi to his lord Harumoto, sparking Nagayoshi's revolt. Fought Nagayoshi in Settsu and was killed. Studied tea under Takeno Jōō and owned many famed pieces.
+
+@15050
+Miyoshi Yasunaga\n?-?
+
+@15051
+Uncle of Miyoshi Nagayoshi, well known by his name "Shōgan". Beaten by Nobunaga's army, he became his vassal and drew many Awa and Sanuki local lords to Nobunaga. After Honnōji he followed Hideyoshi.
+
+@15052
+Hosokawa Akimoto\n1548-1592
+
+@15053
+Eldest son of Hosokawa Harumoto. Raised almost as a hostage under Miyoshi Nagayoshi. Followed Nobunaga on his march to Kyōto, married his sister Oinu and played kemari with him.
+
+@15054
+Miyoshi Yoshioki\n1542-1563
+
+@15055
+Eldest son of Miyoshi Nagayoshi. Won battles against the Rokkaku and Hatakeyama and was a worthy heir, but died suddenly at 22. One theory says Matsunaga Hisahide poisoned him.
+
+@15056
+Miyoshi Masakatsu\n1536-1631
+
+@15057
+Son of Miyoshi Masanaga; fought Miyoshi Nagayoshi. After Nagayoshi's death he made peace with the Miyoshi Three. Later surrendered to Nobunaga and received lands in Settsu.
+
+@15058
+Iwanari Tomomichi\n?-1573
+
+@15059
+One of the Miyoshi Three, treated like family. Surrendered to Nobunaga's army, but when Ashikaga Yoshiaki rose he joined him in Yodo Castle. Attacked by Nobunaga and killed.
+
+@15060
+Shimozuma Yoritsugu\n?-?
+
+@15061
+Priest-warrior of Ishiyama Hongan-ji, called Hyōgo. Led the Ikkō warrior monks. Versed in tea ceremony, he reportedly kept company with the Tennōjiya of Sakai.
+
+@15062
+Shimozuma Nakataka\n1551-1616
+
+@15063
+Hongan-ji priest-warrior active in the Ishiyama War. In the peace between Nobunaga and the Hongan-ji he signed in blood for Kennyo. Skilled at Noh and wrote the "Dōmai Shō".
+
+@15064
+Ikeda Nobumasa\n?-1548
+
+@15065
+Warrior of Settsu, favoured by Hosokawa Harumoto and the shogun. When Miyoshi Nagayoshi backed Hosokawa Ujitsuna against Harumoto, he sided with Ujitsuna and lost; ordered by Harumoto to kill himself.
+
+@15066
+Ikeda Nagamasa\n?-1563
+
+@15067
+Son of Ikeda Nobumasa. Succeeded when his father was made to kill himself on Hosokawa Harumoto's order. Briefly dominated western Settsu, then followed Miyoshi Nagayoshi.
+
+@15068
+Ikeda Katsumasa\n?-1578
+
+@15069
+Son of Ikeda Nagamasa. Resisted Nobunaga's Kinai invasion to the last, then surrendered. Later named one of the "Three Governors of Settsu" with Itami Chikaoki and Wada Koremasa, serving under Nobunaga.
+
+@15070
+Ikeda Tomomasa\n?-1603
+
+@15071
+Second son of Ikeda Nagamasa; served Nobunaga with his brother Katsumasa. When strife hit the Ikeda and his brother fled, he took over. Then allied with the Miyoshi Three against Nobunaga.
+
+@15072
+Nakagawa Kiyohide\n1542-1583
+
+@15073
+Oda retainer; under Araki Murashige but parted from him at the revolt. Active at Yamazaki. At Shizugatake he held a forward fort and was attacked and killed by Sakuma Morimasa.
+
+@15074
+Hatakeyama Masakuni\n?-1550
+
+@15075
+Younger brother of Hatakeyama Tanenaga. Took over after his brother's death as Kawachi governor, and held Takaya Castle. Fought the Miyoshi at Shariji and lost; died in Kii three years later.
+
+@15076
+Yusa Naganori\n?-?
+
+@15077
+Hatakeyama retainer and father-in-law of Miyoshi Nagayoshi. Allied with Yamato's Tsutsui and struggled to rule Kawachi. Said to have been assassinated by agents of the anti-Nagayoshi faction.
+
+@15078
+Hatakeyama Akitaka\n?-1574
+
+@15079
+Second son of Hatakeyama Masakuni. When his brother Takamasa was driven from Kawachi by the Yusa and others, Nobunori's party welcomed him as lord of Takaya Castle. He plotted to kill Nobunori but was killed instead.
+
+@15080
+Yusa Nobunori\n?-1572
+
+@15081
+Hatakeyama retainer, Kawachi deputy governor. Exiled his lord Takamasa to Kii and set up Takamasa's brother Akitaka. Later killed Akitaka too, but was himself killed by Nobunaga.
+
+@15082
+Yasumi Naomasa\n?-1571
+
+@15083
+Hatakeyama retainer, Kawachi deputy governor. Fought Miyoshi Nagayoshi of Settsu many times but never won. Surrendered to Nobunaga's army and fought the Hongan-ji under him.
+
+@15084
+Susukida Kanesuke\n?-1615
+
+@15085
+Toyotomi retainer. Held Bakurōgafuchi Fort in the Winter Siege of Ōsaka but lost it and was mocked as "Bitter-orange Warrior". Fought bravely to clear his name in the Summer Siege and died.
+
+@15086
+Ōno Harunaga\n?-1615
+
+@15087
+Toyotomi retainer. After Katagiri Katsumoto left Ōsaka Castle he became the Ōsaka side's central figure and led the councils of war in both sieges. Died with Toyotomi Hideyori at the fall of Ōsaka.
+
+@15088
+Kizawa Nagamasa\n?-1542
+
+@15089
+Served in turn the Hatakeyama, Hosokawa Takakuni, Harukuni and Harumoto; when he built Shigisan Castle in Yamato he was at odds with Harumoto too. Sided with Hatakeyama Masakuni, fought the Miyoshi and died.
+
+@15090
+Matsunaga Nagayori\n?-?
+
+@15091
+Younger brother of Matsunaga Hisahide. Served Miyoshi Nagayoshi as army commander in Yamashiro. Expanded into Tamba, his power greater than his lord's.
+
+@15092
+Matsunaga Hisamichi\n?-1577
+
+@15093
+Eldest son of Matsunaga Hisahide. He followed his father in everything: the murder of Shogun Ashikaga Yoshiteru, surrender to Nobunaga and revolt. At the end he killed himself with his father at Shigisan Castle, Yamato.
+
+@15094
+Takayama Tomoteru\n?-1596
+
+@15095
+Christian lord of Takatsuki, Settsu. Joined Araki Murashige's revolt against Nobunaga. When Murashige fled, he was entrusted to Shibata Katsuie in Echizen, where he did missionary work.
+
+@15096
+Tōchi Tōtada\n?-1545
+
+@15097
+Yamato local lord. Fought the Tsutsui repeatedly but made peace by marrying Tsutsui Junkō's daughter and grew stronger. Skilled at waka, renga and calligraphy, and famed as a man of letters.
+
+@15098
+Tōchi Tōkatsu\n?-1569
+
+@15099
+Son of Tōchi Tōtada; lord of Ryūōzan Castle, Yamato. A Tsutsui retainer, he submitted to the invading Matsunaga. Later overwhelmed by the Tsutsui, now allied with the Miyoshi Three, he moved to Tōchi Castle.
+

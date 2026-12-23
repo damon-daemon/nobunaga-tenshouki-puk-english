@@ -1,0 +1,12 @@
+# castle types: words drawn after a castle name (code refs; names.py CASTLE_TYPES reads these)
+PROG:8015c1b8	 Gobō
+PROG:8015c1c0	 Temple
+PROG:8015c1c4	 Palace
+PROG:8015c1cc	 Hall
+PROG:8015c1d0	 Castle
+# castle types as a list (data refs, castle rename)
+PROG:8015ce90	Palace
+PROG:8015ce98	Hall
+PROG:8015ce9c	Gobō
+PROG:8015cea4	Temple
+PROG:8015cea8	Castle

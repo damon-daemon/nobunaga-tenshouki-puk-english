@@ -1,0 +1,37 @@
+# ui5: centred labels the first scan missed (padding spaces; session 13)
+PROG:80019a68	Castle
+PROG:80019a74	Corps
+PROG:8001a1f8	{C0}     OK
+PROG:8001a8ec	Rank
+PROG:8001ab50	Lord
+PROG:8001ab60	Corps
+PROG:8001ab80	Castle
+PROG:8001aefc	Princess
+PROG:8001af4c	Daimyo
+PROG:8001af5c	Castle
+PROG:8001af78	{C0}     OK
+PROG:8001b674	{C0}Qty
+PROG:8001b68c	{C0}Rice
+PROG:8001b698	{C0}Gold
+PROG:8001b8c0	{C0}Treasure
+PROG:8001b8e0	{C0}Princess
+PROG:8001b8ec	{C0}Officer
+PROG:8001bbf0	{C0}Gold
+PROG:8001bbfc	{C0}Rice
+PROG:8001c3e8	{C0}Castle
+PROG:8001c740	Castle  Temple
+PROG:8001cb84	{C0}Prize
+PROG:8001ccc8	{C0}     OK
+PROG:8001ccd8	{C0}Seat
+PROG:8001ccf8	{C0}Corps
+PROG:8001cd3c	{C0}Main
+PROG:8001cd4c	{C0}Daimyo
+PROG:8015c5d0	Rice
+PROG:8015c5f0	Gold
+PROG:8015c6c8	Rice
+PROG:8015c6e8	Gold
+PROG:8015c804	Gold
+PROG:8015c80c	Rice
+PROG:8015ca2c	Prov.
+PROG:8015cb38	{C0}Brief
+PROG:8015d09c	{C0}Gold

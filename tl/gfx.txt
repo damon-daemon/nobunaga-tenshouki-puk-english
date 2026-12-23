@@ -1,0 +1,58 @@
+# Baked-in graphics text (tools/gfx.py). IMAGE[/spot]<TAB>English
+# CELLX.141-156: corps numerals 1-8 (orange / white pairs); 157 = 可 (yes), 158-160 = 否 (no)
+CELLX.141	1
+CELLX.142	1
+CELLX.143	2
+CELLX.144	2
+CELLX.145	3
+CELLX.146	3
+CELLX.147	4
+CELLX.148	4
+CELLX.149	5
+CELLX.150	5
+CELLX.151	6
+CELLX.152	6
+CELLX.153	7
+CELLX.154	7
+CELLX.155	8
+CELLX.156	8
+CELLX.157	OK
+CELLX.158	NO
+CELLX.159	NO
+CELLX.160	NO
+# INITSP: command cross (spots up right down left = Corps Castle Info Options) and tabs (24 px / 32 px)
+INITSP.cross/0	CRP
+INITSP.cross/1	CAS
+INITSP.cross/2	INF
+INITSP.cross/3	OPT
+INITSP.tab24/0	Corps
+INITSP.tab24/1	Castle
+INITSP.tab24/2	Info
+INITSP.tab24/3	Opt.
+INITSP.tab32/0	Corps
+INITSP.tab32/1	Castle
+INITSP.tab32/2	Info
+INITSP.tab32/3	Options
+# SHOKI: title menu (normal, highlighted) and scenario bars (normal, selected)
+SHOKI.menu0	New Game
+SHOKI.menu1	Load Game
+SHOKI.menu2	Officer Files
+SHOKI.menu3	Soundware
+SHOKI.menu4	Quit Game
+SHOKI.menu5	New Game
+SHOKI.menu6	Load Game
+SHOKI.menu7	Officer Files
+SHOKI.menu8	Soundware
+SHOKI.menu9	Quit Game
+SHOKI.scen0	Nobunaga's Birth^(1534)
+SHOKI.scen1	Coming of Age^(1546)
+SHOKI.scen2	Battle of Okehazama^(1560)
+SHOKI.scen3	Anti-Nobunaga Net^(1571)
+SHOKI.scen4	Shingen Marches^(1572)
+SHOKI.scen5	Honnōji Incident^(1582)
+SHOKI.scen6	Nobunaga's Birth^(1534)
+SHOKI.scen7	Coming of Age^(1546)
+SHOKI.scen8	Battle of Okehazama^(1560)
+SHOKI.scen9	Anti-Nobunaga Net^(1571)
+SHOKI.scen10	Shingen Marches^(1572)
+SHOKI.scen11	Honnōji Incident^(1582)

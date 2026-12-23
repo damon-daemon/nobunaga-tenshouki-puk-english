@@ -1,0 +1,300 @@
+@11000
+Ōtawara Sukekiyo\n1486-1560
+
+@11001
+One of the Seven Nasu Riders. Killed Ōzeki Masutsugu, lord of Kurobane Castle, and had his own son take over as Ōzeki Takamasu. Married a daughter to Nasu Masasuke, becoming one of the Nasu's foremost men.
+
+@11002
+Nasu Suketane\n?-?
+
+@11003
+Took over when the main-line Nasu head Takasuke was murdered by Utsunomiya Hirotsuna. Shimotsuke's lords and clans feuded fiercely, but the Nasu spent their days fighting the Utsunomiya.
+
+@11004
+Ōtawara Harukiyo\n1567-1631
+
+@11005
+One of the Seven Nasu Riders. Grandson of Ōtawara Sukekiyo and eldest son of Tsunakiyo. After the Odawara campaign Hideyoshi confirmed his fief; joined the East at Sekigahara, and Ieyasu confirmed it again.
+
+@11006
+Ōzeki Takamasu\n1529-1600
+
+@11007
+One of the Seven Nasu Riders; lord of Kurobane Castle. Son of Ōtawara Sukekiyo, who killed Ōzeki Masutsugu, he was adopted into the Ōzeki. Hideyoshi confirmed his fief in 1590.
+
+@11008
+Utsunomiya Okitsuna\n1475-1536
+
+@11009
+20th head of the Utsunomiya. Adopted into the Haga at first, he beat his nephew Tadatsuna of the main line and became head himself. Later fell out with his retainer Haga Takatsune and was killed.
+
+@11010
+Utsunomiya Hisatsuna\n1512-1549
+
+@11011
+21st head of the Utsunomiya. Succeeded his father Okitsuna, killed by Haga Takatsune, and killed Takatsune. Later attacked his old enemy Nasu Takasuke, was heavily defeated, and died in battle.
+
+@11012
+Haga Takatsune\n?-1541
+
+@11013
+Utsunomiya retainer. Resentful that a kinsman was killed by the Utsunomiya, he killed his lord Okitsuna, but was himself killed by Okitsuna's son Hisatsuna.
+
+@11014
+Haga Takatsugu\n?-1592
+
+@11015
+Utsunomiya retainer. Served Hirotsuna and Kunitsuna, running the house's affairs. Troubled by policy toward the Hōjō, he reportedly worked hard to ally with the Satake and Yūki.
+
+@11016
+Haga Takatake\n1572-1612
+
+@11017
+Third son of Utsunomiya Hirotsuna. Took over the Haga and served as right hand to his brother Kunitsuna. After the Utsunomiya were stripped of their fief, he often offered petitions at Ise's Naikū to restore the house.
+
+@11018
+Oyama Takatomo\n1508-1574
+
+@11019
+Second son of Yūki Masatomo; took over the Oyama. Worked with his brother Yūki Masakatsu to restore Oyama power. Allied with Hōjō Ujiyasu, ushering in a stable period for the Oyama.
+
+@11020
+Oyama Hidetsuna\n?-1602
+
+@11021
+Son of Oyama Takatomo. Caught between the Uesugi and Hōjō, he repeatedly submitted and defected. Fought his brother Yūki Haruomo often; as a Hōjō vassal, lost his fief to Toyotomi Hideyoshi.
+
+@11022
+Mizunoya Masamura\n1521-1596
+
+@11023
+Lord of Shimodate Castle in Hitachi. First a Yūki vassal, he took the name Banryūsai. Hideyoshi confirmed his fief. Handed the headship to his brother Katsutoshi and retired to Shimohisada Castle in Shimotsuke.
+
+@11024
+Yura Narishige\n1506-1578
+
+@11025
+Lord of Nitta Kanayama Castle in Kōzuke. Marched jointly with Uesugi Kenshin to hinder the Hōjō and Takeda invasion of the Kantō. In 1566 he submitted to the Hōjō, then handled alliance talks with the Uesugi.
+
+@11026
+Fujita Yasukuni\n?-1555
+
+@11027
+Yamanouchi Uesugi retainer. Surrendered to Hōjō Ujiyasu's invading army in Musashi. When Ujiyasu's third son Ujikuni married Yasukuni's daughter and took over the Fujita, he moved to Yōdo Castle and changed his name to Yōdo.
+
+@11028
+Obata Nobusada\n1540-1592
+
+@11029
+Takeda retainer, serving as a western Kōzuke vanguard. Later switched lords to Takigawa and Hōjō; surrendered to Tokugawa Ieyasu in the Odawara campaign. Afterwards lived with his old friend Sanada Masayuki.
+
+@11030
+Yura Kunishige\n1550-1611
+
+@11031
+Son of Yura Narishige. Beaten by the Hōjō, he lost his domain and became their retainer. His kin did well in the Odawara campaign, so Hideyoshi granted him a fief.
+
+@11032
+Nagao Norinaga\n1503-1550
+
+@11033
+Ashikaga Nagao; steward of the Yamanouchi Uesugi. At the coming-of-age of Koga Kubō Takamoto's son Kameōmaru, he secured a character from Shogun Yoshiharu, giving rise to the name Ashikaga Harauji.
+
+@11034
+Nagao Kagenaga\n1527-1569
+
+@11035
+Ashikaga Nagao. First took the name "Masanaga" with a character from Uesugi Norimasa. After the 1569 Echigo-Sagami peace he worked with Yura Narishige to mediate between the Uesugi and Hōjō.
+
+@11036
+Nagao Akinaga\n?-1621
+
+@11037
+Second son of Yura Narishige; married Nagao Kagenaga's daughter and took over the Nagao. Served the Hōjō and fought Hideyoshi's Odawara army. After the Hōjō fell he became a wanderer.
+
+@11038
+Nagano Narimori\n1546-1563
+
+@11039
+Yamanouchi Uesugi retainer. Succeeded his father Narimasa as lord of Minowa Castle. Hit by Takeda Shingen's fierce drive to take Kōzuke, he defended desperately but failed and took his own life.
+
+@11040
+Yazawa Yoritsuna\n1518-1597
+
+@11041
+Sanada retainer; uncle of Sanada Masayuki. After Masayuki took Numata Castle he became its castellan, and held the castle in the First Battle of Ueda. Said to be a brave warrior.
+
+@11042
+Sanada Masateru\n1543-1575
+
+@11043
+Second son of Sanada Yukitaka. Fought in many battles with his brother Nobutsuna. Beat Hōjō Ujiteru in the Odawara castle fighting. Died alongside Nobutsuna at Nagashino.
+
+@11044
+Yazawa Yorisada\n1553-?
+
+@11045
+Son of Yazawa Yoritsuna, as brave as his father. At the Battle of Kandagawa he is said to have swung a great naginata by its butt end in one hand and cut down enemies.
+
+@11046
+Numata Akiyasu\n?-?
+
+@11047
+Lord of Numata Castle in Kōzuke. Submitted to Uesugi Kenshin when he marched into the Kantō. Later, wanting his youngest son Kageyoshi to succeed, he killed his eldest Tomonori, angered his retainers and fled to Aizu.
+
+@11048
+Suzuki Shigenori\n1547-1589
+
+@11049
+Sanada retainer; castellan of Nakurumi Castle in Kōzuke. Beaten in a surprise attack by Hōjō retainer Inomata Kuninori, he took his own life. This gave Hideyoshi his pretext for the Odawara campaign.
+
+@11050
+Numata Sukemitsu\n?-?
+
+@11051
+Strategist of Tsugaru Tamenobu. Gave great service in Tamenobu's unification of Tsugaru with tireless activity. Stayed behind the scenes to the end, a pillar of the Tsugaru who devoted himself wholly to them.
+
+@11052
+Tōyama Tsunakage\n?-1564
+
+@11053
+Hōjō retainer; leader of the Edo retainers. Invited the renga master Sōboku to Edo Castle for a renga party. Joined the Second Battle of Kōnodai in the vanguard and died fighting hard in vain.
+
+@11054
+Ōta Suketaka\n?-1547
+
+@11055
+Once an Ōgigayatsu Uesugi retainer. Secretly sided with Hōjō Ujitsuna, seized Edo Castle and drove his lord Tomooki to Kawagoe. The Hōjō treated him coldly, and he died of illness in despair.
+
+@11056
+Tōyama Masakage\n?-1580
+
+@11057
+Hōjō retainer. After his father Tsunakage fell at Kōnodai he took over as castellan of Edo. Received a character "Masa" from his lord Ujimasa. Guided Ieyasu around Edo Castle when he entered the Kantō.
+
+@11058
+Ōta Yasusuke\n1531-1581
+
+@11059
+Son of Ōta Sukeyori. Joined his father in defecting to the Hōjō, but resented Ujiyasu's treatment and went over to the Satomi, fighting the Hōjō thereafter. Said to have had the strength of thirty men.
+
+@11060
+Inomata Kuninori\n?-1590
+
+@11061
+Hōjō retainer. Seized Nakurumi Castle, a Sanada branch castle in Kōzuke, on his own initiative; the incident became Hideyoshi's pretext for the Odawara campaign. Crucified after Odawara fell.
+
+@11062
+Nanbata Yoshikane\n?-?
+
+@11063
+Ōgigayatsu Uesugi retainer. At Kawagoe he rallied his side but was utterly crushed. Even after many retainers left the Ōgigayatsu Uesugi, he held Matsuyama Castle to the death.
+
+@11064
+Uesugi Tomosada\n1525-1546
+
+@11065
+Son of Ōgigayatsu Uesugi Tomooki. In 1545 he joined Imagawa Yoshimoto to attack the Hōjō's Kawagoe Castle from both sides, but it held. The next year Ujiyasu's surprise attack on the relief force killed him.
+
+@11066
+Ōta Sukeyori\n?-1541
+
+@11067
+Ōgigayatsu Uesugi retainer; lord of Iwatsuki Castle in Musashi. Retainers defected to Hōjō Ujitsuna's army and he was briefly driven out. He retook the castle but died of illness soon after.
+
+@11068
+Kajiwara Masakage\n?-1615
+
+@11069
+Second son of Satake retainer Ōta Sukemasa; lord of Kakioka Castle. In 1578 he attacked Oda Ujiharu and took Kidayo Castle.
+
+@11070
+Ueda Tomonao\n1494-1582
+
+@11071
+At first an Ōgigayatsu Uesugi retainer. When Hōjō Ujiyasu advanced into Musashi he became his retainer, one of the outside-province men, entrusted with Matsuyama Castle and devoted to running its castle town.
+
+@11072
+Ueda Norisada\n?-?
+
+@11073
+Hōjō retainer. Like his father Tomonao and brother Nagamori he worked on Matsuyama's castle town and built a new market. Defeated by Hideyoshi's Odawara army; his fate afterwards is unknown.
+
+@11074
+Narita Nagayasu\n1508-1572
+
+@11075
+Yamanouchi Uesugi retainer. After his lord's fall he joined Uesugi Kenshin, but angered Kenshin by rudeness at Tsurugaoka Hachiman Shrine and then joined the Hōjō.
+
+@11076
+Ōishi Sadahisa\n?-1549
+
+@11077
+The Ōishi claim descent from Kiso Yoshinaka. Deputy constable of Musashi under the Ōgigayatsu Uesugi. Yielded to Ujiyasu's attack, left the headship to Ujiyasu's second son Ujiteru and retired.
+
+@11078
+Haga Ujitsugu\n?-1580
+
+@11079
+Hōjō retainer, one of the Matsuyama group. Became lord of Kōkokuji Castle to guard Suruga. When Takeda Shingen invaded Suruga, he brilliantly repelled the Takeda army that pressed Kōkokuji Castle.
+
+@11080
+Andō Yoshinari\n?-1589
+
+@11081
+Hōjō retainer. Served as magistrate of accounts, central to Hōjō administration. Contributed to its growth by devising the "Andō measure", the official rice measure of Hōjō lands.
+
+@11082
+Haga Yasutada\n?-?
+
+@11083
+Son of Haga Ujitsugu; one of the Matsuyama group. Active in domestic affairs, and served as envoy for the Echigo-Sagami and Kai-Sagami alliances, a diplomat of great value to his lord.
+
+@11084
+Hōjō Ujishige\n1536-1578
+
+@11085
+Son of Hōjō Tsunashige. As brave as his father, said to be the Hōjō's fiercest warrior. Held Tamanawa Castle in Sagami and drove off Uesugi Kenshin's invading army, defending successfully.
+
+@11086
+Hōjō Ujikatsu\n1559-1611
+
+@11087
+Son of Hōjō Ujishige. After his father's death he became lord of Tamanawa Castle in Sagami. In Hideyoshi's Odawara campaign he held Yamanaka Castle in Izu, then Tamanawa. After surrendering he served Tokugawa Ieyasu.
+
+@11088
+Kasahara Tsunanobu\n?-?
+
+@11089
+Hōjō retainer. Leading general of the Izu group. As a council member he approved trials together with Shimizu Yasuhide. Some say he was one of the Five Elders.
+
+@11090
+Shimizu Yasuhide\n?-1591
+
+@11091
+Hōjō retainer, one of the Izu group. Ujiyasu's own trusted man, active everywhere. In Hideyoshi's Odawara campaign he held Shimoda Castle in Izu but lost and was confined.
+
+@11092
+Kajiwara Kagemune\n?-?
+
+@11093
+One of the Hōjō navy. Active against the Satomi and Takeda. After the Odawara campaign he went to Kōyasan with Hōjō Ujinao. After Ujinao's death he settled in Kii.
+
+@11094
+Imagawa Ujiteru\n1513-1536
+
+@11095
+Daimyo of Suruga and Tōtōmi. He succeeded as a child, so his mother Jukei-ni was regent. He had only begun ruling himself when he died of illness. With no heir, a succession dispute followed.
+
+@11096
+Abe Motozane\n1513-1587
+
+@11097
+Imagawa retainer. Guarded Sunpu Castle with Okabe Masatsuna, but when Takeda Shingen invaded Suruga he parted from Masatsuna and relied on Tokugawa Ieyasu. A defiant warrior who spent his life fighting the Takeda.
+
+@11098
+Asahina Nobuoki\n1528-1582
+
+@11099
+Imagawa retainer. After the house fell he served Takeda Shingen as a Suruga vanguard, a samurai commander of 150 riders. Beaten by Tokugawa Ieyasu's invading army in Suruga, he took his own life.
+

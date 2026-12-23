@@ -1,0 +1,690 @@
+@7000
+Thank you for granting me an audience.
+
+@7000.1
+I bring a message for {C7} from my lord {020364}.
+
+@7001
+{C7}... Please forgive this sudden visit...
+
+@7001.1
+{C7}... The matter is grave, so I, {020166}, have come in person.
+
+@7002
+{C7}, I come as an envoy of the {020365} clan.
+
+@7002.1
+{C7}, forgive me for coming without any notice.
+
+@7003
+Please accept this {021a}, a gift worthy of {C7}.
+
+@7003.1
+{C12} insisted that {C7} receive this {021a}...
+
+@7003.2
+This {021a} is a small token from the {020365} clan...
+
+@7004
+Oh, from {C13}? What business brings you? Speak.
+
+@7004.1
+An envoy from {C13}, how rare... Well, what is your errand?
+
+@7004.2
+An envoy of {C13}... I can guess, but state your business.
+
+@7005
+{C7}, no stiff greetings. Make yourself at ease.
+
+@7005.1
+{C7}... Spare me the formality. Let me hear your business.
+
+@7005.2
+Oh, {C7}... It has been long. I am glad to see you well.
+
+@7006
+{C7} comes in person? How unusual... So, what is your business?
+
+@7006.1
+The head of a house comes in person? Something is afoot... Tell me.
+
+@7006.2
+Oh, {C7}... What brings you here today?
+
+@7007
+That gift surely comes with a price... Let me hear your business.
+
+@7007.1
+{C151}... Depending on your answer, it may become mine...
+
+@7008
+{C7}, no flattery. Let us come to the point.
+
+@7008.1
+{C151}, {C7} knows well what I want...
+
+@7009
+I cannot give a favourable answer. By the way, will you serve the {020165} clan?
+
+@7009.1
+{C7}... Will you stay and lend strength to your {C1}?
+
+@7009.2
+{020366} makes me laugh... Rather, {020266}, will you serve me?
+
+@7009.3
+I cannot agree... By the way, {020266}, will you serve the {020165} clan?
+
+@7009.4
+So you are {020266}... I like you. Will you serve the {020165} clan?
+
+@7010
+I am unwanted by {C12} anyway... I will gladly serve you.
+
+@7010.1
+Oh! Lord {020266}... I had secretly waited for those words.
+
+@7010.2
+Truth be told, {C13} disappointed me. This is a boat at the ford.
+
+@7011
+You still trust your {C1}...? I will follow {C7}.
+
+@7011.1
+I cannot refuse {C7}'s request... I shall be in your care.
+
+@7012
+I am a daimyo myself! And you try to poach me?
+
+@7012.1
+{C7}... Is this not too much of a jest?
+
+@7012.2
+{020166} owes a great debt to the {020365} clan. Serve another house? Never...
+
+@7012.3
+Raising such talk at a negotiation is rude, is it not?
+
+@7013
+It is too late now... That cannot be done...
+
+@7013.1
+{C7}... Give up. Your {C1} is no longer who he was.
+
+@7014
+Well said, {C7}. You will surely be a pillar of the {020165} clan.
+
+@7014.1
+{C154}, {C7}! You will serve the {020165} clan faithfully?
+
+@7015
+{C154}, {C7}... Tonight let us share sake again after so long.
+
+@7015.1
+{C7}, no need for reserve. There is no formality between us...
+
+@7016
+{C7}... Do you hate your {C1} that much?!
+
+@7016.1
+{C151}, forgive me. But you will regret not joining us someday.
+
+@7016.2
+{C151}... {020266} is a loyal man. I envy {C13}.
+
+@7016.3
+You will not work under {020166}...? What a pity.
+
+@7016.4
+Serve {020166} and rise as you please. Yet you refuse...
+
+@7017
+As expected of {C7}... Now, please accept the {021a}.
+
+@7017.1
+How kind... Then please take this {021a}.
+
+@7018
+A pity... Then I shall take the {021a} home.
+
+@7019
+Which officer will you send as envoy?
+
+@7020
+{020164} was poached by {021a}.
+
+@7021
+There is no one to negotiate with.
+
+@7022
+It is a trifle, but please accept it.
+
+@7023
+I have come to pay my respects.
+
+@7024
+An envoy from {021a} has arrived.
+
+@7025
+Choose the daimyo to negotiate with.
+
+@7026
+Choose the negotiating partner first.
+
+@7027
+There is no daimyo to be a common foe.
+
+@7029
+Choose the daimyo to target for attack.
+
+@7030
+Our policies differ.
+
+@7031
+We are already allied.
+
+@7032
+To free us of worries at our back, this alliance should be made.
+
+@7032.1
+We should surely build good ties with the {020365} clan.
+
+@7033
+I cannot fathom Lord {020365}'s mind. Please do not.
+
+@7033.1
+There is no need to befriend {020365}.
+
+@7033.2
+Please do not.
+
+@7034
+Formed an alliance with {021a}.
+
+@7035
+{021a} promised to turn against %s.
+
+@7036
+Friendship with {021a} has grown.
+
+@7037
+We were flatly refused.
+
+@7038
+We refused them.
+
+@7039
+{020265} and {020365}... let us make a pact for the prosperity of both houses.
+
+@7039.1
+{C7}, please become an ally of the {020365} clan.
+
+@7040
+Join us in marching against the hated {020564}!
+
+@7040.1
+Join us in a secret pact to deal with {020564}.
+
+@7041
+Better relations with the {020265} clan are all we wish.
+
+@7041.1
+Please bring our two houses closer together.
+
+@7042
+I cannot refuse a request from {C7} in person. Agreed.
+
+@7042.1
+Agreed. I cannot refuse {C7}'s request.
+
+@7042.2
+A welcome offer indeed... I accept.
+
+@7042.3
+I am not without objection... but for both our houses, I agree.
+
+@7043
+This is serious, so I cannot answer at once. Please leave for now...
+
+@7043.1
+Even from {C7}, I cannot say yes to this...
+
+@7043.2
+Hmm... I cannot give a favourable answer.
+
+@7043.3
+I cannot answer at once. Leave for today...
+
+@7044
+Before such matters, should our houses not make a pact?
+
+@7045
+Before such matters, should we not plan against {020564}?
+
+@7046
+Before such talk, should our houses not speak and deepen our bond?
+
+@7047
+Now that you say so, that is true. Agreed.
+
+@7047.1
+Agreed. {C12} will surely be glad...
+
+@7047.2
+Agreed. I cannot return empty-handed to {C12}...
+
+@7048
+That cannot be done...
+
+@7048.1
+I cannot answer on my own. Another time...
+
+@7048.2
+Do not dodge the subject... I cannot make such an arrangement.
+
+@7049
+If {020265} and {020365} join forces, we have no rival in the realm!
+
+@7049.1
+As expected of {C7}! It was worth coming to ask.
+
+@7049.2
+My heartiest congratulations.
+
+@7050
+{C151}... With {C2} and {C7} united, nothing can stop us.
+
+@7050.1
+{C7}, please never break your word.
+
+@7051
+{C154}, thank you... It was worth the journey.
+
+@7051.1
+{C154}, {C7}, my thanks.
+
+@7052
+You will not agree...? What a pity.
+
+@7052.1
+{C7}, I only hope you do not regret it later...
+
+@7053
+How can a sparrow know the ambition of a swan?
+
+@7053.1
+You mock {020164}? You have nerve...
+
+@7054
+I cannot talk with a stubborn man... I am leaving.
+
+@7054.1
+{C7}... Surely you are not plotting something wicked again...
+
+@7055
+Choose the daimyo to advise.
+
+@7056
+men
+
+@7056.2
+people
+
+@7057
+Send an envoy and win them over before another house does.
+
+@7057.1
+I agree. The {020365} clan's {C7056} will be convinced too.
+
+@7058
+Useless. The {020365} clan's will to fight is still strong.
+
+@7058.1
+Even the {020365} clan's {C7056} are warriors. I doubt they will yield.
+
+@7059
+Hand over half of the 1st Corps' gold.
+
+@7060
+{021a} has submitted to us.
+
+@7061
+{C7}... Why not live out your days under my banner?
+
+@7061.1
+{C7}, nobly join the {020365} clan's ranks.
+
+@7061.2
+{C7}, join the {020365} clan's vassals. Good treatment is promised.
+
+@7062
+Then I shall serve {C6}.
+
+@7062.1
+I will become a vassal of {C13}, together with {C7}...
+
+@7062.2
+The tide is decided. I humbly accept the offer.
+
+@7062.3
+Nothing more can be done... I will join the {020365} clan.
+
+@7063
+You came all this way to say that...? Leave at once.
+
+@7063.1
+{C7}... Did you think I would yield so easily?!
+
+@7063.2
+Tell {020366} that a fool like him will never make me submit!
+
+@7063.3
+{020266}... I spare your life this time. Begone!
+
+@7063.4
+Preposterous! Someone throw this man out of the castle!
+
+@7064
+I will offer {021a} gold, so please spare me that...
+
+@7065
+Would you settle for {020464} marrying into the {020365} clan?
+
+@7066
+Very well... {020166} is no demon.
+
+@7066.1
+Agreed. {C12} will surely be glad...
+
+@7066.2
+Agreed. I am grateful for your admirable attitude.
+
+@7067
+I did not come to talk of this! Enough... I am leaving!
+
+@7067.1
+I cannot accept such a counter-offer.
+
+@7067.2
+Why dodge the matter...? At this rate the {020265} clan has no future.
+
+@7068
+Oh, {C7}, a fine decision...
+
+@7068.1
+From now on, let us build up the {020365} clan together.
+
+@7068.2
+As fellow vassals of the {020365} clan, I thank you.
+
+@7068.3
+Your brave decision will surely be praised for ages.
+
+@7068.4
+{C154}, I must tell {C12} this good news at once.
+
+@7069
+Even words of sympathy do not reach the stubborn...
+
+@7069.1
+{C7}... Why rush to your death...
+
+@7069.2
+Dear me... This job would take more than one life...
+
+@7069.3
+Dear me... This will surely earn {C12}'s anger...
+
+@7069.4
+{C7}... We will probably meet next on the battlefield.
+
+@7069.5
+Whom will you marry off?
+
+@7070
+Which daimyo will you marry her to?
+
+@7071
+A princess cannot be married to a woman.
+
+@7072
+Already married to another princess.
+
+@7073
+There is no princess.
+
+@7074
+There is no daimyo to marry a princess to.
+
+@7075
+This deepens our bond with the {020365} clan. A fortunate match indeed.
+
+@7075.1
+Lord {020365} will be glad. Peace between {020265} and {020365} is secure.
+
+@7076
+Would Lord {020365} even welcome this match...? Better call it off...
+
+@7076.1
+Lord {020365} is unworthy of the princess... Better call it off...
+
+@7077
+Formed a marriage alliance with {020164}.
+
+@7078
+{C7}, would you take {020466} of our house as your wife?
+
+@7078.1
+As a sign of friendship, our Princess {020466} for {C7}'s wife...
+
+@7079
+Oh... Princess {020466}! A welcome offer. Of course I agree.
+
+@7079.1
+Princess {020466} is said to be a beauty. Worthy of the {020165} clan.
+
+@7080
+I am a woman, you know... I refuse such talk!
+
+@7080.1
+I am not keen on this... Something feels wrong...
+
+@7080.2
+Princess {020466} deserves a better match... I decline.
+
+@7081
+I am relieved to hear that. Let us prepare the bridal procession.
+
+@7081.1
+Gracious words. Now the {020265} and {020365} houses are secure.
+
+@7082
+I see... Does Lord {020265} hold a grudge against the {020365} clan?
+
+@7082.1
+Does the princess displease you, or do you not wish to deepen ties with my lord?
+
+@7083
+Choose the daimyo to break with.
+
+@7084
+The pact with the {020365} clan has served its purpose. It is time to cut ties.
+
+@7084.1
+For our {020265} clan, the pact with the {020365} clan is now useless.
+
+@7085
+We still need the power of {020364}. Reconsider...
+
+@7085.1
+Good faith is the pillar of a realm. {C6} should not break it himself.
+
+@7086
+Broke the alliance with {021a}.
+
+@7087
+Some soldiers and people seem to be growing discontented.
+
+@7088
+Lord {020265}, I am glad to see you well. My congratulations.
+
+@7088.1
+Please forgive this sudden visit.
+
+@7089
+I am honoured by Lord {020265}'s visit. So, what brings you today?
+
+@7089.1
+Make yourself at ease... So, what is the purpose of your visit?
+
+@7090
+I am sorry, but our pact with the {020265} clan ends today.
+
+@7090.1
+I have come to tell you our pact with your house is void.
+
+@7091
+I see... You mean to destroy our house...
+
+@7091.1
+So be it. From tomorrow we are enemies. Next we meet on the battlefield.
+
+@7091.2
+Why, pray? Do you wish to cross blades with our house?
+
+@7091.3
+What... Lord {020365} seems not to know the word good faith.
+
+@7092
+Change is the way of the Sengoku age... Pardon me.
+
+@7092.1
+It pains me, but it is my lord's command. It cannot be helped.
+
+@7093
+With such a gift, the {020365} clan will be a laughing stock in Kyōto.
+
+@7094
+Our standing at Court will rise.
+
+@7095
+It is an honour beyond words to be granted an audience.
+
+@7095.1
+I have come to the Court as envoy of {020364}.
+
+@7096
+I am delighted to find Your Majesty in good health.
+
+@7096.1
+It is an honour beyond words to be granted an audience.
+
+@7097
+This is a token from my lord. Please accept it...
+
+@7097.1
+This is proof of my lord's devotion to the Emperor. Please accept it...
+
+@7098
+It is small, but a mere token. Please accept it...
+
+@7098.1
+It is an unclean thing, so I wonder if it pleases you... Please accept it...
+
+@7099
+My lord always worries for Your Majesty, so he sent me.
+
+@7099.1
+By my lord's order, I came to the Court to enquire after His Majesty.
+
+@7100
+I came to the Court to show my devotion to the Emperor.
+
+@7100.1
+Never forget that I do not forget His Majesty for a moment.
+
+@7101
+Please give my regards to Lord {020365}.
+
+@7101.1
+Do not forget your devotion to the Emperor.
+
+@7102
+Well done. Continue to work for the Court.
+
+@7103
+I appoint you {021a}. {C7101}
+
+@7103.1
+I grant you {021a}. {C7101}
+
+@7104
+I shall grant you {021a}. {C7101}
+
+@7104.1
+I grant you {021a}. {C7101}
+
+@7105
+I have many expenses lately. I would like about {021f} gold.
+
+@7106
+Only this much...? Without another {021f} gold, your sincerity will not show.
+
+@7107
+Oh, I am obliged.
+
+@7107.1
+I shall keep your devotion in my heart.
+
+@7107.2
+I have seen Lord {020365}'s devotion to the Emperor well.
+
+@7108
+I understand your feelings. Next time, give them "form".
+
+@7109
+Such kind words. I have no words of thanks.
+
+@7110
+I am most grateful.
+
+@7110.1
+I shall keep devoting myself to the Emperor.
+
+@7110.2
+I can picture my lord's delight.
+
+@7111
+Regrettably, our house is short of funds as well...
+
+@7112
+For the Emperor, I will gladly prepare the gold.
+
+@7113
+The Court's trust seems to have grown.
+
+@7114
+Appointed to {021a}.
+
+@7115
+Granted {021a}.
+
+@7116
+Trust seems to have deepened further.
+
+@7117
+Declined the Court's offer.
+
+@7118
+{020164} and {020264} have allied.
+
+@7119
+{020264}'s {C1} has married into the {020365} clan.
+
+@7120
+{020164} broke the alliance with {020264}.
+
+@7121
+{020264} surrendered to {020164} and became a vassal.
+

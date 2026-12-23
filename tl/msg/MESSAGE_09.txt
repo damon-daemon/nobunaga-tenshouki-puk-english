@@ -1,0 +1,684 @@
+@9000
+Humble tea master though I am, behold the secrets of the {020165} school. Burn them into your eyes!
+
+@9000.1
+The essence of tea is found in stillness...
+
+@9000.2
+The way of tea begins with courtesy and ends with courtesy.
+
+@9000.3
+Tea need not make you stiff and formal. Not at all.
+
+@9000.4
+What matters in tea is to carry yourself with grace and elegance.
+
+@9000.5
+It is only tea, after all. Don't tense up; relax.
+
+@9000.6
+Straighten your posture and question your own heart. That is the true joy of tea.
+
+@9000.7
+Whisking tea, I find myself thinking of the people, of war, of many things.
+
+@9000.8
+Tea is no mere idle pastime. It is a samurai's accomplishment.
+
+@9000.9
+First, let me see {C7}'s technique. Do your very best.
+
+@9000.10
+Mastering tea is the shortest path to mastering government. Learn it well.
+
+@9001
+I shall teach you what the way of tea is all about.
+
+@9001.1
+I, {020166}, shall teach you the way of tea myself, so take it to heart.
+
+@9001.2
+I see in you a talent for tea, and thus for governing.
+
+@9002
+Now, watch my technique closely, then whisk some tea yourself.
+
+@9002.1
+Even you, {C4}, are master and pupil when it comes to tea.
+
+@9002.2
+{C151}... Who would have thought I'd be whisking tea with {C4}.
+
+@9003
+You are whisking too much foam...
+
+@9003.1
+The spirit of wabi in tea has much in common with the way of government.
+
+@9003.2
+If you calm your heart, you will see what you could not see before.
+
+@9003.3
+I shall pass on all I have mastered of the tea ceremony to {C7}.
+
+@9004
+My heart is soothed... my body is at ease...
+
+@9004.1
+I have mastered tea etiquette. It was most instructive.
+
+@9004.2
+Always rushing about, one truly feels the weight of such quiet moments.
+
+@9004.3
+The dignity and tradition of tea suit me well.
+
+@9004.4
+Even tea is no great matter once you grasp the essentials.
+
+@9004.5
+Learning the heart of tea has opened my eyes anew.
+
+@9004.6
+How deep the way of tea is! I have gained fresh insight.
+
+@9004.7
+I now have manners enough to attend any tea gathering without shame.
+
+@9004.8
+Government and tea are connected at a deep level, it seems.
+
+@9004.9
+Now I have received full mastery of the {020265} school.
+
+@9005
+Well done, {C5}. Through tea I have learned true government.
+
+@9005.1
+Unless one looks from within and not just from the surface, one cannot grasp the essence.
+
+@9005.2
+While whisking tea, I found the answer to a policy that troubled me.
+
+@9006
+Your technique, {C4}: I, {020164}, have learned it well.
+
+@9006.1
+Some day I will surpass you, {C4}, and teach you the tea ceremony.
+
+@9006.2
+In this age of war, how many more times can I whisk tea with {C4}?
+
+@9007
+Ugh, bitter...
+
+@9007.1
+Sitting formally has made my legs go a little numb.
+
+@9007.2
+{C151}, these tea sweets are delicious. Won't you have some, {C7}?
+
+@9007.3
+Such vulgar things are not to my liking.
+
+@9007.4
+Rather than this, I think a warrior's daily training matters more.
+
+@9007.5
+I cannot appreciate refinement, so this only makes my shoulders stiff.
+
+@9007.6
+{C153}... A mellow yet crisp flavour.
+
+@9007.7
+What possible connection is there between tea gatherings and government?
+
+@9007.8
+Tea is fine, but I am rather getting hungry.
+
+@9007.9
+What? What is this ear pick used for?
+
+@9008
+If government skill rose so easily, nobody would struggle.
+
+@9008.1
+I pressed too hard and the tea whisk split.
+
+@9009
+Even if it is your teaching, {C4}, I cannot understand...
+
+@9009.1
+I cannot do it the way {C4} does...
+
+@9010
+I feel I have just glimpsed the entrance to the way of tea.
+
+@9010.1
+I have been reminded how important tea etiquette is.
+
+@9010.2
+I thought tea was merely tiresome, but it is surprisingly deep.
+
+@9010.3
+Even in an age of war, I would not wish to lose this elegant spirit.
+
+@9010.4
+Even among mere tea drinkers, there may be much to learn.
+
+@9010.5
+Whisking tea has shown me how powerless I am.
+
+@9010.6
+Learning wabi, I realise that talking alone will not do.
+
+@9010.7
+The more I learn of tea, the narrower the visible world seems.
+
+@9010.8
+If the world is impermanent, it is only natural that politics shifts as well.
+
+@9010.9
+Tea has taught me that service is not only about flashy exploits.
+
+@9011
+I must put this sensibility from tea to use in government.
+
+@9011.1
+I begin to feel I understand a little of what tea is truly about.
+
+@9012
+Tea ceremony? {C155}
+
+@9012.1
+Perhaps I have not trained enough. I still cannot grasp it.
+
+@9012.2
+This is no time to be fussing over frivolous tea.
+
+@9012.3
+A lowly pastime like tea does not suit me at all.
+
+@9012.4
+Even if tea raised my government skill, what good would it do?
+
+@9012.5
+Perhaps I lacked preparation. The lecture was utterly beyond me.
+
+@9012.6
+This aroma and bitterness... Which province is it from? I cannot tell...
+
+@9012.7
+It seems the tea ceremony is not for me.
+
+@9012.8
+I could not understand it deeply. I feel half-finished.
+
+@9012.9
+Shouldn't a warrior be training his body more?
+
+@9013
+Such lectures strike me as nothing but a bother.
+
+@9013.1
+Hmm, a tea lecture is wasted on me, like a prayer to a horse's ear.
+
+@9014
+Show me whether you have the talent to learn the {020165} school.
+
+@9014.1
+My swordsmanship is self-taught. Precisely because of that, nothing binds it.
+
+@9014.2
+...The basis of swordsmanship is... emptiness of mind...
+
+@9014.3
+A true swordsman must have a sound body and spirit.
+
+@9014.4
+With that stance, you are practically asking the enemy to cut you down.
+
+@9014.5
+Swinging a sword about is quite contrary to my tastes.
+
+@9014.6
+Look, look! Swing like that and flies will land on your blade.
+
+@9014.7
+To master the sword, you must conquer yourself before you conquer your foe.
+
+@9014.8
+This is the high guard, this is the low guard. Thrust, parry, cut.
+
+@9014.9
+A warrior must always hone his skill with the sword.
+
+@9014.10
+The best way to live in an age of war is, after all, swordsmanship.
+
+@9014.11
+To nurture a feel for battle, you must constantly improve your sword spirit.
+
+@9015
+A lord should now and then take up the sword and instruct his men.
+
+@9015.1
+I'll train my dear retainers so that they do not die in vain.
+
+@9015.2
+Whenever you see an opening, come and strike at me.
+
+@9016
+Even you, {C4}... no, precisely because you are {C4}, I will show no mercy.
+
+@9016.1
+In an age of war, there is no place for family feeling. Come at me with all you have!
+
+@9016.2
+As a member of the {020165} clan, honing your sword daily is only natural.
+
+@9017
+{C151}... ...Here I come...
+
+@9017.1
+Behold the sharpness of this blade. There is nothing in this world I cannot cut.
+
+@9017.2
+My sword art is a closely guarded secret, so I cannot teach it easily.
+
+@9017.3
+I have long wanted to cross swords with {C7}.
+
+@9018
+...My... path ahead... is this swordsmanship...
+
+@9018.1
+Thanks to {C7}'s kind and careful teaching, my skill has improved.
+
+@9018.2
+My mighty sword has been honed even further.
+
+@9018.3
+Wielding blades is not to my taste, but it is rather fun.
+
+@9018.4
+{C151} Easy, easy! Hurry and teach me the secret techniques.
+
+@9018.5
+The way of the sword is "training every day."
+
+@9018.6
+I can still go on! One more bout! Come at me!
+
+@9018.7
+In the next battle, I should achieve even greater feats.
+
+@9018.8
+Phew... I have worked up a good sweat.
+
+@9018.9
+Look at this! My sword point has become sharper.
+
+@9019
+Beyond my sword point, I can see a vision of the realm.
+
+@9019.1
+{C151} If only conquering provinces were this easy.
+
+@9019.2
+With this much progress, my vassals can rest easy.
+
+@9020
+Look! My swordsmanship now surpasses yours, {C4}.
+
+@9020.1
+That technique shall be a secret of our clan.
+
+@9020.2
+I can now match {C4} in a bout.
+
+@9021
+Guh... I yield...
+
+@9021.1
+I yield. Please teach me again some day.
+
+@9021.2
+Grr... My true strength is not this poor...
+
+@9021.3
+A sword is so barbaric... It does not suit me.
+
+@9021.4
+Surely I am not lacking in ability. It must be this sword's fault.
+
+@9021.5
+Hmm... I clearly need more training.
+
+@9021.6
+Ah, I yield. As expected of Lord {020265}.
+
+@9021.7
+Battles are fought in groups. One strong man changes nothing.
+
+@9021.8
+I am nowhere near your level yet.
+
+@9021.9
+Good thing it was only practice... In a real fight, my head would have flown.
+
+@9022
+Swordsmanship does not seem to suit me...
+
+@9022.1
+Even if I am weak, it is enough as long as you, {C5}, are strong.
+
+@9022.2
+The way of the sword is deep. I am still far from it.
+
+@9023
+It seems I am not worthy of learning the clan's secret techniques.
+
+@9023.1
+As {C4}'s {C1}, I am deeply ashamed...
+
+@9024
+The secret of the sword is faintly coming into view...
+
+@9024.1
+Thank you for your guidance. I have gained confidence in my sword.
+
+@9024.2
+My skill has improved quite a bit. {C151}
+
+@9024.3
+I have grown more confident with the sword, too.
+
+@9024.4
+{C151} A fine lesson.
+
+@9024.5
+I have improved somewhat. Now I can serve even better.
+
+@9024.6
+How is my progress? I can still grow!
+
+@9024.7
+I should be able to distinguish myself on the battlefield.
+
+@9024.8
+My skill has risen! In the next battle I shall take the enemy general's head.
+
+@9024.9
+The way of the sword is steep. I still lack skill. More training!
+
+@9025
+Through swordsmanship, I have learned what fighting is.
+
+@9025.1
+My skill has risen, but I must take care not to grow arrogant.
+
+@9026
+...... ...Not yet...
+
+@9026.1
+My immaturity is frustrating... I must train harder...
+
+@9026.2
+Hopeless, hopeless! At this level I am not worth mentioning.
+
+@9026.3
+It seems the sword is not for a noble such as myself.
+
+@9026.4
+My true ability is surely not this poor...
+
+@9026.5
+Hmm... I am still immature...
+
+@9026.6
+I was just unwell today, that's all... Truly, truly.
+
+@9026.7
+Perhaps I am better suited to strategy than to swordsmanship...
+
+@9026.8
+Might I never improve at swordsmanship any further...
+
+@9026.9
+I had some confidence in my sword, but it seems I was mistaken.
+
+@9027
+Hmph. Swordsmanship does not suit me.
+
+@9027.1
+Even if my sword does not improve, I can put other paths to use in building the realm.
+
+@9028
+It will be brief, but through the Buddha's way let us train the mind.
+
+@9028.1
+...Thinking matters more than answering the question... Let us begin...
+
+@9028.2
+Please bear with my foolish questions and foolish answers for a while.
+
+@9028.3
+We strain our wits and talk each other down. That is all. Let us begin.
+
+@9028.4
+I dislike quarrelling, but debate is another matter.
+
+@9028.5
+You will probably be talked down by me, but even that is part of training.
+
+@9028.6
+Rank means nothing in debate. Do not hold back.
+
+@9028.7
+This debate teaches the art of befuddling an opponent with the tongue.
+
+@9028.8
+Learn the art of bargaining through this debate and use it to build the realm.
+
+@9028.9
+Debate is best for learning to read the minds of others.
+
+@9028.10
+As you move the body to train it, move the mind through debate.
+
+@9029
+Imagine me a rival daimyo and try to talk me down.
+
+@9029.1
+Debate trains the intellect. Don't hold back; try to talk me down.
+
+@9029.2
+I shall teach you the finer points of bargaining myself.
+
+@9030
+No blood is shed in debate. Do not hold back.
+
+@9030.1
+Kin pitting their wits against each other. How strange.
+
+@9030.2
+Me and {C4} arguing: a true {C161} quarrel.
+
+@9031
+{C151}... ...... ...Here I go...
+
+@9031.1
+You have chosen me as debate master. A keen eye indeed.
+
+@9031.2
+I am well suited to be your teacher in mental training.
+
+@9031.3
+If you can talk me down, your mental training is complete.
+
+@9032
+...I am a poor talker... but I will not... answer wrongly...
+
+@9032.1
+Dull as my wits are, I have given the answer a dullard can give.
+
+@9032.2
+How is that? Can you refute my answer?
+
+@9032.3
+How was my answer? Now it is my turn.
+
+@9032.4
+Such a question is easy for me. Ask something harder.
+
+@9032.5
+Without being swept away by wit or growing proud, I have given my answer.
+
+@9032.6
+An easy question. I could answer a hundred, a thousand of them.
+
+@9032.7
+I see. Truly a trial of wits. Ask me more.
+
+@9032.8
+I am ready. Whatever hard question you ask, I will answer.
+
+@9032.9
+I am getting the knack of reading others' minds... Almost there.
+
+@9033
+A hard question gives me pause... But I have solved it now.
+
+@9033.1
+Do not hold back. Throw harder questions at me.
+
+@9033.2
+Conquering force with wit... I have grasped its essence.
+
+@9034
+Even in debate, answers come more easily against {C4}.
+
+@9034.1
+The questions are easy. Even though we are {C161}, no mercy is needed.
+
+@9034.2
+Even if I talk down {C4}... Still, I am pleased.
+
+@9035
+...I cannot say it... I cannot put it well... I cannot find the words...
+
+@9035.1
+... ... With my intellect, I cannot produce an answer...
+
+@9035.2
+Enough, enough! My head is in a tangle.
+
+@9035.3
+...Please stop... Thinking about it will keep me up at night...
+
+@9035.4
+Given a little more time I could answer, but with so little time...
+
+@9035.5
+...Regrettable... This is beyond my intellect.
+
+@9035.6
+Not that answer... then this one... no, that is wrong too... Hmm...
+
+@9035.7
+I thought it was a mere quarrel, but this is hard.
+
+@9035.8
+If I cannot answer such questions, I cannot serve as an envoy.
+
+@9035.9
+Am I too honest...? I may not be suited to bargaining.
+
+@9036
+If I am talked around this easily, I cannot survive these troubled times...
+
+@9036.1
+... ... I have learned the limits of my intellect...
+
+@9036.2
+You got the better of me... I need more training...
+
+@9037
+I cannot answer... As expected of {C4}... ...
+
+@9037.1
+I lose. Even sharing the same blood, such a gap exists...
+
+@9038
+...I think I glimpsed the truth of the world... ......
+
+@9038.1
+A fine mental workout. This is all thanks to {C7}.
+
+@9038.2
+I feel I have grown better at deceiving people. Excellent, {C151}
+
+@9038.3
+My silver tongue has grown smoother still.
+
+@9038.4
+So that is all debate is? This will be easy.
+
+@9038.5
+A fulfilling mental workout. This gives me something to strive for.
+
+@9038.6
+My tongue, or rather my intellect, has been honed further.
+
+@9038.7
+I seem to have improved a little at dealing with people.
+
+@9038.8
+The training has paid off. I can't wait to try it out.
+
+@9038.9
+A fulfilling time. Through debate I feel I have grasped the truth of the world.
+
+@9039
+I have gained another way to get through troubled times. Wit conquers force!
+
+@9039.1
+I do feel my intellect has risen. Building the realm will go smoothly now.
+
+@9040
+............ A poor talker like me is not suited to debate...
+
+@9040.1
+I have wasted your effort. I am sorry.
+
+@9040.2
+Not only did I gain nothing, my head is in a muddle.
+
+@9040.3
+Even in debate, I dislike arguing...
+
+@9040.4
+Being talked down does not mean my intellect is low.
+
+@9040.5
+I was merely immature. With training I will win some day.
+
+@9040.6
+To lose a battle of tongues... I can't believe it...
+
+@9040.7
+Only debate... but still debate... Next time...
+
+@9040.8
+On a battlefield, I would have lost my head for losing the bargaining.
+
+@9040.9
+Building wisdom is harder than building sword skill.
+
+@9041
+At this rate, an envoy from another house would look down on me...
+
+@9041.1
+Answering a single question may be harder than seizing a province...
+

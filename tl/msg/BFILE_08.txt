@@ -1,0 +1,300 @@
+@8000
+Tsutsui Junshō\n1523-1550
+
+@8001
+Local lord of Yamato. Allied with the Hatakeyama of Kawachi to defeat Kizawa Nagamasa, the power in Yamato, and beat the Ochi too. Rose steadily but died of illness at only 28.
+
+@8002
+Togawa Hideyasu\n1533-1592
+
+@8003
+Ukita retainer, serving since the days of Naoie's grandfather Yoshiie; counted one of the Ukita's three elders. A samurai-taishō, he guarded Tsuneyama and Kojima castles in Bizen.
+
+@8004
+Kōno Michinobu\n?-1581
+
+@8005
+Constable of Iyo. Inherited when his brother Harumichi died young. Retainer revolts followed one after another, and with Mōri, Ōtomo and Chōsokabe invasions the Kōno were in grave danger.
+
+@8006
+Narimatsu Nobukatsu\n?-1584
+
+@8007
+One of the Four Heavenly Kings of the Ryūzōji. At Imayama he took the head of Ōtomo commander Chikasada and won Takanobu's citation. On news of Takanobu's death at Okitanawate he charged the Shimazu and fell.
+
+@8008
+Andō Chikasue\n?-1587
+
+@8009
+Magnate of Dewa. United the Andō, split into the Minato and Hiyama lines, and secured the base of his rule. First head of the Akita, a Sengoku daimyo house.
+
+@8010
+Makabe Ujimoto\n1550-1622
+
+@8011
+Lord of Makabe Castle in Hitachi. A fine warrior, he fought with a wooden staff over 10 feet long instead of sword or spear, and was feared as "Demon Makabe". Later served the Satake against the Hōjō.
+
+@8012
+Hatakeyama Tanenaga\n?-1545
+
+@8013
+Constable of Kawachi. When deputy constables Kizawa and Yūsa backed his brother Nagatsune, he fled to Kii. After the two killed Nagatsune he returned to Takaya Castle and was reinstated as constable.
+
+@8014
+Kamei Korenori\n1557-1612
+
+@8015
+Lord of Shikano Castle in Inaba. An Amago retainer, he followed Hashiba Hideyoshi after their fall. Won merit in the Kyūshū campaign, the Odawara siege and the Bunroku campaign.
+
+@8016
+Akamatsu Yoshisuke\n?-1576
+
+@8017
+Senior line of the noble Akamatsu of Harima. Tried to join Oda Nobunaga to regain power, but it was too early; Urakami Munekage attacked and the Akamatsu declined. Yoshisuke died of illness in despair.
+
+@8018
+Asano Yoshinaga\n1576-1613
+
+@8019
+Son of Asano Nagamasa. Gifted in letters and arms, said to surpass his father. Joined the Eastern Army at Sekigahara and for it became lord of Wakayama Castle in Kii. Died of illness just before the Winter Siege of Ōsaka.
+
+@8020
+Maeda Keiji\n1542-1612
+
+@8021
+Adopted son of Maeda Toshihisa, born of the Takigawa. The Sengoku's greatest kabukimono: unmatched with the spear, and deeply versed in refined arts. Joined the Aizu campaign under Uesugi Kagekatsu's general Naoe Kanetsugu.
+
+@8022
+Sarutobi Sasuke\n?-?
+
+@8023
+One of Sanada's Ten Braves; a fictional figure. He travelled as a spy with Miyoshi Seikai Nyūdō. At the Summer Siege of Ōsaka he is said to have harried the Tokugawa with his Kōga ninja arts.
+
+@8024
+Kirigakure Saizō\n?-?
+
+@8025
+One of Sanada's Ten Braves, as popular as Sasuke; likely modelled on the ninja Kirigakure Shikaemon. One odd tale has him spirit Yukimura's family and Toyotomi Hideyori out after Ōsaka fell.
+
+@8026
+Kichō\n1535-?
+
+@8027
+Daughter of Saitō Dōsan, called Nōhime. Famed as Oda Nobunaga's lawful wife, yet few records survive. One record says she died with her husband at Honnōji.
+
+@8028
+Gotoku\n1559-1636
+
+@8029
+Daughter of Oda Nobunaga; wed Tokugawa Ieyasu's heir Nobuyasu. She told Nobunaga of her husband's violence and Lady Tsukiyama's secret ties to the Takeda; Nobuyasu was ordered to die. She then returned to the Oda.
+
+@8030
+Ichi\n1547-1583
+
+@8031
+Sister of Oda Nobunaga. Wed Asai Nagamasa (2 sons, 3 daughters); went home when he killed himself. After Honnōji she wed Shibata Katsuie and died with him at Kitanoshō. Said to be peerlessly beautiful.
+
+@8032
+Chacha\n1567-1615
+
+@8033
+Eldest daughter of Asai Nagamasa; best known as "Yodo-dono". Became Toyotomi Hideyoshi's concubine and bore Hideyori. After Hideyoshi's death she wielded great power in Ōsaka Castle; killed herself with Hideyori when it fell.
+
+@8034
+Hatsu\n1569-1633
+
+@8035
+Second daughter of Asai Nagamasa; wed Kyōgoku Takatsugu. In the Ōsaka campaigns she strove to mediate between her sister Yodo-dono's Toyotomi and her sister Tatsuko's Tokugawa, but in vain.
+
+@8036
+Tatsuko\n1573-1626
+
+@8037
+Third daughter of Asai Nagamasa; younger sister of Yodo-dono and Hatsu. Married and divorced as Hideyoshi ordered until wedding Tokugawa Hidetada. Mother of Tokugawa Iemitsu.
+
+@8038
+Sena\n1542-1579
+
+@8039
+Niece of Imagawa Yoshimoto; wed Tokugawa Ieyasu, known as "Tsukiyama-dono". After Okehazama her husband allied with Oda Nobunaga and they fell out. Suspected of ties to the Takeda, she was killed by her husband.
+
+@8040
+Sen\n1597-1666
+
+@8041
+Daughter of Tokugawa Hidetada; wed Toyotomi Hideyori. Returned home when Ōsaka Castle fell and later married Honda Tadatoki, but lost him too. She went back to Edo and became a nun.
+
+@8042
+Tamako\n1563-1600
+
+@8043
+Daughter of Akechi Mitsuhide; wed Hosokawa Tadaoki. Best known by her baptismal name Gracia. Before Sekigahara she refused to be Ishida Mitsunari's hostage and had a retainer run her through with a spear.
+
+@8044
+Koi\n?-1554
+
+@8045
+Known as "Lady Suwa"; daughter of Suwa Yorishige. After Takeda Shingen forced her father to kill himself she became Shingen's concubine, won his full favour and bore Katsuyori.
+
+@8046
+Matsu\n1561-1616
+
+@8047
+Daughter of Takeda Shingen. Betrothed to Oda Nobutada, but the match fell through when the houses became enemies. Never married; on hearing of Nobutada's death at Honnōji she became a nun, Shinshō-ni.
+
+@8048
+Matsu\n1547-1617
+
+@8049
+Wife of Maeda Toshiie, said to be "full-cheeked and virtuous". After her husband's death she saved her son Toshinaga from peril by going as hostage herself. Revered as the woman who laid the base of Kaga's million koku.
+
+@8050
+Yoshi\n1548-1623
+
+@8051
+Sister of Mogami Yoshiaki; wed Date Terumune. So fiery she was called the "Demon Princess of Ōu". Bore Masamune and Kojirō, but loathed the one-eyed Masamune and once tried to poison him.
+
+@8052
+Mego\n1568-1653
+
+@8053
+Daughter of Tamura Kiyoaki; wed Date Masamune. Gentle yet strong-willed, she served her husband well. While hostage to Hideyoshi in Fushimi she sent encouraging letters to her husband at home.
+
+@8054
+Neneko\n1548-1624
+
+@8055
+Wife of Toyotomi Hideyoshi, who greatly aided his rise to power. Unaffected, she is said to have quarrelled with her husband in public in her Owari dialect even as the Kanpaku's wife.
+
+@8056
+Gō\n1574-1634
+
+@8057
+4th daughter of Maeda Toshiie. Adopted by Toyotomi Hideyoshi and wed Ukita Hideie. Happy at first, but after Sekigahara her husband was exiled to Hachijōjima and she died of illness in despair.
+
+@8058
+Kakizaki Yoshihiro\n?-?
+
+@8059
+3rd head of the Kakizaki. Because founder Nobuhiro killed an Ainu chief, vengeful Ainu hordes raided often, and Yoshihiro is said to have spent his life in that fight.
+
+@8060
+Kakizaki Suehiro\n?-?
+
+@8061
+4th head of the Kakizaki. Sought friendship with the Ainu who had tormented his grandfather and father, and set rules for Ezo trading ships. This policy secured his standing as lord of Ezo.
+
+@8062
+Nanbu Toshinao\n1576-1632
+
+@8063
+27th head of the Nanbu. Joined the Eastern Army at Sekigahara and relieved the Mogami, attacked by Uesugi Kagekatsu. Also quelled an uprising in his domain, showing Nanbu strength at home and abroad.
+
+@8064
+Kita Nobuchika\n1523-1613
+
+@8065
+Nanbu kinsman. Helped put Nanbu Nobunao in power and won merit crushing frequent uprisings and revolts. Said always to carry a Kannon image in his topknot into battle.
+
+@8066
+Hachinohe Masahide\n1543-1610
+
+@8067
+Nanbu retainer; with Kita Nobuchika, a pillar of early modern Nanbu domain. Trusted by his lord Nobunao, he stayed behind to hold Sannohe Castle when Nobunao went to Odawara.
+
+@8068
+Ishikawa Takanobu\n?-1581
+
+@8069
+Nanbu kinsman. Aided his nephew Harumasa in civil and military affairs and expanded Nanbu power. His son Nobunao became head when Harumasa's son Harutsugu died suddenly.
+
+@8070
+Ōura Masanobu\n?-1541
+
+@8071
+Lord of Ōura Castle in Ōshū. Wilful, he had no standing with his retainers. He died in battle, but his men did not know and withdrew; only back at the castle did they find their lord missing, and there was an uproar.
+
+@8072
+Sentoku Masauji\n?-?
+
+@8073
+Lord of Asesaki Castle in Kuroishi, Ōshū. A Nanbu subordinate, he allied with Tsugaru Tamenobu and fought the Nanbu.
+
+@8074
+Namioka Tomokazu\n?-1562
+
+@8075
+Descendant of Kitabatake Akiie, a Southern Court loyalist of the Nanbokuchō. Since his grandfather's day the family sent envoys to Kyōto for court rank. Killed by his kinsman Kitabatake Tomonobu.
+
+@8076
+Namioka Akimura\n?-1578
+
+@8077
+Last head of the Namioka Kitabatake. Attacked and captured by Tsugaru Tamenobu in 1578, he killed himself.
+
+@8078
+Shiba Takaaki\n?-?
+
+@8079
+The Shiba are a branch of the Ashikaga. He fought the Nanbu and in 1549 took Shizukuishi Castle, the Nanbu's forward base.
+
+@8080
+Shiba Akinao\n?-?
+
+@8081
+Lord of Kōsuiji Castle. Neglected government for pleasure and lost his retainers' loyalty. In 1588 Nanbu Nobunao attacked and took his base, Kōsuiji; the Shiba fell.
+
+@8082
+Minami Nagayoshi\n?-?
+
+@8083
+Third son of Yasunobu, 23rd head of the Nanbu. Ordered to guard Asamizu Castle against the Shiba.
+
+@8084
+Kunohe Sanechika\n?-1591
+
+@8085
+Son-in-law of Nanbu Harumasa. Lost the succession dispute to Nobunao and rebelled. With his brother Masazane he fought Asano Nagamasa, Gamō Ujisato and the Toyotomi army called in by Nobunao, and fell.
+
+@8086
+Kasai Harutane\n1493-1551
+
+@8087
+Second son of Kasai Harushige, 14th head. When his brother Morinobu and Morinobu's adopted son Harukiyo (Date Tanemune's 6th son) died young, he became 15th head. Received a character from the shogun Ashikaga Yoshiharu.
+
+@8088
+Kashiyama Akiyoshi\n?-?
+
+@8089
+Foremost magnate among the Kasai retainers of Ōshū. Lord of Ōbayashi Castle in Momooka, Kanegasaki, Isawa, he ruled all Isawa district. Father of Orii Akihisa, commander of the Kasai uprising.
+
+@8090
+Orii Akihisa\n?-?
+
+@8091
+Kasai retainer, among the mightiest in the clan; son of Kashiyama Akiyoshi. In the Kashiyama house dispute he and his brother Oyama Akinaga killed the chief retainer Mita Shōgen. Became commander of the Kasai uprising.
+
+@8092
+Hamada Hirotsuna\n1523-1592
+
+@8093
+Kasai kinsman and standard-bearer of Kesen. Angry at the Kasai main house's handling of the Hamada unrest, he seized Yonegasaki Castle and prepared it as a last stronghold, but lost.
+
+@8094
+Ōsaki Yoshinao\n?-1577
+
+@8095
+12th head of the Ōsaki. Put down revolts of his retainers, the Niita and Furukawa, with help from Date Tanemune, but had to submit to the Date as a result.
+
+@8096
+Kurokawa Haruuji\n1523-1599
+
+@8097
+Kin of the Ōsaki but under Date influence. When the Ōsaki split in 1588 he suddenly turned on the Date and fought Date Masamune boldly.
+
+@8098
+Nanjō Takanobu\n?-?
+
+@8099
+Ōsaki retainer; warden of Nakaniida Castle, serving as a samurai-taishō. In the Ōsaki war he withstood the fierce Date assault and held on, praised as a fine commander.
+

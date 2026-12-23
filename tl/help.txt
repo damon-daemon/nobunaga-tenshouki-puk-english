@@ -1,0 +1,618 @@
+@0
+●Aptitude for infantry units; shows how well the officer leads them. A high Infantry aptitude raises attack and @021@ when sortieing with infantry.\n●There are six grades, S A B C D E; E is weakest and S is best.
+
+@1
+[Cost: @039@ 10]\n[Once per officer]\n[Needs the @003@ skill]\n●Assassinate another daimyo or one of his officers. On success the officer dies.\n●Choose the officer to carry it out, the target castle and the officer to assassinate.\n●The result of <Assassinate> depends on the assassin's @071@ and @080@.
+
+@2
+[Once per officer]\n[Needs the @003@ skill]\n●Assassinate an enemy officer during a war. When an officer is assassinated, his whole unit is wiped out.\n●Choose the officer to carry it out and the enemy officer to assassinate.\n●The result of <Assassinate> depends on the assassin's @071@ and @080@.
+
+@3
+●The ability to assassinate officers.
+
+@4
+●Officers related to the daimyo by blood.\n●A regular officer who marries the daimyo's daughter with <@011@> in [@065@] becomes Kin.\n●Kin gain @031@ more easily than regular officers.
+
+@5
+[Needs the @006@ skill]\n●Rally adjacent units with a roar. Every adjacent unit is thrown back one point.\n●Choose the officer who will roar.\n●The result of <Rally> depends on that officer's @080@ and @129@.
+
+@6
+●The ability to shout at troops to improve the effect of their training, or to throw back all adjacent units.
+
+@7
+●When two or more of your units are adjacent to the same enemy unit, they attack together. This is stronger than a normal attack and your units suffer less damage.\n●Infantry only.\n●Choose your attacking units; attackable enemy units show the attack marker. Choose the target and carry out <Joint>.\n●A unit is wiped out when its @117@ reach 0.
+
+@8
+●The result of <Joint> depends on each attacking unit's @071@, @037@, @050@, @116@ and number of troops.
+
+@9
+[Cost: @039@ 0]\n[Once per officer]\n●Move an officer to another of your castles, or to an unruled castle that is "linked".\n●Choose the officer and the destination castle.\n●Any number of officers can move at once.\n●If the daimyo moves to a castle of Corps 2-8, that castle becomes a Corps 1 castle.
+
+@10
+●If the daimyo moves to the castle of a Corps 2-8 commander, that commander is dismissed.
+
+@11
+[Cost: @039@ 0]\n●Exchange the corps numbers of two of Corps 2-8.\n●Choose the two corps to exchange.\n●The number of Corps 1 cannot be exchanged.
+
+@12
+[Cost: @039@ 5]\n●Hand the clan over to one of your @004@ and retire. The retired daimyo becomes a retired officer and the officer who inherits becomes daimyo.\n●Choose, from the Kin in the daimyo's castle, the officer who will inherit.\n●Cannot be done if there are no Kin in the castle.
+
+@13
+[Cost: @039@ 5]\n●Marry a @108@ to an officer. An officer who marries a daimyo's princess becomes @004@ and gains @091@.\n●Choose the princess and the officer she will marry.\n●Cannot be done if there is no daughter.\n●Cannot be done to Kin.
+
+@14
+●Conduct diplomacy with other daimyo and the Imperial Court.\n●There are seven kinds of [Diplomacy]:\n<@097@> <@028@> <@130@>\n<@045@> <@093@> <@029@>\n<@081@>\n●When you conduct diplomacy, or when an envoy arrives from another daimyo, choose a reply to the negotiation on the diplomacy screen.
+
+@15
+●Replies to a negotiation\nClan Info: show clan information.\nAccept: accept the proposal.\nRefuse: refuse the proposal. Friendship may drop.\nPoach: ignore the proposal and recruit the other daimyo's envoy. If it succeeds, the envoy joins you.\nCounter: make a new proposal instead. The counter-proposals available depend on the negotiation.
+
+@16
+●The result of [Diplomacy] depends on the envoy's @067@, @080@ and @122@, the amount of the gift and @131@ with the other party.\n●If the negotiation fails, friendship with the other party may drop.
+
+@17
+[Cost: @039@ 5-15]\n[Once per officer]\n●Clear land to raise the castle's @043@. The more the yield, the more rice you collect.\n●The maximum yield you can reach with <Cultivate> differs by castle.\n●Choose the officers to cultivate and enter the amount of gold to invest.\n●Up to 5 officers can be chosen at once.
+
+@18
+●Each officer can invest up to 200 gold or rice at a time.\n●The result of <Cultivate> depends on the cultivating officer's @067@ and the amount invested.
+
+@19
+[Siege only: @140@]\n●Open the adjacent castle gate regardless of its defence.\n●Only a unit in the besieged castle or inside the walls can do this.\n●Gates that can be opened show the gate-break marker. Choose the gate to open.\n●When a gate is open, units can pass through it into the castle.
+
+@20
+[Cost: @039@ 0]\n●List the officers of your clan.\n●Choose an officer from the list to see his detailed information.
+
+@21
+[Cost: @039@ 0]\n●List the @017@ your clan owns.\n●Choose a treasure from the list to see its information.
+
+@22
+●Treasures are bought with <@040@> in [@113@] or granted by the Court with <@081@> in [@012@]. Treasures you buy or are granted belong to the daimyo.\n●The daimyo's treasures can be given to officers with <@120@> in [@065@].\n●Each treasure has a grade showing its value, and the officer who owns it gains @048@ and abilities according to the grade. Which talents and abilities rise depends on the kind and grade of the treasure.
+
+@23
+●Treasure / kind / talent or ability affected\nTea ware: bowls, jars, caddies, kettles, vases / Pol. talent\nArms: swords, spears, armour, horses, saddles, surcoats / War talent\nPaintings: ink paintings / @129@\nBooks: scrolls, bound Ming books / Int. talent\nImports: globes, Nanban clocks, Bibles, crucifixes, glass cups, telescopes, Luzon jars, tobacco, jewel boxes / Ambition
+
+@24
+[Cost: @039@ 0]\n●List the @019@ your clan holds.
+
+@25
+●Court titles are granted by the Imperial Court with <@081@> in [@012@]. A title you are granted belongs to the daimyo.\n●The higher the title, the more the owner's @123@ rises.\n●If you hold several titles, the highest is the daimyo's title.\n●Titles other than the daimyo's can be given to officers with <@120@> in [@065@].
+
+@26
+●To give a new title to an officer who already has one, it must be higher than his current title.\n●Officers other than the daimyo cannot hold more than one title.
+
+@27
+[Cost: @039@ 0]\n●Set and change the game options.\n●Options\nOther Wars: switch other clans' wars between Watch / Choose / Don't watch. With Choose, you pick Watch or Don't watch each time a war breaks out.\nBGM: switch the BGM between Stereo / Mono / OFF.\nMovies: switch movies between Watch / Don't watch.
+
+@28
+●Units have Mobility. In one turn of a war, a unit can move within its mobility range.\n●Mobility depends on the unit's @115@, @116@, @037@ and @050@.\n●Mobility recovers automatically every turn.\n●If a unit waits without moving, it gains 2 each turn.\n●Mobility can build up to 15 regardless of unit type.
+
+@29
+●Unit type / field battle / siege\nInfantry: Mobility 7-11 / Mobility 7-11\nCavalry: Mobility 11-15 / Mobility 5-9\nGunners: Mobility 7-11 / Mobility 7-11\nNavy: Mobility 11-15 / Mobility 11-15
+
+@30
+●Option commands set the game environment, save and load.\n●There are five option commands:\n @030@ @134@ @020@ @141@ @053@\n●They can be used without spending @039@.
+
+@31
+●Carry out various special operations.\n●There are seven kinds of [Skills]:\n<@005@> <@002@> <@073@>\n<@083@> <@107@> <@088@>\n<@046@>
+
+@32
+●Special abilities of officers. Whether an officer has a skill (O or X) decides which commands he can carry out in @035@ [@090@] and @070@ [@023@].\n●There are eight skills:\nRally: the ability to shout to boost training or throw units back.\nAssassinate: the ability to assassinate officers.\nLure: the ability to lure people away or raise emergency troops in a war.
+
+@33
+Agitate: the ability to stir up the people and troops, and to trigger uprisings.\nRumours: the ability to confuse officers and troops.\nEloquence: skill at speaking; useful in trading with merchants and in rousing allies.\nArson: the ability to set fires and attack with fire.\nProvoke: the ability to goad daimyo and officers into confusion.
+
+@34
+●Aptitude for cavalry units; shows how well the officer leads them. A high Cavalry aptitude raises attack and @021@ when sortieing with cavalry.\n●There are six grades, S A B C D E; E is weakest and S is best.
+
+@35
+●Shows whether the officer is suited to mounted gunners. Officers with this aptitude can lead mounted gunner units.
+
+@36
+●Train officers to raise their abilities.\n●There are two kinds of [Education]:\n<@038@> <@110@>
+
+@37
+[Cost: @039@ 20]\n[Once per officer]\n●Negotiate with another daimyo to name a common enemy. If the talks succeed, you share a common enemy.\n●When you attack a castle of the common enemy, your partner is more likely to send reinforcements.\n●Choose the daimyo, the common enemy and the envoy, then enter the gold to bring as a gift.
+
+@38
+●The result of <Common Foe> depends on the envoy's @067@, @080@ and @123@, his @122@, the amount of the gift and @131@ with the target daimyo.
+
+@39
+[Cost: @039@ 20]\n[Once per officer]\n●Threaten another daimyo into becoming your vassal. If it succeeds, that clan comes under your banner.\n●A daimyo who yields becomes an elder of your clan.\n●All the supplies, castles and officers of the clan become yours.\n●Choose the daimyo to threaten and the envoy.
+
+@40
+●The result of <Threaten> depends on the envoy's @067@, @080@ and @123@ and his @122@.\n●If <Threaten> fails, @131@ with the threatened daimyo drops.
+
+@41
+[Cost: @039@ 0]\n●Save the game in progress.
+
+@42
+●Merit shows how much an officer has contributed to the daimyo through his deeds. As Merit rises, he can be promoted to the matching @122@.\n●It rises when he carries out @075@ and @070@.\n●The maximum is 999.
+
+@43
+●Build up the military of a castle.\n●There are five kinds of [Military]:\n<@087@> <@036@> <@118@>\n<@008@> <@135@>
+
+@44
+●Orders concerning corps, such as forming and merging them.\n●There are six kinds of [Corps]:\n<@104@> <@114@> <@041@> <@009@>\n<@047@> <@109@>
+
+@45
+[Cost: @039@ 0]\n●List the corps of your clan.\n●Choose a corps from the list to see its detailed information.
+
+@46
+●Corps commands are carried out on your whole clan, or on your Corps 1.\n●There are seven:\n[@027@] [@065@] [@033@]\n[@113@] [@012@] [@090@] [@069@]\n●Choose the officer who carries out a corps command from your Corps 1.\n●Corps command orders for Corps 2-8 are delegated to each corps commander.
+
+@47
+[Cost: @039@ 5-15]\n[Once per officer]\n●Train an officer and the troops assigned to his unit. Training raises the troops' @037@ and @050@.\n●The higher the training and morale, the higher the attack, defence and @021@.\n●Choose the officers to train.\n●Up to 5 officers can be chosen at once.
+
+@48
+●The result of <Train> depends on the training officer's @071@ and @129@, whether he has @006@, and his @116@.
+
+@49
+●Troops' degree of training. As training rises, defence and @021@ in war rise.\n●Training rises with <@036@> in [@032@].\n●The maximum is 200.
+
+@50
+[Cost: @039@ 5]\n[Once per officer]\n●Give an officer a lecture. An officer who attends a lecture improves the abilities related to its subject.\n●Choose the tutor, the officer to lecture and the subject.\n●The tutor needs a higher @051@ than the officer being lectured.\n●The abilities that rise differ by subject.
+
+@51
+●Subject / ability that rises\nTea ceremony: @067@\nSumo: @071@ and @000@\nDebate: @080@\nHorsemanship: War and @025@\nSwordsmanship: War\nGunnery: War and @096@\nMilitary science: Politics and War\nSwimming: War and @066@\nFalconry: Intellect and War\nAbacus: Politics and Intellect
+
+@52
+●The effect of <Lecture> depends on the tutor's @123@ and @051@, and on the lectured officer's @129@ and @052@.
+
+@53
+●Some @035@ and @064@ cost action points when carried out.\n●The action points spent depends on the kind of command and the number of officers.\n●For commands that allow several officers, the more officers you choose, the less action points each officer spends.
+
+@54
+●You can carry out any number of commands as long as you have action points. Basically, one officer can carry out only one command per turn. However, some commands, such as [@110@] and [@069@], can be carried out several times by one officer.
+
+@55
+[Cost: @039@ 10]\n[Once per officer]\n●Buy supplies. There are six kinds: rice, horses, guns, @017@, cannon and ironclad ships.\n●<Buy> is done with the purveyor appointed to each daimyo.\n●Choose the supplies and the buying officer; for rice, horses and guns, enter the amount to buy.
+
+@56
+●Treasures, cannon and ironclad ships cannot be bought if friendship with your purveyor is low.\n●Cannon can be bought only if Corps 1 has @095@. The cannon belongs to the officer who bought it. Only one can be bought at a time.\n●Ironclad ships can be bought only if Corps 1 has gunsmiths and an @042@. The ship belongs to the officer who bought it. Only one can be bought at a time.
+
+@57
+●Choose the buying officer from Corps 1. If he has the @119@ skill, choose either "Pay asking price" or "Haggle". If haggling succeeds, you buy at a lower price.\n●The price depends on the market.\n●Haggling depends on the buyer's @067@ and @123@, whether he has the Eloquence skill, and friendship with the purveyor.\n●Friendship with the purveyor rises when you repeat <Buy> and <@106@>.
+
+@58
+[Cost: @039@ 10]\n●Merge a corps into another to form a new corps. All supplies and castles go to the new corps.\n●Choose the corps to merge and the corps to merge it into.\n●The commander of the destination corps becomes commander of the new corps.\n●Corps 1 cannot be chosen as the corps to merge.
+
+@59
+●An international port. A castle with an international port earns gold income every season.\n●Needed to buy ironclad ships.
+
+@60
+●The rice harvest. The higher the yield, the larger the rice harvest.\n●The maximum differs by castle.
+
+@61
+●Rouse the troops to raise your unit's morale. If it fails, morale may drop instead.\n●When an officer with the @119@ skill does it, the morale of nearby units may rise as well.\n●Choose the unit to cheer.\n●The effect of <Cheer> depends on the cheering unit's @071@, @080@ and @123@.
+
+@62
+[Cost: @039@ 20]\n[Once per officer]\n●Negotiate to marry a @108@ to the daimyo of an @098@ clan. If it succeeds, the princess marries that daimyo and @131@ with him rises.\n●A daimyo with high friendship is less likely to attack you.\n●Choose the daimyo, the envoy and the princess to marry off.
+
+@63
+●The result of <Marriage> depends on the envoy's @067@, @080@ and @123@ and his @122@.\n●Cannot be done if there is no princess.
+
+@64
+[Needs the @137@ skill]\n●Throw an adjacent unit into confusion. A confused unit cannot carry out commands for several turns.\n●Choose the officer; confusable enemy units show the attack marker. Choose the unit to confuse.\n●The result of <Panic> depends on the acting unit's @080@.
+
+@65
+[Cost: @039@ 10]\n●Re-appoint the commander of Corps 2-8 from among the officers in the same corps. The newly appointed officer gains @091@ and the former commander loses loyalty.\n●Choose the corps and the officer to appoint as the new commander.\n●Re-appointing a commander changes neither the supplies nor the castles of the corps.
+
+@66
+●An officer's talent. The talent value is the maximum of his @051@.\n●Talent rises according to the "grade" of the @017@ he owns.\n●There are three talents:\nPol. Talent: talent for politics.\nWar Talent: talent for war.\nInt. Talent: talent for intellect.
+
+@67
+[Only in a @128@]\n●In a field battle, a neutral clan joins the war partway. It can be done at any time on your turn.\n●Only a clan that chose "Stay neutral" in the war preparations can do this.\n●Choose whether to join the attacker or the defender.
+
+@68
+●The height of the troops' morale. As morale rises, attack and @021@ in war rise.\n●Morale rises with <@036@> in [@032@].\n●The maximum is 100.
+
+@69
+●The stat value an officer can currently exercise.\n●The effective stat can be raised up to the same value as his @048@.\n●It affects the result when he carries out commands.
+
+@70
+●How easily an officer learns abilities. There are three grades, A B C; abilities rise more easily from C up to A.
+
+@71
+[Cost: @039@ 0]\n●End the game.\n●Ways to end\nStart over: return to the menu selection.\nQuit the game: end the game.\nLeave alone: in multiplayer, the computer takes over only the daimyo of the player who chose "Leave alone", and the game continues.
+
+@72
+Watch it unfold: the computer takes over the player's daimyo and the game becomes a demo play. You cannot leave a demo play, so reset the console to start a game again.
+
+@73
+[Siege only: @140@]\n●In a siege, send the besieged units out of the castle. It can be done at any time on your turn.\n●Only units waiting in the castle during a siege can do this.\n●Choose the units to sortie.\n●Up to 8 units can sortie from one castle.
+
+@74
+●When an officer in a besieged unit is captured or killed, as many waiting units as were lost can sortie anew.\n●If no officers remain in the castle, or 8 units have already sortied from that castle, no more can sortie.
+
+@75
+●An officer with low @091@ flees your clan. A deserter becomes an officer of another daimyo or a ronin.
+
+@76
+[Siege only: @140@]\n●Move a sortieing unit from the siege screen to the war map.\n●Can be done only when the unit is outside the castle.\n●Choose the unit to move to the war map.
+
+@77
+●The strength of the castle's fortifications. The higher it is, the higher the defence of the keep, gates and turrets.\n●The maximum is 250.
+
+@78
+[Cost: @039@ 5-15]\n[Once per officer]\n●Encourage trade to raise the castle's @060@. As commerce rises, the amount of gold collected rises.\n●The maximum commerce you can reach with <Commerce> differs by castle.\n●Choose the officers to encourage commerce and enter the amount of gold to invest.
+
+@79
+●Up to 5 officers can be chosen at once to encourage commerce.\n●Each officer can invest up to 200 gold at a time.\n●The result of <Commerce> depends on the officer's @067@ and @080@ and the amount invested.
+
+@80
+●The development of the castle's commerce. The higher it is, the more gold is collected.\n●The maximum differs by castle.
+
+@81
+[Cost: @039@ 5-15]\n●Promote the @122@ of an officer in Corps 1. A promoted officer can field more @117@ and gains @091@.\n●Choose the officer to promote from the list of promotable officers.\n●Rank can be raised one step at a time according to @031@.
+
+@82
+●Info commands show various kinds of information.\n●There are six info commands:\n[@068@] [@034@] [@063@]\n[@015@] [@016@] [@018@]\n●They can be used without spending @039@.
+
+@83
+[Cost: @039@ 0]\n●List the castles of your clan.
+
+@84
+●Castle commands are carried out on the castles of your Corps 1.\n●There are three kinds:\n[@103@] [@032@] [@111@]\n●Choose the castle to command in map mode, on the overview map, or with the L and R buttons.\n●The gold and rice a castle command needs are taken from the gold and rice of the corps that rules the castle.
+
+@85
+●Choose the officer who carries out a castle command from the officers in that castle.\n●Castle commands for Corps 2-8 are delegated to each corps commander.
+
+@86
+●Handle the personnel of officers.\n●There are six kinds of [Staff]:\n<@099@> <@061@> <@120@> <@010@>\n<@011@> <@086@>
+
+@87
+●Aptitude for navy units; shows how well the officer leads them. A high Navy aptitude raises attack and @021@ when fighting as a navy.\n●There are six grades, S A B C D E; E is weakest and S is best.
+
+@88
+●The politics stat an officer can currently exercise. As Politics rises, strategy commands become more effective.\n●Politics rises when he carries out @075@, and with <@038@> and <@110@> in [@027@].\n●The maximum equals his @048@.
+
+@89
+●Politics affects these commands:\n[@035@]\n<@038@> <@110@> <@099@> <@097@>\n<@130@> <@028@> <@029@>\n<@045@> <@081@> <@101@>\n[@064@]\n<@013@> <@059@> <@079@>\n<@121@>\n[@070@]\n[@076@]
+
+@90
+[Cost: @039@ 0]\n●List the clans in the game.\n●Choose a clan from the list to see its detailed information.
+
+@91
+[Cost: @039@ 30]\n●Attack another daimyo's castle. When the war preparations are done, the war begins.\n●Choose the castle to attack, the castle for pre-war diplomacy and the officers to join the @128@, deploy their units and carry it out.\n[1. Pre-war diplomacy]\n●You can conduct pre-war diplomacy with clans other than the one holding the castle. If it succeeds, they may send reinforcements, or a clan that joined the enemy can be made neutral.
+
+@92
+●For pre-war diplomacy, choose the castle of the clan to negotiate with and the officer to carry it out.\n●The result depends on @131@ with that clan.\n●Pre-war diplomacy cannot be conducted with a castle that has taken a non-combatant stance.\n[2. Officers joining the war]\n●Choose the officers who join the war for each castle taking part.\n●A war can have 8 units in all, sortie and siege units together.
+
+@93
+●The sortie units you choose for the field battle decide how many siege units can take part in the @140@.\n●Officers sortieing from castles of Corps 2-8 are chosen automatically.\n[3. Deploying units]\n●Deploy units on the deployment markers.
+
+@94
+●On the war screen, carry out war commands to advance the war.\n●In a war you fight other daimyo and aim to expand your territory.\n●There are nine war commands:\n[Move] [Attack] [@055@] [@049@]\n[@023@] [@102@] [@044@]\n[@076@] [@057@]
+
+@95
+●When you choose the unit to command, you can carry out [Move] and [Attack]. Choose the unit once more to carry out the other war commands.\nCarrying out Move and Attack:\n●When you choose the unit to command, the move marker shows where it can move and the attack marker shows attackable enemy units, gates and the keep.\nChoose the point to move to or the target to attack.
+
+@96
+Move:\n●Moving uses the unit's @021@.\n●If a unit does not move, its mobility rises by 2.\n●Mobility can rise up to 15.\n●Even if mobility is not used up, moving counts as one move.\n●To storm a castle, stop at a point around it and choose the castle as the destination on the next turn.
+
+@97
+●In a @140@, a unit can move into the castle by bringing a gate's defence to 0 and opening it, or by climbing the wall. Bringing the keep's defence to 0 lets you enter the keep.\n●Cavalry cannot move to wall points.\n●Moving to a wall point can fail.\n●The effect of [Move] depends on the moving unit's @037@, @050@ and @116@.
+
+@98
+Attack:\n●There are seven kinds of [Attack]:\n<@092@> <@007@> <@100@> <@094@>\n<@077@> <@125@> <@014@>\n●A unit is wiped out when its @117@ reach 0. When a gate's defence reaches 0, the gate opens. When the keep's defence reaches 0, you can enter the keep.\n●If a unit ends its move adjacent to an enemy unit, it can attack it (move attack).
+
+@99
+●The effect of [Attack] depends on the attacking unit's @071@, training, morale, aptitude and troops.\n●Only one war command can be carried out on one unit per turn.
+
+@100
+●The war stat an officer can currently exercise. As War rises, attack in war rises.\n●War rises when he carries out @070@, and with <@038@> and <@110@> in [@027@].\n●The maximum equals his @048@.
+
+@101
+●War affects these commands:\n[@035@]\n<@038@> <@110@> <@001@>\n[@064@]\n<@087@> <@036@>\n[@070@]\n<Move Attack> <Move Rush> <@092@>\n<@007@> <@100@> <@094@> <@077@>\n[@044@] [@076@]
+
+@102
+[Cost: @039@ 10]\n[Once per officer]\n[Needs the @074@ skill]\n●Stir up peasants in another daimyo's castle to start an uprising. If it succeeds, an @105@ breaks out in that castle and its @078@ drops.\n●Choose the officer to agitate and the castle to target.\n●The result of <Agitate> depends on the officer's @080@ and @123@.
+
+@103
+[Once per officer]\n[Needs the @074@ skill]\n●Incites residents and soldiers to cause various incidents.\n●Choose the officer to incite and carry it out.
+
+@104
+●The ability to incite residents and soldiers. It can set off uprisings.
+
+@105
+●On the strategy screen you advance your strategy by carrying out Strategy Commands.\n●In strategy you handle domestic affairs, diplomacy and more to build up your clan's strength.\n●There are four Strategy Commands:\n@035@, @064@\n@062@, @022@\n●Some Corps and Castle Commands use up @039@ when carried out.
+
+@106
+●Withdraws the unit to the nearest castle outside the war map. If it fails, the unit may be taken prisoner by the enemy.\n●Choose the unit to withdraw and carry it out.\n●Success depends on the withdrawing officer's "@067@", "@071@" and "@080@".\n●You cannot choose the castle to withdraw to.
+
+@107
+●A unit with cannon, or a navy unit on an ironclad, bombards an enemy unit with cannon fire.\n●Choose your attacking unit and the enemy units that can be attacked get an attack marker. Choose a target and carry out <Cannon>.\n●A unit is wiped out when its @117@ reach 0.\n●The result of <Cannon> depends on the attacking unit's "@071@", @037@, @050@, @116@ and number of men.
+
+@108
+●<Cannon> fire also hits the points next to the point attacked.\n●It cannot be used in rain or snow. Units in the keep or on a turret can still use it in rain or snow.\n●If your cannon are destroyed you cannot attack any more. Ironclad cannon are never destroyed.
+
+@109
+●The loyalty of the castle's residents. When it is high, more gold and rice are collected.\n●The maximum is 100.
+
+@110
+[Cost: @039@ 5-15]\n[Once per officer]\n●Builds up the castle and raises its @058@. A higher fort rating raises the defence of the gate and keep.\n●<Build> can raise the fort rating up to 250.\n●Choose the officers to build and enter the gold to invest.\n●Up to 5 officers can be chosen at a time.
+
+@111
+●Up to 200 gold per officer can be invested at a time.\n●The result of <Build> depends on the builders' "@067@", "@080@" and "@129@" and on the amount invested.
+
+@112
+●The officer's current effective intelligence value. As INT rises, diplomacy and intrigue succeed more often.\n●It rises when the officer carries out @075@ and @070@, or <@038@> and <@110@> under [@027@].\n●The maximum equals the officer's @048@ value.
+
+@113
+●INT affects the following.\n[@035@]\n<@038@> <@110@> <@099@> <@097@>\n<@130@> <@028@> <@029@>\n<@045@> <@081@> [@090@]\n[@064@]\n<@059@> <@079@>\n[@070@]\n<@005@> <@002@> <@083@>\n<@107@> <@088@> <@046@>\n[@044@] [@076@]
+
+@114
+[Cost: @039@ 20]\n[Once per officer]\n●Takes a gift to the Imperial Court to raise @082@. With good relations, you may be granted @019@ or @017@.\n●Ranks and treasures received become the daimyo's and can be given to officers as rewards.\n●Choose the envoy and enter the gold to take as a gift.
+
+@115
+●The result of <Court> depends on the envoy's "@067@", "@080@" and "@123@", his @122@ and the size of the gift.
+
+@116
+●Friendship with the Imperial Court. When it is high, carrying out <@081@> under [@012@] may bring @019@ or @017@.\n●Court friendship rises with <Court> under [Diplomacy].\n●The maximum is 100.
+
+@117
+[Needs the @084@ skill]\n●Taunts an enemy unit into confusion and lures it toward your unit. A confused unit cannot take commands for a few turns and keeps attacking enemy units.\n●Choose the officer to taunt and the enemy units that can be taunted get an attack marker. Choose the enemy unit and carry it out.\n●The result of <Taunt> depends on the officer's "@080@" and "@123@".
+
+@118
+●The ability to taunt and confuse daimyo and officers.
+
+@119
+[Cost: @039@ 10]\n●Requisitions rice from the residents. <Levy> lowers the @078@ of every castle in Corps 1.\n●Enter the amount of rice to requisition and carry it out.\n●It cannot be used if the loyalty of every castle in Corps 1 is 0.
+
+@120
+[Cost: @039@ 5]\n●Punishes an officer. Punishment lowers the officer's @091@.\n●Choose the punishment and the officer to punish and carry it out.\n●Punishments\nExile: Banishes the officer and makes him a rōnin.\nConfiscate: Takes the officer's @017@. It cannot be used if the officer has none.
+
+@121
+[Cost: @039@ 10]\n[Once per officer]\n●Drafts soldiers and assigns them to officers. Drafting lets you organise units at the same time. The more @117@ you draft, the more @078@ falls.\n●The most men that <Draft> can raise depends on the castle's @089@.\n●The gold needed for <Draft> depends on the market rate.
+
+@122
+●Choose the officer to draft, the number of soldiers to draft and the officers to assign and organise them, then carry it out.\nAssign / Organise:\n●Choose the officer and the unit's @115@, enter the number of soldiers and carry it out.\n●To change a unit to cavalry, gunners or mounted gunners, you need as many horses or guns as soldiers.\n●The number of soldiers that can be assigned depends on the officer's @122@.
+
+@123
+●Soldiers not assigned to any officer become unassigned troops. Remaining unassigned troops are discharged and return to being residents.\n●The result of [Draft] depends on the drafting officer's "@071@" and "@123@".
+
+@124
+[Once per officer]\n[Needs the @139@ skill]\n●Drafts emergency troops from a castle on the war map. The castle is chosen automatically.\n●Only infantry units can be drafted for (@115@).\n●Choose the officer to draft and carry it out.\n●The result of <Draft> depends on the officer's "@080@" and "@123@".
+
+@125
+●The number of soldiers that can be drafted at that castle. It rises each season according to the castle's population.\n●It rises when <@138@> under [@090@] succeeds.\n●It may fall when an enemy uses <Lure> under [Intrigue] against you.
+
+@126
+●Carries out intrigue against another daimyo.\n●There are seven kinds of [Intrigue]:\n<@101@> <@001@> <@138@>\n<@072@> <@137@> <@126@>\n<@132@>
+
+@127
+●Loyalty to the daimyo. When it is high, officers are less likely to start a @124@ or to @056@.\n●It rises when you give rewards.\n●The maximum is 100.
+
+@128
+●Attacks an adjacent enemy unit.\n●Choose your attacking unit and the enemy units, gates and keep that can be attacked get an attack marker. Choose a target and carry it out.\n●A unit is wiped out when its @117@ reach 0. When a gate's defence reaches 0, the gate opens. When the keep's defence reaches 0, the keep can be entered.
+
+@129
+●The result of <Normal> depends on the attacking unit's "WAR", @037@, @050@, @116@ and number of men.
+
+@130
+[Cost: @039@ 20]\n[Once per officer]\n●Breaks off relations with an ally and unilaterally cancels the non-aggression pact. <Break> lowers @131@ with that daimyo, your clan's @078@ and your officers' @091@.\n●Choose the daimyo to break with and the envoy.\n●It cannot be used if you have no @098@.
+
+@131
+●Fires on enemy units with gunners. It can hit enemies that are not adjacent, and your own unit takes no losses.\n●Choose your attacking unit and the enemy units that can be attacked get an attack marker. Choose a target and carry out <Gun>.\n●A unit is wiped out when its @117@ reach 0.\n●The result of <Gun> depends on the attacking unit's "@071@", @037@, @050@, @116@ and number of men.
+
+@132
+●It cannot be used in rain or snow. Gunners in the keep or on a turret can still use it in rain or snow.\n●In a @140@, enemy units inside the castle wall cannot be shot from outside.
+
+@133
+●A source of guns. If the castle has gunsmiths, guns can be bought cheaply.\n●When you <@087@> at a castle with gunsmiths, you also obtain a number of guns.\n●Needed to buy cannon and ironclads.
+
+@134
+●Aptitude for gunner units, showing skill in commanding them. An officer with high gun aptitude has more attack power and @021@ when sortieing with gunners.\n●There are six grades, S A B C D E; skill rises from E to S.
+
+@135
+[Cost: @039@ 20]\n[Once per officer]\n●Negotiates a non-aggression pact with another daimyo. If it succeeds, you form a pact with that daimyo.\n●A daimyo you have a pact with becomes an ally. With allies you can <@045@>, and they will not attack you until you cancel the pact with <@093@>. In war, they will not side with your enemies.
+
+@136
+●Choose the daimyo to ally with and the envoy, then enter the gold to take as a gift and carry it out.\n●The result of <Ally> depends on the envoy's "@067@", "@080@" and "@123@", his @122@, the size of the gift and @131@ with the daimyo.
+
+@137
+●Other daimyo with whom you have a non-aggression pact.\n●You can <@045@> with allies.\n●In war, they will not side with your enemies.\n●They will not attack you until you cancel the pact with <@093@>.
+
+@138
+[Cost: @039@ 5]\n[Once per officer]\n●Hires a rōnin in a Corps 1 castle. If it succeeds, the rōnin becomes one of your ashigaru captains.\n●Choose the envoy and the man to hire, then enter the gold to bring as a signing bonus and carry it out.
+
+@139
+●The result of <Hire> depends on the envoy's "@067@", "@080@" and "@123@", whether he has "@119@", and the size of the signing bonus.\n●If it fails, the signing bonus is lost.
+
+@140
+●Charges an adjacent enemy unit. A charge deals heavy damage to the enemy quickly, but your own unit also suffers heavily.\n●Choose your attacking unit and the enemy units that can be attacked get an attack marker. Choose a target and carry out <Rush>.\n●A unit is wiped out when its @117@ reach 0.
+
+@141
+●A charge may carry your unit through the enemy's point and out on the opposite side.\n●The result of <Rush> depends on the attacking unit's "@071@", @037@, @050@, @116@ and number of men.
+
+@142
+[Cost: @039@ 10]\n[Once per officer]\n●Turns another daimyo's officer. If it succeeds, he either joins your clan, or promises to defect in war and stays with his daimyo for now.\n●An officer who joins you is posted to a castle in Corps 1.\n●An officer who promised to defect may @056@ and join you before war breaks out.
+
+@143
+●If an officer who promised to defect is on campaign, you can ask him to defect with <@102@> under [@070@].\n●Choose the envoy, the target castle and the officer to turn, then enter the gold to bring as a signing bonus and carry it out.\n●The result of <Incite> depends on the envoy's "@067@", "@080@" and "@123@", the signing bonus and other factors.\n●The @122@ of an officer who joins you through <Incite> does not fall.
+
+@144
+●Makes an enemy officer who has been turned defect together with his unit.\n●Choose the officer to incite and enemy units that can be turned get an attack marker. Choose the unit to turn and carry it out.\n●It cannot be used unless you turned an officer with <@101@> under [@090@] before the war.
+
+@145
+●Handles the castle's domestic affairs to raise the nation's strength.\n●There are four kinds of [Domestic]:\n<@013@> <@059@> <@079@>\n<@121@>\n●Up to 5 officers can be assigned at a time, and up to 200 gold or rice can be invested per officer.
+
+@146
+[Cost: @039@ 20]\n●Appoints a corps commander and forms a new corps.\n●Choose the corps number, the officer to appoint, the commander's castle and the castles to allot, then carry it out.\n●The officer appointed commander moves to the castle chosen as his seat.
+
+@147
+●Castles are allotted on the allotment map screen. When you choose a castle to allot, its corps number changes. Officers in an allotted castle stay there and change corps.\n●The seat of each corps commander cannot be allotted.\n●It cannot be used if you already have eight corps.
+
+@148
+●Peasants rise in revolt. It happens when @078@ is low or because of another daimyo's <@072@>. You can try to persuade them.\n●Persuading a peasant uprising\nGive gold: Give gold. Enter the amount.\nGive rice: Give rice. Enter the amount.\nPlead poverty: Explain the poor state of the finances and win their understanding.\nSuppress with troops: Put them down by force.
+
+@149
+[Cost: @039@ 10]\n[Once per officer]\n●Sells rice, horses, guns and @017@ for gold.\n●<Sell> is done with the daimyo's appointed merchant.\n●Choose the goods to sell and the officer to sell them. For rice, horses and guns, enter the quantity to sell and carry it out.\n●Treasures cannot be sold if friendship with the merchant is low.
+
+@150
+●The selling officer is chosen from Corps 1. If the officer has the "@119@" skill, you choose between "Accept the price" and "Haggle". If haggling succeeds, you sell at a high price.\n●The selling price depends on the market rate.\n●Haggling depends on the selling officer's "@067@" and "@123@", whether he has the "Eloquence" skill, and friendship with the merchant.\n●Friendship with the merchant rises as you repeat <@040@> and <Sell>.
+
+@151
+[Needs the @127@ skill]\n[@140@ only]\n●Sets fire to a castle or unit to attack it.\n●Choose the officer to set the fire and the points that can be burned get an attack marker. Choose a point and carry it out.\n●The result of <Fire> depends on the officer's "@080@".\n●Units cannot move onto a burning point.
+
+@152
+●A daimyo's daughter. She appears in the game once grown. A princess can be married to one of your officers or to another daimyo with <@011@> under [@065@] or <@045@> under [@012@].\n●A princess may be taken on as a female officer. Once she is, <Betrothal> under [Staff] and <Marry> under [Diplomacy] cannot be used for her.
+
+@153
+[Cost: @039@ 20]\n[Once per turn]\n●Holds a council and gives each corps commander his strategy.\n●Choose the commander to ask about his strategy policy and the order, then carry it out. To change the policy, choose the order, the target castle and the forbidden actions.\n●If you choose no target castle, the commander chooses. For [Conquer castle], choose another clan's castle.
+
+@154
+●Orders in reply to a proposed policy\nApprove: Approves the proposed policy. Until the next council the corps pursues its strategy accordingly.\nChange: Changes the strategy policy.\nInfo: Shows the corps information.
+
+@155
+●Orders when changing the strategy policy\nFull authority: Leaves strategy entirely to the commander.\nDevelop: Stockpile gold and rice.\nBuild army: Stockpile soldiers, horses and guns.\nDefend: Gather officers and soldiers and strengthen the castle's defence.\nTrain officers: Develop the officers.\nConquer castle: Attack other daimyo's castles.
+
+@156
+●Forbidden actions when changing the strategy policy\nNone: No action is forbidden.\nDomestic: Forbids domestic activity.\nMilitary: Forbids military activity.\nDomestic/Military: Forbids both.\nWar: Forbids war.\nDomestic/War: Forbids domestic activity and war.\nMilitary/War: Forbids military activity and war.
+
+@157
+[Cost: @039@ 50]\n●Has your officers compete in a tournament. Their abilities rise according to the results, and the winner is given a prize.\n●Choose the prize, the contest and the participants, then carry it out.\n●The prize is chosen from the @017@ the daimyo owns.\n●The prize you must prepare and the ability that rises depend on the contest.
+
+@158
+●Contest / Prize / Ability raised\nTea ceremony / tea ware / "@067@"\nDuel before the lord / arms and armour / "@071@"\nDebate / books / "@080@"\n●Choose seven officers. An eighth, a tea master or swordsman, is invited. If you choose fewer than seven, the rest are chosen automatically.\n●The daimyo cannot take part.\n●The effect of <Contest> depends on the grade of the treasure given as the prize.
+
+@159
+●It cannot be used if you own no treasure or if there are fewer than seven officers besides the daimyo.
+
+@160
+[Cost: @039@ 0]\n●Lists the officers in that castle.\n●Choose an officer from the list to see his details.
+
+@161
+●Orders concerning goods.\n●There are four kinds of [Goods]:\n<@040@> <@106@> <@133@> <@085@>\n●<Buy> and <Sell> are done with the daimyo's appointed merchant. The better your friendship with the merchant, the better the terms you get. Friendship rises as you repeat <Buy> and <Sell>.
+
+@162
+[Cost: @039@ 10]\n●Divides the governing of castles among the corps.\n●Choose the corps to give more castles and the castles to allot to it.\n●Castles are allotted on the allotment map screen. When you choose a castle to allot, its corps number changes. Officers in an allotted castle stay there and change corps.\n●The seat of each corps commander cannot be allotted.\n●The corps' total goods do not change.
+
+@163
+●The type of unit assigned to the officer.\n●There are six types.\nAshigaru: A unit of soldiers only. In a @140@ it can climb the castle wall and move inside. If the officer has high @000@, the unit's attack power and @021@ rise.\nCavalry:\nA unit of "soldiers" plus "as many horses as soldiers". Horses are bought under [@113@]
+
+@164
+with <@040@>.\nIn @128@ it can charge while moving. In a siege it moves like ashigaru but cannot climb walls. If the officer has high @025@, the unit's attack and mobility rise.\nGunners:\nA unit of "soldiers" plus "as many guns as soldiers". Guns are bought with <Buy> under [Goods].
+
+@165
+In field battles and sieges it can use <@094@>. In a siege it can climb walls, but less easily than ashigaru. If the officer has high @096@, the unit's attack and mobility rise.\nNavy:\nIn a field battle, a unit at sea, on a large lake or at a river mouth becomes navy whatever its type.
+
+@166
+If the officer has high @066@, a navy unit's attack and mobility rise.\nMounted gunners:\nA unit of "soldiers" plus "as many horses as soldiers" plus "as many guns as soldiers". Only an officer with @026@ can be given one. Horses and guns are bought with <Buy> under [Goods].\nIn field battles and sieges it can use <Gun>.
+
+@167
+In field battles it moves like cavalry, in sieges like ashigaru.\nThe higher of the cavalry and gun aptitudes counts as the officer's @116@.\nHowever, <Gun> depends on gun aptitude.\nIronclad:\nIf an officer who owns an ironclad has a unit at sea, on a large lake or at a river mouth in a field battle, it becomes an ironclad whatever its type. Ironclads are bought with <Buy> under [Goods].
+
+@168
+In field battles it can use <Cannon>. Its mobility is the same as navy.\n●Change the type with <@087@> or <@118@> under [@032@].
+
+@169
+●The officer's aptitude for unit types, showing his skill in commanding them. With high aptitude, the unit's attack and @021@ rise when it sorties.\n●There are six grades, S A B C D E; skill rises from E to S.\n●Kinds of aptitude\nAshigaru: Ashigaru aptitude. Aptitude for ashigaru units. If high, the unit's attack and mobility rise.
+
+@170
+Cavalry: Cavalry aptitude. Aptitude for cavalry units. If high, the unit's attack and mobility rise.\nGunners: Gun aptitude. Aptitude for gunner units. If high, the unit's attack and mobility rise.\nNavy: Navy aptitude. If high, a navy unit's attack and mobility rise.\nCannon: Whether you have cannon (O or X). In war you can use <@077@>.
+
+@171
+If the cannon are destroyed, <Cannon> can no longer be used. Cannon are bought with <@040@> under [@113@].\nMounted gunners: Whether the officer has mounted gunner aptitude (O or X). With it, he can be given mounted gunner units.\nIronclad: Whether you have an ironclad. If the unit becomes navy in a field battle, <Cannon> can be used. Ironclads are bought with <Buy> under [Goods].
+
+@172
+●The number of soldiers assigned to the unit.\n●It rises with <@087@> under [@032@].\n●The maximum differs by the officer's @122@.
+
+@173
+[Cost: @039@ 5]\n●Changes the @115@ and the number of @117@ assigned to the officer and his unit.\n●Choose the item to change; to change soldiers, enter the number and carry it out.\n●To change to cavalry, gunners or mounted gunners, you need as many horses and guns as soldiers.\n●The number of soldiers that can be assigned depends on the officer's @122@.
+
+@174
+●Soldiers not assigned to any officer become unassigned troops. Remaining unassigned troops are discharged.
+
+@175
+●Skill at speaking. It helps in dealing with merchants and in cheering allies.
+
+@176
+[Cost: @039@ 5-15]\n●Gives an officer a reward. A reward raises the officer's @091@.\n●Choose the officer and the reward.\n●Rewards\nGold / Rice: Given from Corps 1's gold or rice. Up to 100 per officer and up to 5 officers at a time.\nTreasure: Given from the @017@ the daimyo owns.
+
+@177
+Rank: Gives one of the @019@ the daimyo owns, except the highest.\n●The effect of <Reward> depends on the daimyo's "@123@" and the reward given.
+
+@178
+[Cost: @039@ 5-15]\n[Once per officer]\n●Gives gold or rice to the castle's residents to raise @078@. Higher loyalty means more gold and rice collected.\n●<Alms> can raise loyalty up to 100.\n●Choose the officers, whether to give gold or rice, and enter the amount of gold or rice to give.
+
+@179
+●Up to 5 officers can be chosen at a time.\n●Up to 200 gold or rice per officer can be given at a time.\n●The result of <Alms> depends on the officer's "@067@" and "@123@" and the amount given.
+
+@180
+●An officer's rank has six grades, from daimyo to ashigaru captain.\n●The number of @117@ that can be assigned differs by rank.\n●According to @031@, you can raise rank with <@061@> under [@065@].\n●If you hire a captured enemy officer, his rank drops by one and his merit drops to the value needed to be promoted to that rank.
+
+@181
+●Rank / Soldiers / Merit\nDaimyo: 100 soldiers / cannot be promoted\nElder: 100 soldiers / 900 merit needed\nSenior retainer: 75 soldiers / 600 merit needed\nCommander: 55 soldiers / 350 merit needed\nSamurai general: 40 soldiers / 150 merit needed\nAshigaru captain: 30 soldiers / 0 merit needed\n●A hired rōnin becomes an ashigaru captain.\n●A daimyo who joins you through <@029@> under [@012@] becomes an elder.
+
+@182
+●An officer's charm and charisma.\n●"CHA" rises according to the @019@ he owns.\n●If he owns no rank, the maximum is 100.
+
+@183
+●"CHA" affects the following commands.\n[@035@]\n<@038@> <@099@> <@120@> <@097@>\n<@130@> <@028@> <@029@>\n<@045@> <@081@> <@101@>\n<@072@>\n[@064@]\n<@121@> <@087@>\n[@070@]\n<@083@> <@088@> [@044@]
+
+@184
+●A corps commander with low @091@ may turn against the daimyo.\n●A commander who rebels becomes a daimyo, taking his whole corps with him and breaking away.
+
+@185
+[@140@ only]\n●Attacks an adjacent castle gate to lower its defence.\n●Only sortied units can use it.\n●Choose your unit and the gates that can be rammed get a marker. Choose a gate and carry it out.\n●When a gate's defence reaches 0, it opens and units can pass through into the castle.
+
+@186
+[Cost: @039@ 10]\n[Once per officer]\n[Needs the @127@ skill]\n●Sets fire to another daimyo's castle. If it succeeds, a fire breaks out in the castle and its @058@ falls.\n●Choose the officer and the castle to burn and carry it out.\n●The result of <Arson> depends on the officer's "@080@".
+
+@187
+●The ability to carry out arson and fire attacks.
+
+@188
+●Field battles are fought on the war screen.\n●Sortied units fight each other outside castles on the war map.\n●A unit next to a castle that chooses the castle as its destination next turn rushes in and the battle becomes a @140@. A castle of a clan you are not at war with cannot be entered.
+
+@189
+●An officer's ambition and drive. When a corps commander's ambition is high, his corps recovers @039@ more easily, but he is more likely to start a @124@.\n●"AMB" rises according to the @017@ he owns.\n●If he owns no treasure, the maximum is 100.
+
+@190
+●"AMB" affects the following commands.\n[@035@]\n<@038@>\n[@064@]\n<@079@>\n[@070@]\n<@005@> <@002@>
+
+@191
+[Cost: @039@ 20]\n[Once per officer]\n●Takes a gift to another daimyo to raise @131@. Friendship with that daimyo rises.\n●A daimyo with high friendship is less likely to attack you.\n●Choose the daimyo, the envoy and enter the gold to take as a gift, then carry it out.
+
+@192
+●The result of <Friend> depends on the envoy's "@067@", "@080@" and "@123@", his @122@, the size of the gift and friendship with the daimyo.
+
+@193
+●Friendship with another daimyo. When it is high, diplomacy with him succeeds more easily and he is less likely to attack you.\n●It rises with <@130@> under [@012@].\n●The maximum is 100.
+
+@194
+[Cost: @039@ 10]\n[Once per officer]\n[Needs the @084@ skill]\n●Spreads false information in another daimyo's castle to provoke a war. If it succeeds, the castle you worked on becomes more likely to attack the castle you named as the target.\n●Choose the officer, the castle to provoke and the castle it should be made to attack, then carry it out.
+
+@195
+●The result of <Instigate> depends on the officer's "@080@".
+
+@196
+[Cost: @039@ 10]\n●Transports goods by changing the amount of goods held between Corps 1 and another corps.\n●Choose the corps, the goods and the amount.\n●Reducing the amount sends goods to Corps 1; increasing it brings goods in from Corps 1.\n●You cannot enter a value above the two corps' combined total.
+
+@197
+[Cost: @039@ 0]\n●Resumes play from the point you last saved.
+
+@198
+[Cost: @039@ 0]\n[Once per officer]\n●Calls officers from your other castles.\n●Choose the castle and the officers to call.\n●Any number of officers can move at once.\n●If you call a corps commander, the castle becomes a castle of his corps.
+
+@199
+●If you call a corps commander to your main castle, he is dismissed as commander. A new commander is chosen automatically for his corps.
+
+@200
+[Cost: @039@ 10]\n[Once per officer]\n[Needs the @137@ skill]\n●Spreads bad rumours about another daimyo to split him from his officers. If it succeeds, the rumours spread and the @091@ of his officers falls.\n●Choose the officer and the castle to target and carry it out.\n●The result of <Rumour> depends on the officer's "@080@".
+
+@201
+●The ability to confuse officers and soldiers.
+
+@202
+[Cost: @039@ 10]\n[Once per officer]\n[Needs the @139@ skill]\n●Makes the residents of another daimyo's castle flee. If it succeeds, they leave and that castle's @089@ falls, while the draft capacity of your own castle rises.\n●Choose the officer and the castle to drain and carry it out.
+
+@203
+●The ability to drain residents and to draft emergency troops during war.
+
+@204
+●Sieges are fought on the siege screen.\n●In a siege, each unit gets three chances to act per turn.\n●Open the gate or climb the wall and make for the castle keep.\n●A castle's gate and keep have defence ratings. When the gate's defence reaches 0, it opens. When the keep's defence reaches 0, the keep can be entered.
+
+@205
+●When an attacking unit enters the keep, the castle falls and the siege ends.\n●When a siege ends, the units that took part are placed around the castle again.
+

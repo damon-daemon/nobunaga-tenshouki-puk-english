@@ -1,0 +1,300 @@
+@10000
+Nigaho Takamasa\n1560-1625
+
+@10001
+Head of the Yuri Twelve. Camped at Nagoya Castle, Hizen, in the Bunroku campaign. Won merit in the Aizu campaign and was commended by Tokugawa Ieyasu. Joined the East at Sekigahara; his 5,000 koku were confirmed.
+
+@10002
+Ujiie Sadanao\n?-?
+
+@10003
+Mogami retainer. When a new succession dispute struck the feud-ridden house, he mediated from his sickbed and secured the handover of the headship to Yoshiaki.
+
+@10004
+Nakano Yoshitoki\n?-1574
+
+@10005
+Second son of Mogami Yoshimori. Favoured by his father, he fell out with his elder brother Yoshiaki over the succession and started a civil war, but was destroyed by Yoshiaki's relentless attacks.
+
+@10006
+Ujiie Mitsuuji\n?-1609
+
+@10007
+Retainer of Mogami Yoshiaki. Born into the Naruse family, he took over from Ujiie Morimune and changed his surname. A fine warrior, he fought hard against the invading Uesugi Kagekatsu at Sekigahara.
+
+@10008
+Oniniwa Yoshinao\n1513-1585
+
+@10009
+Date retainer. Became commander-in-chief at the Battle of Hitotoribashi, called "Sekigahara of the Tohoku". The Date lost, and though old, Yoshinao volunteered to cover the retreat and died in battle.
+
+@10010
+Nakano Munetoki\n?-?
+
+@10011
+Elder of the Date. Opposed Harumune's brother Sanemoto joining the Uesugi, sparking the "Tenbun Great Disturbance". Favoured by Harumune, he turned on Terumune and died a wanderer.
+
+@10012
+Date Sanemoto\n1527-1587
+
+@10013
+His adoption into the Echigo Uesugi split his father Tanemune and brother Harumune, growing into the "Tenbun Great Disturbance". After it he served Harumune, mainly handling diplomacy.
+
+@10014
+Endō Motonobu\n1532-1585
+
+@10015
+Date retainer. After chief elder Nakano Munetoki fell, he served as the Date diplomat, exchanging letters and gifts with Oda Nobunaga, Tokugawa Ieyasu and Hōjō Ujiteru. Followed Terumune in death at his grave.
+
+@10016
+Koyanagawa Morimune\n1523-1595
+
+@10017
+Date retainer. Attacked Kaminoyama Castle, held by Mogami retainer Satomi Minbu, and fought Ōuchi Sadatsuna at Iinokarimatsuda in Date district. Brave, and also skilled at stratagems.
+
+@10018
+Gotō Nobuyasu\n1555-1614
+
+@10019
+Retainer of Date Masamune. Held Hinohara Castle against the Ashina. Fought in the Bunroku campaign and at Sekigahara. Fond of a yellow horo cloak, he earned the nickname "Yellow Gotō".
+
+@10020
+Harada Munetoki\n1565-1593
+
+@10021
+Date retainer. Entrusted with military affairs by Masamune at only 18, he won merit in many fields. Trusted as a valiant warrior, he died of illness while serving in the Bunroku campaign.
+
+@10022
+Suzuki Motonobu\n1555-1620
+
+@10023
+Date retainer. Foreseeing a "Masamune the ruler", he drafted a Date shogunate's code of rules and "constitution". His dream failed, and on his deathbed he had them burned.
+
+@10024
+Hasekura Tsunenaga\n1571-1622
+
+@10025
+Date retainer. Visited Spain and Rome with the Keichō embassy to Europe, but returned with little to show. Two years later he died in despair.
+
+@10026
+Yashiro Kageyori\n1563-1608
+
+@10027
+Date retainer. Favoured by Masamune, he excelled at crushing revolts and rebellions; his cold, ruthless command chilled even Masamune. His arrogance cost him his fief.
+
+@10028
+Satake Yoshiatsu\n1507-1545
+
+@10029
+16th head of the Satake. Fought his younger brother Yoshimoto for the headship in repeated battles, finally killing him and establishing his rule; built a Satake kin-run system of control.
+
+@10030
+Okamoto Zentetsu\n?-1583
+
+@10031
+Satake retainer. A monk who served Yoshiatsu, Yoshiaki and Yoshishige as a close aide. Ranked just below the Satake kin in the house and played a key role in diplomacy.
+
+@10032
+Satake Yoshikata\n?-?
+
+@10033
+Chief retainer of Satake Yoshiaki. Managed household affairs. In 1566 he attacked Nasu Sukitane but was beaten at Takase and surrendered at Uchiyama.
+
+@10034
+Satake Yoshinori\n1570-?
+
+@10035
+Satake kinsman, called "Lord Kita". When Yoshishige's third son Sadataka was adopted into the Iwaki, he went along as attendant and ran the Iwaki household.
+
+@10036
+Satake Yoshihisa\n?-1601
+
+@10037
+Satake kinsman. Friendly with Ishida Mitsunari, and through him close to Toyotomi Hideyoshi. This link is said to be one reason the Satake joined the West at Sekigahara.
+
+@10038
+Ōnawa Yoshitatsu\n?-?
+
+@10039
+Satake retainer. Ruled the Nango area of Mutsu under Satake Yoshihisa. Followed Satake Yoshihiro, adopted into the Ashina, to Aizu, and returned to Hitachi when the Ashina fell.
+
+@10040
+Okamoto Kenitsu\n?-?
+
+@10041
+Satake retainer. Following his father Zentetsu, he became a monk and served Yoshishige and Yoshinobu as an aide. Like his father, he played a key role in diplomacy.
+
+@10042
+Wada Akitame\n?-?
+
+@10043
+Chief retainer who served three generations of the Satake. During the Korean campaign he stayed in Hitachi as top official running the domain, playing a large part in both domestic affairs and diplomacy.
+
+@10044
+Edo Tadamichi\n1507-1564
+
+@10045
+Head of the Edo family of Hitachi. Fought the Satake for supremacy in Hitachi but lost; made peace in 1551 and became their vassal.
+
+@10046
+Oda Masaharu\n1492-1548
+
+@10047
+Head of the Oda family of Hitachi. Sided with Koga Kubō Ashikaga Harauji at the Battle of Kawagoe in 1546 and lost.
+
+@10048
+Sugaya Katsusada\n?-?
+
+@10049
+Chief retainer of the Oda; deputy of Oda Ujiharu. In 1516 he defeated the Hitachi local lord Wakaizumi Gorōzaemon and seized Tsuchiura Castle. Fought the Uesugi and Satake in many places.
+
+@10050
+Sugaya Masasada\n?-?
+
+@10051
+Son of Oda chief retainer Sugaya Katsusada; served Oda Ujiharu. Fought well, briefly retaking Oda Castle from the Satake, but followed Ujiharu when he submitted to the Satake in 1583.
+
+@10052
+Sugaya Norimasa\n?-?
+
+@10053
+Son of Sugaya Masasada. Took Oda Ujiharu, driven from his castle, into Tsuchiura Castle and strove to retake Oda Castle. Confined in Makabe district at the Odawara campaign; later a Tokugawa hatamoto.
+
+@10054
+Yamakawa Naosada\n1513-1560
+
+@10055
+Joined the 1556 Battle of Ebishima, where Yūki Masakatsu rallied the lords against the Oda. The Yamakawa descend from Shigemitsu, son of Yūki Tomomitsu, a descendant of Fujiwara Oyama Masamitsu.
+
+@10056
+Yūki Tomokatsu\n1569-1628
+
+@10057
+Second son of Utsunomiya Hirotsuna. Adopted into the Yūki, forming a Yūki-Utsunomiya-Satake alliance. Returned to Utsunomiya when Toyotomi Hideyoshi had Hashiba Hideyasu (Ieyasu's son) adopted into the Yūki.
+
+@10058
+Yamakawa Ujishige\n1539-1567
+
+@10059
+Northern Kantō lords and clans united against the Hōjō, but Ujishige sided with them. When Uesugi Kenshin marched into the Kantō he left the Hōjō and joined the Uesugi.
+
+@10060
+Yamakawa Harushige\n?-1593
+
+@10061
+When the Hōjō, flushed from taking the Oyama, invaded Yūki and Yamakawa lands, he allied with the Yūki and Satake and drove them off, getting the Yamakawa through the crisis.
+
+@10062
+Tagaya Masahiro\n?-?
+
+@10063
+Yūki retainer. Active mainly in diplomacy, as envoy to the Satake and Utsunomiya. Arranged Tokugawa Hideyasu's adoption into the Yūki, and Hideyoshi praised him for it.
+
+@10064
+Tagaya Shigetsune\n1558-1618
+
+@10065
+Lord of Shimozuma Castle, Shimōsa. Courted Nobunaga and Hideyoshi early and joined the Odawara campaign; his fief was confirmed. Resenting orders to serve the Yūki, he skipped the Bunroku campaign.
+
+@10066
+Ashikaga Yoshiaki\n1482-1538
+
+@10067
+Second son of Koga Kubō Masauji. Opposing his father and brother Takamoto, he held Oyumi Castle in Shimōsa and styled himself Oyumi Gosho. Allied with the Satomi against the Hōjō; lost at Kōnodai and fell.
+
+@10068
+Yanada Takasuke\n?-?
+
+@10069
+Chief retainer of the Koga Kubō Ashikaga. Married Harauji's daughter to Hōjō Ujiyasu, sealing a pact between the houses. But at Kawagoe in 1546 Harauji betrayed Ujiyasu.
+
+@10070
+Yanada Harusuke\n1524-1594
+
+@10071
+Chief retainer of Koga Kubō Ashikaga Harauji. When Ujiyasu imprisoned Harauji, he backed Harauji's son Fujiuji. To protect the Kubō house he allied with Uesugi Kenshin and Takeda Shingen against the Hōjō.
+
+@10072
+Chiba Masatane\n?-?
+
+@10073
+Father of Chiba Toshitane and Tanetomi. The Chiba are a famous Shimōsa house since Tsunetane, who helped Minamoto no Yoritomo found the Kamakura shogunate; details of their early Sengoku years are unknown.
+
+@10074
+Hara Tanesada\n?-?
+
+@10075
+Chiba retainer. In 1561 he lost Usui and Oyumi Castles to Satomi retainer Masaki Tokishige, but retook both when the Satomi lost the Second Battle of Kōnodai, redeeming himself.
+
+@10076
+Chiba Kunitane\n1557-1585
+
+@10077
+Lord of Sakura Castle in Shimōsa; son of Chiba Tanetomi. His wife was Hōjō Ujinao's adopted daughter. Killed in 1585 by a resentful aide.
+
+@10078
+Chiba Shigetane\n1582-1633
+
+@10079
+Son of Chiba Kunitane. When his father was murdered by retainers, he became a Hōjō hostage under Hara Wakasa-nyūdō's guardianship. When the Hōjō fell, Toyotomi Hideyoshi confiscated his fief.
+
+@10080
+Masaki Noritoki\n?-1581
+
+@10081
+Satomi retainer; adopted son of Masaki Tokishige. After his father's death he became lord of Ōtaki Castle. In 1580 he rebelled against Satomi Yoshiyori and attacked Awa but lost, and was assassinated by retainers.
+
+@10082
+Masaki Tokitada\n?-1576
+
+@10083
+Satomi retainer. Joined nearly every Satomi battle, earning many honours. After the Second Battle of Kōnodai he defected to the Hōjō to preserve the Masaki, and was allowed back late in life.
+
+@10084
+Satomi Yoshiyori\n1543-1587
+
+@10085
+Made his brother Yoshihiro's son Umeōmaru a monk and took over the Satomi headship. Destroyed Masaki Noritoki, who rebelled in league with the Hōjō, at Ōtaki Castle, and pacified Kazusa.
+
+@10086
+Satomi Yoshiyasu\n1573-1603
+
+@10087
+Son of Yoshiyori; lord of Tateyama Castle in Awa. Served in Hideyoshi's Odawara campaign; lost Kazusa but kept all of Awa, preserving the Satomi house.
+
+@10088
+Masaki Yoritada\n1551-1622
+
+@10089
+Became a hostage when his father Tokitada submitted to the Hōjō. After returning to the Satomi he held Katsuura Castle. Went to Kii to rely on his son Tameharu, a Kii Tokugawa retainer, and died there.
+
+@10090
+Sano Masatsuna\n?-1574
+
+@10091
+Lord of Karasawayama Castle in Shimotsuke; retainer of Koga Kubō Ashikaga Yoshiuji. Attacked ten times in 13 years by the Uesugi Kenshin army, said to be the strongest of the age, he held Karasawayama.
+
+@10092
+Sano Munetsuna\n?-1585
+
+@10093
+Lord of Karasawayama Castle in Shimotsuke. Allied with the Satake of Hitachi against the Hōjō. Drove off Hōjō Ujiteru in 1581; killed in the Battle of Hikoma in 1585.
+
+@10094
+Sano Fusatsuna\n?-1601
+
+@10095
+Lord of Karasawayama in Shimotsuke. Served Toyotomi Hideyoshi, winning merit in the Odawara campaign, and kept Karasawayama's 39,000 koku. Later took the name Tentokuji Ryōhaku. Said to be a master swordsman.
+
+@10096
+Minagawa Hiroteru\n1548-1627
+
+@10097
+Fought the Hōjō, then made peace and submitted. Surrendered to Tokugawa Ieyasu at Odawara and joined Sekigahara, but lost his fief after the shogunate was founded.
+
+@10098
+Nasu Takasuke\n?-?
+
+@10099
+Opposed his father Masasuke, who was allied with Utsunomiya Hisatsuna, and became independent head of the Nasu. Killed Utsunomiya Hisatsuna at the Battle of Kitsuregawa.
+

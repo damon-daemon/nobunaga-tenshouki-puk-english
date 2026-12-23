@@ -1,0 +1,1047 @@
+@2000
+No {021a} has been entered.
+
+@2001
+{021a}? What is that?
+
+@2002
+How much {021a} will you {021b}?
+
+@2003
+Please make the required entries.
+
+@2004
+Please decide on the {021a}.
+
+@2005
+This is unlikely to have any effect. Please reconsider.
+
+@2005.1
+I understand your thinking, but it would be pointless this time.
+
+@2006
+My lord, if I may speak: I believe this will have no effect.
+
+@2006.1
+That would have no effect...
+
+@2006.2
+A report, my lord. I fear this will have no effect at all.
+
+@2006.3
+You jest, my lord. This would have no effect whatsoever.
+
+@2006.4
+My lord, this will have no effect whatsoever. Is that what you wish?
+
+@2006.5
+With respect, I doubt this will bear any fruit at all.
+
+@2006.6
+Your idea is a fine one, my lord, but it will have no effect.
+
+@2006.7
+With respect, my lord, this will have no effect at all.
+
+@2007
+Save the game?
+
+@2008
+Creating a new save file.
+
+@2009
+Not enough space on the hard disk. Cancelling the save.
+
+@2010
+Which data will you load?
+
+@2011
+Where will you save the data?
+
+@2012
+Overwrite the save.
+
+@2013
+Nothing has been selected.
+
+@2014
+Message Display\nMouse Speed\nOther Clans' Wars\nMusic\nSound FX\nVolume
+
+@2015
+You have no treasures.
+
+@2016
+There are no princesses.
+
+@2017
+Not enough funds.
+
+@2018
+There is no officer available.
+
+@2019
+Not enough action points.
+
+@2020
+The merchant seems to be away at the moment.
+
+@2021
+There is no {021a}.
+
+@2022
+No officer has been chosen to carry it out.
+
+@2023
+End the command. Is that all right?
+
+@2024
+Choose the corps to be newly formed.
+
+@2025
+No more new corps can be formed.
+
+@2026
+That castle cannot be made a seat.
+
+@2027
+Next, the castles will be allotted.
+
+@2028
+Choose the {021b} for Corps {021a}.
+
+@2029
+There is no corps that can be allotted.
+
+@2030
+The seat castles cannot be allotted.
+
+@2031
+Choose a corps.
+
+@2032
+Allot the castles.
+
+@2032.1
+Corps to merge into
+
+@2033
+{021a} has already been selected.
+
+@2034
+There is no corps to choose.
+
+@2035
+There is no corps that can be merged.
+
+@2036
+Choose the corps to renumber.
+
+@2037
+There is no corps that can be renumbered.
+
+@2038
+Choose the corps to reappoint.
+
+@2039
+There is no officer who can be appointed.
+
+@2040
+We will march on {021a}. Is that all right?
+
+@2041
+Choose a policy.
+
+@2042
+The policies of all clans have now been decided.
+
+@2043
+Which daimyo will you open diplomacy with?
+
+@2044
+A target castle cannot be set.
+
+@2045
+The council for this season has already been held.
+
+@2046
+There is no corps that can be given orders.
+
+@2047
+There is no candidate target castle.
+
+@2048
+Prohibited actions cannot be entered for the 1st Corps.
+
+@2049
+{021a} cannot be prohibited.
+
+@2050
+Choose the corps to give orders to.
+
+@2051
+No more {021a} is possible.
+
+@2052
+There is nothing to give.
+
+@2053
+There is not enough {021a} for everyone.
+
+@2054
+There is not enough {021a} for everyone.
+
+@2055
+Clearing land is ninja training too...
+
+@2055.1
+Tea after a day of clearing land tastes especially fine...
+
+@2055.2
+The new fields are ready...
+
+@2055.3
+The new embankment works wonders. I shall call it the {020166} Dyke.
+
+@2055.4
+{C151}, look! What splendid new rice fields we have made!
+
+@2055.5
+Our efforts have paid off: fine new farmland is complete.
+
+@2055.6
+Clearing the land myself, I have learned a little more about governing.
+
+@2055.7
+Sweating beside the farmers has taught me a great deal...
+
+@2056
+I shall instruct the people to grow a better strain of rice.
+
+@2056.1
+I encouraged fertiliser and improved it too. The harvest will grow!
+
+@2056.2
+The irrigation works are done. The rice harvest will leap up!
+
+@2056.3
+I encouraged the use of oxen and horses as work animals, with good results.
+
+@2057
+Farming simply does not suit me...
+
+@2057.1
+I built an embankment, but yesterday's rain washed it away...
+
+@2057.2
+I tilled the slope, but a landslide left no trace of it...
+
+@2057.3
+I misjudged the budget, and the funds ran out before the land was levelled...
+
+@2057.4
+Most of the peasants sent to the new fields have fled...
+
+@2058
+Building a town is ninja training too...
+
+@2058.1
+Tea after building a town tastes especially fine...
+
+@2058.2
+The castle town will flourish now...
+
+@2058.3
+Just look at how lively the market is!
+
+@2058.4
+Trade is booming, and the markets seem to open more often.
+
+@2058.5
+Seeing the town grow, I have learned much.
+
+@2058.6
+Building the town has taught me a little about governing and relieving the people.
+
+@2059
+I cleared away the checkpoints, and the merchants are far more active.
+
+@2059.1
+I funded the town's merchants... and you see the result.
+
+@2059.2
+I repaired the roads and bridges... the town will prosper for years to come.
+
+@2059.3
+With the canals in order, the town need not fear a growing population.
+
+@2060
+Reckoning accounts simply does not suit me...
+
+@2060.1
+A crooked merchant tricked me and took every last coin...
+
+@2060.2
+Persuading the merchants who opposed the edict used up all the funds...
+
+@2060.3
+The new bridge was swept away by the rain the day before yesterday...
+
+@2060.4
+The new policy backfired, and the town has lost its vigour...
+
+@2061
+Building a castle is ninja training too...
+
+@2061.1
+Tea after building a castle tastes especially fine...
+
+@2061.2
+The castle has grown stronger...
+
+@2061.3
+During the work the stone wall collapsed. I nearly lost my life...
+
+@2061.4
+I am proud of the new fort. I name it "{020165} Bailey".
+
+@2061.5
+{C151}, look! What a splendid castle it has become!
+
+@2061.6
+It is not only strong, but impressive to look at.
+
+@2061.7
+It is plain how greatly castle-building has advanced in recent years...
+
+@2061.8
+The newly built hall smells wonderful...
+
+@2062
+I tried adopting new castle-building techniques. What do you think?
+
+@2062.1
+I was particular about the wall materials. Sturdy and long-lasting!
+
+@2062.2
+I added moats and earthworks to strengthen the castle's defences.
+
+@2062.3
+I repaired the castle throughout... it is as good as new.
+
+@2063
+Building castles simply does not suit me...
+
+@2063.1
+Skimping on costs backfired badly... cheap work is no good.
+
+@2063.2
+The design proved unworkable, and I had to abandon the plan...
+
+@2063.3
+I underestimated the budget and failed magnificently. {C151}...{C151}...
+
+@2063.4
+I finished the work in one night and astonished the world, but it collapsed the next day...
+
+@2064
+Giving alms is ninja training too...
+
+@2064.1
+Tea after giving alms tastes especially fine...
+
+@2064.2
+The people were delighted...
+
+@2064.3
+Even the village girls say "{020166} is wonderful!" How embarrassing.
+
+@2064.4
+Listen... you can hear the people's joyful voices even from here.
+
+@2064.5
+The people are happy. When word spreads, more will gather in the town.
+
+@2064.6
+Seeing how the people live, I felt how hard governing is...
+
+@2064.7
+I learned of the people's poverty... and even more, of their strength.
+
+@2065
+True benevolence is enriching the people without alms, but that is no easy task...
+
+@2065.1
+The people are overcome... look, that man is even dancing!
+
+@2065.2
+I have always wished to ease the lives of the poor.
+
+@2065.3
+Once the wars end, such alms will no longer be needed.
+
+@2066
+Giving to others has never been my strength...
+
+@2066.1
+Rumour says the alms were diverted, but that is nonsense...
+
+@2066.2
+The alms were too small and only angered the people...
+
+@2066.3
+The people have grown spoiled, and pay no heed to such alms...
+
+@2066.4
+To have my good intentions misunderstood... I feel rather sad...
+
+@2067
+No more troops can be drafted from {021a}.
+
+@2068
+At most 1 can be drafted.
+
+@2069
+Raising troops is ninja training too...
+
+@2069.1
+Tea after drafting troops tastes especially fine...
+
+@2069.2
+The troops have gathered safely...
+
+@2069.3
+{C151}, look at these men's faces! They all look strong.
+
+@2069.4
+Some look unreliable, but we have the numbers.
+
+@2069.5
+Gathering troops is harder than I thought. A good lesson...
+
+@2069.6
+We gathered as many troops as the budget allowed. A relief.
+
+@2070
+I must train these new troops quickly... the hard part starts now.
+
+@2070.1
+We have more troops, but we must not let our guard down.
+
+@2070.2
+In our clan's hour of need, these men will serve us well.
+
+@2070.3
+Fine troops have gathered... the effort was worth it.
+
+@2071
+Training troops is ninja discipline too...
+
+@2071.1
+Tea after training tastes especially fine...
+
+@2071.2
+Our troops have grown strong...
+
+@2071.3
+{C151}, the troops' faces have grown firmer too.
+
+@2071.4
+I trained them hard, so their spirit is high.
+
+@2071.5
+The troops learn quickly, and training goes well.
+
+@2071.6
+Whether troops live or die depends on their training...
+
+@2072
+They can now form up flexibly as the battle demands.
+
+@2072.1
+I tried a new training method... the results are fair.
+
+@2072.2
+I taught the troops that future wars will turn on massed fighting.
+
+@2072.3
+Their movements are transformed... the effort was worth it.
+
+@2073
+There are no soldiers at all in {021a}.
+
+@2074
+There are no troops to organise.
+
+@2075
+The number of soldiers cannot be changed.
+
+@2076
+Unassigned soldiers will be dismissed.
+
+@2077
+Reorganise from the beginning?
+
+@2078
+There is no castle to move to.
+
+@2078.1
+Student Officer  Lecture Subject
+
+@2079
+{020164} has already been chosen for the {021a}.
+
+@2080
+{020164} has acquired the "{021a}" ability.
+
+@2081
+Which treasure will be the prize?
+
+@2082
+Who will take part?
+
+@2083
+There is no treasure available.
+
+@2084
+There are too few officers able to take part.
+
+@2085
+Choose the treasure to be the prize.
+
+@2086
+This is bad.
+
+@2086.1
+Hmmmm.
+
+@2086.2
+What...
+
+@2086.3
+Oh dear.
+
+@2087
+Do your best.
+
+@2087.1
+Strive hard.
+
+@2087.2
+Strive.
+
+@2088
+Now, the {021a} will begin.
+
+@2089
+Everyone, show the full fruit of your daily training.
+
+@2090
+The winner will receive {021b}.
+
+@2090.1
+\sI shall present it.
+
+@2090.2
+\sYou may have it.
+
+@2090.3
+\sIt shall be bestowed.
+
+@2090.4
+\sI bestow it.
+
+@2091
+{C2086}. I am poor at {021a}... but it cannot be helped.
+
+@2092
+This time I merely take part. {021b} is tempting, though...
+
+@2093
+Victory is a matter of luck, but since I take part, I shall give my all.
+
+@2094
+It looks a tough contest, but I have not given up on {021b}.
+
+@2095
+With {021b} as the prize, I cannot hold back.
+
+@2096
+I have no time for a mere {021a}, but very well...
+
+@2097
+{C154}... this should be a good match. I itch to fight.
+
+@2098
+Judging by this field, I can expect quite a bit.
+
+@2099
+{C151}, at this {021a} I shall let the world know my strength.
+
+@2100
+{021a} is my forte. I shall take {021b}.
+
+@2101
+It is an honour to be invited to a tea gathering like this.
+
+@2102
+It seems your house has quite a few tea connoisseurs.
+
+@2103
+I wonder if there is anyone here who meets my eye.
+
+@2104
+Watch my secret art of tea to your heart's content.
+
+@2105
+Today I come to borrow strength from all of you.
+
+@2106
+Only with chances like this is there any point in honing one's skill.
+
+@2107
+You will not even see my sword move.
+
+@2108
+My Shinkage school knows no defeat.
+
+@2109
+Winning is secondary. Taking part is what matters.
+
+@2110
+Daily effort, piled up, is what counts.
+
+@2111
+No learning is gained overnight.
+
+@2112
+There is no royal road to learning.
+
+@2113
+What is wrong, {C4}? The hand holding the tea whisk is trembling.
+
+@2113.1
+In the spirit of wabi-sabi, I seem to have the deeper grasp.
+
+@2114
+Oh dear... you have no room in your heart to enjoy the tea.
+
+@2114.1
+What is it? You have looked unwell for some time.
+
+@2114.2
+{021b} will soon be in my hands... oh, forgive me.
+
+@2115
+Drink
+
+@2115.1
+Have some
+
+@2116
+In wabi-sabi, {C4} is still a step ahead...
+
+@2116.1
+In the way of tea, your {C1} has already been surpassed...
+
+@2117
+...Quite a skilled hand... no, not yet.
+
+@2117.1
+I feel a little ill... perhaps I drank an amateur's tea.
+
+@2117.2
+{021b} may slip away... no, I am only muttering.
+
+@2118
+Damn it
+
+@2118.1
+Curses
+
+@2119
+In place of {C4}, I shall win {021b}.
+
+@2119.1
+Not bad, but you are still no match for your {C1}!
+
+@2120
+Quite a skilled hand, for a self-taught one.
+
+@2120.1
+The way of tea is deep... do not be discouraged; keep at it daily.
+
+@2120.2
+The spirit of wabi-sabi is not easily gained. Do not mind it.
+
+@2121
+Awful
+
+@2121.1
+It was not to my taste
+
+@2122
+Compared to {C4}, I was a mere chick at tea.
+
+@2122.1
+In wabi-sabi, {C4} has surpassed me...
+
+@2123
+I am impressed. I would like to become your pupil.
+
+@2123.1
+It seems I still lack discipline...
+
+@2123.2
+To think there is someone like {C7}. The world is wide.
+
+@2124
+Another cup? {C151}, I shall whisk you one.
+
+@2124.1
+More? {C2115}! I shall whisk as many as you like.
+
+@2124.2
+{021b} is as good as mine.
+
+@2124.3
+I look forward to it.
+
+@2125
+Th-this taste... {C2118}! I want to drink more...
+
+@2125.1
+No good. I am all impatience, and my heart is unsettled.
+
+@2125.2
+Compared to {C7}'s tea, my own tea tastes...
+
+@2125.3
+{C2118}. Perhaps my tea tastes the worse...
+
+@2126
+I would do better to put my effort into service than into tea.
+
+@2126.1
+To be frank, {C7}'s tea was {C2121}.
+
+@2126.2
+So that means {021b} chose me.
+
+@2126.3
+Even when peace comes, I can live by tea.
+
+@2127
+I seem to have had no room even on the battlefield to enjoy tea.
+
+@2127.1
+{C7} seems to have the deeper grasp of wabi-sabi.
+
+@2127.2
+I suppose I am closer to an eccentric than a man of refinement.
+
+@2127.3
+The frustration is as great as losing a battle.
+
+@2128
+Your strength cannot be only this. Come at me!
+
+@2128.1
+{C4} has improved, but is this all there is?
+
+@2129
+I have not shown half my strength yet... come at me in earnest.
+
+@2129.1
+Your sword point wavers... you lasted this long, but this is the end.
+
+@2129.2
+The gap from casting off every desire and living for the sword begins to show.
+
+@2130
+As expected of {C4}, but I am not beaten yet.
+
+@2130.1
+To struggle against {C4}... time to get serious.
+
+@2131
+You are better than I thought. I must fight in earnest, or it would be rude.
+
+@2131.1
+Superb skill. I cannot show even a moment's opening.
+
+@2131.2
+It has been long since I met someone who made me so serious.
+
+@2132
+I beat {C4}... this pleases me more than winning.
+
+@2132.1
+A good match. I am glad of {C4}'s struggle.
+
+@2133
+A slight difference makes the great difference of win and loss.
+
+@2133.1
+Victory and defeat are a matter of luck, are they not? It is the gap in daily training.
+
+@2133.2
+Take my swordplay as a model for your future training.
+
+@2134
+As expected, {C4} is strong... there was no place for me.
+
+@2134.1
+Well done, you won. I am pleased as your {C1}.
+
+@2135
+I yield... {020266}'s sword is the sword I have sought...
+
+@2135.1
+Did an opening catch me for an instant? {021b} must have dazzled me...
+
+@2135.2
+Against any foe I never broke a sweat. To lose...
+
+@2136
+You are out of breath. I can see the end.
+
+@2136.1
+Whoever my opponent, I show no mercy.
+
+@2136.2
+At this rate {021b} will be mine.
+
+@2136.3
+Never relax. Even when ahead, I do not ease up.
+
+@2137
+What spirit! Eyes like a hawk.
+
+@2137.1
+As expected of {C7}, but now the real fight begins. Come!
+
+@2137.2
+My arms are going numb... {C7}'s mighty sword is not to be underestimated.
+
+@2137.3
+Defence alone will not beat the enemy. Now it is my turn.
+
+@2138
+Sorry about that. I should have held back a little.
+
+@2138.1
+"Always on the battlefield." That spirit is why I won.
+
+@2138.2
+It is only the result of daily training. It is nothing much.
+
+@2138.3
+It is I who will take {021b}.
+
+@2139
+I yield... please teach me swordsmanship some day.
+
+@2139.1
+{021b} kept flashing in my mind... a blunder.
+
+@2139.2
+I lost today, but someday I will surely beat you.
+
+@2139.3
+So that is the limit of my swordsmanship... how bitter.
+
+@2140
+You have asked only simple questions for some time. What is the matter?
+
+@2140.1
+{C4}, your usual quibbling seems to have dried up.
+
+@2141
+Lost for words? There is plenty of time. Think it over.
+
+@2141.1
+You seem to be struggling with this humble monk's foolish questions.
+
+@2141.2
+Failing to answer a question of the Buddha's way shows a lack of faith.
+
+@2142
+When did {C4} think up such hard questions?
+
+@2142.1
+All this time... nothing but questions that treat a {C1} as no {C1} at all...
+
+@2143
+To corner this humble monk so far... you are not to be underestimated.
+
+@2143.1
+My questions so far were only the opening act. The real ones come now.
+
+@2143.2
+I never imagined you would answer my questions so easily.
+
+@2144
+I will not yield to {C4} in quibbling. {C151}
+
+@2144.1
+I have long known how {C4} argues back.
+
+@2145
+Those tainted by the worldly cannot give selfless answers.
+
+@2145.1
+I question myself constantly on the Buddha's way, and so I am tempered.
+
+@2145.2
+Through the Buddha I know all the ways of the world.
+
+@2146
+I feel I have been talked down again, as usual...
+
+@2146.1
+To be argued down by {C4} is most infuriating...
+
+@2147
+I lost, but thanks to it I have come one step closer to the Buddha's way.
+
+@2147.1
+My greed for {021b} has been rebuked.
+
+@2147.2
+I yield. The true sage is {020266}.
+
+@2148
+{C7}'s troubled face is rather amusing. {C151}
+
+@2148.1
+Holding your head will not bring an answer.
+
+@2148.2
+Unless you ask harder questions, my lead will not change.
+
+@2148.3
+Why not give up? Holding your head will not bring an answer.
+
+@2149
+A little more... give me a little more time. I am nearly at the answer.
+
+@2149.1
+Harder questions are more rewarding to answer, but this is too much...
+
+@2149.2
+Nothing but spiteful questions for some time now.
+
+@2149.3
+The questions I prepared have run out... I cannot win like this.
+
+@2150
+It seems I was the better strategist.
+
+@2150.1
+I lost, but it was only a debate. Do not mind it.
+
+@2150.2
+I am the one fit for {021b}.
+
+@2150.3
+It is as well this was not a diplomatic occasion.
+
+@2151
+My long-held doubt is solved. I lost, yet I feel refreshed.
+
+@2151.1
+I only lost a mere debate, so why am I angry...
+
+@2151.2
+An honest man like me could never think up quibbles.
+
+@2151.3
+I cannot win when asked questions I cannot answer myself.
+
+@2152
+The finest {021c} in all Japan was, after all,
+
+@2152.1
+\smyself, as I thought.
+
+@2152.2
+\smyself, as it turned out.
+
+@2152.3
+\smyself, as I knew.
+
+@2152.4
+\smyself, it seems.
+
+@2153
+A splendid showing as {021c}! As your reward, {021b}
+
+@2153.1
+\sshall be given.
+
+@2153.2
+\sis yours.
+
+@2153.4
+\sshall be granted.
+
+@2154
+Your house's people showed skill, but they are still no match for me.
+
+@2155
+Such an honour. To {C7}, with still greater loyalty, I shall
+
+@2155.1
+\sremain in service.
+
+@2155.2
+\soffer my service.
+
+@2155.3
+\srender my service.
+
+@2156
+I was impressed by this fine tea gathering. That is all for today...
+
+@2157
+If there is another such occasion, please call me. Farewell.
+
+@2158
+Thank you for such enjoyment. Until another occasion.
+
+@2159
+I want this day told to the end of time.
+
+@2159.1
+Taking part in this contest, I came to know my true ability.
+
+@2159.2
+I keenly felt that my strength is still immature.
+
+@2160
+You have let me see the fruit of your daily training,
+
+@2160.1
+\sand I thank you.
+
+@2160.2
+\sand I am pleased.
+
+@2160.3
+\sand I accept it.
+
+@2161
+{C2087} The {021a}
+
+@2161.1
+\sis now closed.
+
+@2161.2
+\sends here.
+
+@2161.3
+\sis closed.
+
+@2161.4
+\sis closed.
+

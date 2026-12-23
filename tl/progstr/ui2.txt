@@ -1,0 +1,446 @@
+PROG:8001a8dc	Owner
+PROG:8001a8f8	CHA +%2d
+PROG:8001a904	-
+PROG:8001a940	No more can be selected.
+PROG:8001aa70	Strategist's advice. Proceed?
+PROG:8001aa8c	Final
+PROG:8001aa98	Match %s
+PROG:8001aaa4	The remaining entrants\nare chosen automatically.\n
+PROG:8001aacc	%s %s  Prize: %s
+PROG:8001aae0	Swordplay
+PROG:8001ab34	\n%s VS %s
+PROG:8001ab40	%s wins
+PROG:8001ab74	Daimyo
+PROG:8001ab90	-
+PROG:8001ab9c	-
+PROG:8001abb0	-
+PROG:8001abc0	-
+PROG:8001abfc	No more can be selected.
+PROG:8001ac5c	12.Beyond Dreams
+PROG:8001ac6c	11.Radiant Field
+PROG:8001ac7c	10.Moonlit Camp
+PROG:8001ac88	9.Breeze
+PROG:8001ac94	7.Clouds
+PROG:8001aca0	6.Suite
+PROG:8001acac	4.Gale
+PROG:8001acb8	3.Crescent
+PROG:8001acc8	1.Hawk
+PROG:8001ad40	{C0}%-13s%d/8{CF}
+PROG:8001ad88	{C0}%-9sAllot to Corps %d{CF}
+PROG:8001ada4	{C0}%-8sWhich castle?{CF}
+PROG:8001adc0	{C0}Seats cannot be allotted{CF}
+PROG:8001adf4	-
+PROG:8001ae0c	Zero-player game?
+PROG:8001ae20	Is that all right?
+PROG:8001ae34	The typhoon seems to\nhave finally passed.
+PROG:8001ae58	The typhoon weakened\nand dissipated.
+PROG:8001aed4	-
+PROG:8001aee4	-
+PROG:8001af0c	Titles
+PROG:8001af1c	Treasures
+PROG:8001af2c	Corps
+PROG:8001af3c	Officers
+PROG:8001af88	Is that all right?
+PROG:8001af9c	Honnōji Incident (1582)
+PROG:8001afbc	Anti-Nobunaga Net (1571)
+PROG:8001afdc	Battle of Okehazama (1560)
+PROG:8001affc	Nobunaga's Birth (1534)
+PROG:8001b01c	{@25}OK
+PROG:8001b028	{@23}Movies
+PROG:8001b034	{@30}BGM
+# start settings buttons 8001b028-8001b04c: "{C0}%s{CF}" into 20-byte slots (0x800c6298) -> label <= 13 bytes incl. {@N} (session 19)
+PROG:8001b040	{@12}Other Wars
+PROG:8001b04c	{@27}Level
+PROG:8001b058	Advanced{@62}
+PROG:8001b064	Interm.{@62}
+PROG:8001b070	Beginner{@62}
+PROG:8001b07c	Skip{@62}
+PROG:8001b088	Ask{@62}
+PROG:8001b094	Show{@62}
+PROG:8001b0a0	OFF{@62}
+PROG:8001b0ac	Mono{@62}
+PROG:8001b0b8	Stereo{@62}
+PROG:8001b0d0	Adjust the settings.
+PROG:8001b0e8	MEMORY CARD %s\nis not formatted.
+PROG:8001b114	Format the card?
+PROG:8001b124	Formatting...
+PROG:8001b138	Format complete.
+PROG:8001b150	Format failed.
+PROG:8001b168	The memory card was removed. Formatting cancelled.
+PROG:8001b19c	MEMORY CARD %s\nis corrupted.
+# save slots: 8001b41c is printed into 48-byte buffers (stride 48, 0x800c9e00): "1534 Summer <12-byte JP name>\n(scenario, level)" + NUL must stay <= 48 -> scenario names 8001b1c0-8001b210 <= 13 chars, levels 8015cb98-8015cba8 <= 4 (session 19)
+PROG:8001b1c0	Shingen March
+PROG:8001b1d0	Coming of Age
+PROG:8001b1e0	Honnōji Inc.
+PROG:8001b1f0	Anti-Nobunaga
+PROG:8001b200	Okehazama
+PROG:8001b210	Nobunaga Born
+PROG:8001b220	%u %s %s\n(%s, %s)\n\nThis save data\nwill be loaded.\n
+PROG:8001b260	%u %s %s\n(%s, %s)\n\nThis save data\nwill be overwritten.\n
+PROG:8001b2a0	The data could not be loaded correctly.
+PROG:8001b2d0	The data could not be saved correctly.
+PROG:8001b300	Saving data.\nRemoving the card while\nsaving will corrupt the data.
+PROG:8001b348	Save complete.
+PROG:8001b368	Loading data.\nRemoving the card while loading will prevent the data loading correctly.
+PROG:8001b3b4	Load complete.
+PROG:8001b3cc	The data is corrupted.
+PROG:8001b3e4	Checking the memory card. Please wait.
+PROG:8001b41c	%u %s %s\n(%s, %s)
+PROG:8001b438	-
+PROG:8001b450	Empty
+PROG:8001b460	Save where?
+PROG:8001b478	Which data will you load?
+PROG:8001b490	MEMORY CARD 1
+PROG:8001b4a4	The memory card\nis not formatted.
+PROG:8001b4cc	The memory card\nis not inserted.
+PROG:8001b4f4	The memory card\nhas too little space.
+PROG:8001b51c	There is no save data.
+PROG:8001b538	The memory card was removed. Please start over.
+PROG:8001b57c	The people seem fully content.
+PROG:8001b59c	The castle is now impregnable.
+PROG:8001b5b8	The castle town is fully developed.
+PROG:8001b5d8	All the land below the castle is farmed.
+PROG:8001b5f8	Who will give alms?
+PROG:8001b610	Who will fortify?
+PROG:8001b628	Who will promote commerce?
+PROG:8001b644	Who will cultivate?
+PROG:8001b65c	{C0}Gold/Rice
+PROG:8001b668	{C2}Cancel
+PROG:8001b680	{C0}Officer
+PROG:8001b6a4	Give what?
+PROG:8001b6b8	No officer is selected.
+PROG:8001b6d4	How much per officer?
+PROG:8001b6f4	%s is now %d (+%d)
+PROG:8001b70c	%s did not rise.
+PROG:8001b724	{C0}AP Cost
+PROG:8001b734	{C0}Subject
+PROG:8001b744	{C0}Officer
+PROG:8001b754	{C0}Tutor
+PROG:8001b764	{C2}Cancel
+PROG:8001b770	{C0}Officer
+PROG:8001b77c	{C0}Tutor
+PROG:8001b788	{C0}Subject
+PROG:8001b794	{C0}Entrants
+PROG:8001b7a0	{C0}Prize
+PROG:8001b7ac	{C0}Contest
+PROG:8001b7b8	Subject
+PROG:8001b7c4	Officer
+PROG:8001b7d0	%s's aptitude rose to %s
+PROG:8001b7f0	Choose an instructor.
+PROG:8001b808	Choose the officer to attend.
+PROG:8001b82c	Hold the lecture?
+PROG:8001b840	{C0}Tea
+PROG:8001b84c	{C0}Tourney
+PROG:8001b858	{C0}Debate
+PROG:8001b864	Which will you hold?
+PROG:8001b878	Which treasure is the prize?
+PROG:8001b894	Who will enter?
+PROG:8001b8ac	Begin the contest?
+PROG:8001b8d0	{C0}Penalty
+PROG:8001b8fc	{C0}New Rank
+PROG:8001b90c	{C0}Officer
+PROG:8001b91c	{C0}AP Cost
+PROG:8001b92c	{C0}Funds
+PROG:8001b93c	{C0}Officer
+PROG:8001b94c	{C0}Recruit
+PROG:8001b95c	{C0}Treasure
+PROG:8001b968	{C0}Penalty
+PROG:8001b974	{C0}Princess
+PROG:8001b980	{C0}Number
+PROG:8001b98c	{C0}Select
+PROG:8001b998	{C0}Officer
+PROG:8001b9a4	{C0}Type
+PROG:8001b9b0	{C2}Cancel
+PROG:8001b9bc	{C0}Funds
+PROG:8001b9c8	{C0}Officer
+PROG:8001b9d4	{C0}Recruit
+PROG:8001b9e0	{C0}Forceful
+PROG:8001b9ec	{C0}Normal
+PROG:8001b9f8	{C0}Polite
+PROG:8001ba04	How will you approach him?
+PROG:8001ba1c	No one is worth recruiting
+PROG:8001ba30	Recruit whom?
+PROG:8001ba48	Who will be the envoy?
+PROG:8001ba60	Recruit him?
+PROG:8001ba74	%s retired;\n%s is the new head
+PROG:8001ba94	No eligible heir
+PROG:8001baa4	Who gets the headship?
+PROG:8001babc	Really retire?
+PROG:8001bad4	Betroth her to whom?
+PROG:8001baec	Who will be betrothed?
+PROG:8001bb04	Conclude the betrothal?
+PROG:8001bb18	Banish whom?
+PROG:8001bb2c	Banish him?
+PROG:8001bb40	Confiscate from whom?
+PROG:8001bb58	Confiscate what?
+PROG:8001bb6c	Treasure
+PROG:8001bb78	Confiscate it?
+PROG:8001bb8c	{C0}Seize
+PROG:8001bb98	{C0}Banish
+PROG:8001bba4	Which will you do?
+PROG:8001bbb8	No one to promote
+PROG:8001bbc4	Promote whom?
+PROG:8001bbdc	No one to reward
+PROG:8001bc08	{C0}Treas.
+PROG:8001bc14	{C0}Title
+PROG:8001bc20	Give what?
+PROG:8001bc34	Give the reward?
+PROG:8001bc48	{C2}Cancel
+PROG:8001bc54	{C0}Into
+PROG:8001bc60	{C0}From
+PROG:8001bc6c	Choose a corps.
+PROG:8001bc84	Finish allotting?
+PROG:8001bc9c	Choose the corps to merge.
+PROG:8001bcbc	Merge it into which corps?
+PROG:8001bcd8	%s is already chosen
+PROG:8001bd14	{C0}Gold{CF}%6u
+PROG:8001bd24	{C0}Rice{CF}%6u  %d.%d
+PROG:8001bd3c	{C0}Horse{CF}%6u %3d
+PROG:8001bd50	{C0}Guns{CF}%6u %3d
+PROG:8001bd7c	{C0}Merchant{CF}%5u
+PROG:8001bd90	Which to %s?
+PROG:8001bda4	How much to %s?
+PROG:8001bdbc	Overcharge?
+PROG:8001bdd0	Haggle?
+PROG:8001bde4	{C0}Rice
+PROG:8001bdf0	{C0}Horses
+PROG:8001bdfc	{C0}Guns
+PROG:8001be08	{C0}Treasure
+PROG:8001be14	{C0}Cannon
+PROG:8001be20	{C0}Ironclad
+PROG:8001be2c	{C0}Item
+PROG:8001be38	{C0}Officer
+PROG:8001be44	{C2}Cancel
+PROG:8001be50	{C0}Qty
+PROG:8001be5c	{C0}Item
+PROG:8001be68	What to %s?
+PROG:8001be7c	Who will buy?
+PROG:8001be94	Who will sell?
+PROG:8001beac	%s?
+PROG:8001bebc	Choose the corps to transport.
+PROG:8001bedc	How much to levy?
+PROG:8001bef4	Levy it?
+PROG:8001bf4c	{C0}Befriend
+PROG:8001bf58	{C0}Foe
+PROG:8001bf64	{C0}Alliance
+PROG:8001bf70	Please choose a\ncounter-proposal.
+PROG:8001bf88	{C0}Send Princess
+PROG:8001bf94	{C0}Pay Tribute
+PROG:8001bfa0	Which princess will wed?
+PROG:8001bfb8	{C0}Counter
+PROG:8001bfc4	{C0}Poach
+PROG:8001bfd0	{C0}Refuse
+PROG:8001bfdc	{C0}Accept
+PROG:8001bfe8	{C0}Clan List
+PROG:8001bff4	{C0}Overview
+PROG:8001c000	Make a counter-proposal.\n
+PROG:8001c018	Poach the envoy.\n
+PROG:8001c034	Refuse.\n
+PROG:8001c04c	Accept.\n
+PROG:8001c064	\nChoose a reply.
+PROG:8001c07c	Same as their offer.
+PROG:8001c090	{C2}Cancel
+PROG:8001c09c	{C0}Gift
+PROG:8001c0a8	{C0}Envoy
+PROG:8001c0b4	{C0}Groom's Clan
+PROG:8001c0c0	{C0}Bride
+PROG:8001c0cc	Send the envoy?
+PROG:8001c0ec	{C0}Gift: %u gold{CF}
+PROG:8001c104	{C0}Gift: %u gold{CF}
+PROG:8001c118	{C0}Gift: %s{CF}
+PROG:8001c128	{C0}Daimyo
+PROG:8001c134	{C0}Partner
+PROG:8001c140	{C0}Enemy
+PROG:8001c1c4	{C2}Cancel
+PROG:8001c1d0	{C0}Castle
+PROG:8001c1dc	{C0}Officer
+PROG:8001c1e8	{C0}Dest.
+PROG:8001c1f4	{C0}Funds
+PROG:8001c200	{C0}Target
+PROG:8001c20c	Instigate
+PROG:8001c218	Arson
+PROG:8001c224	Assassinate
+PROG:8001c230	Rumours
+PROG:8001c23c	Agitate
+PROG:8001c248	Lure People
+PROG:8001c254	Target
+PROG:8001c260	Officer
+PROG:8001c26c	Turn whom?
+PROG:8001c284	%s was slain in\na counter-strike\nby %s
+PROG:8001c2ac	There is no target castle.
+PROG:8001c2c8	Choose the target castle.
+PROG:8001c2e0	Who is the target?
+PROG:8001c2f4	Assassinate whom?
+PROG:8001c308	There is no destination castle.
+PROG:8001c324	Choose the destination castle.
+PROG:8001c33c	Choose the officer to act.
+PROG:8001c35c	Proceed?
+PROG:8001c3f4	{C2}Cancel
+PROG:8001c400	{C0}Troops
+PROG:8001c40c	{C0}Officer
+PROG:8001c418	Choose the officer to organise.
+PROG:8001c438	Who will draft troops?
+PROG:8001c450	How many troops to hire?
+PROG:8001c468	Hired %u troops.
+PROG:8001c47c	Who will train?
+PROG:8001c494	Training and morale rose.
+PROG:8001c4b0	%s will dissolve and merge
+PROG:8001c4c8	into the 1st Corps.
+PROG:8001c4d8	%s gives up command of %s.
+PROG:8001c4ec	Proceed?
+PROG:8001c4fc	%s%s will move to %s.
+PROG:8001c508	Proceed?
+PROG:8001c518	Choose the destination castle.
+PROG:8001c534	Who will move?
+PROG:8001c580	No castle to summon officers from.
+PROG:8001c5a0	Choose the castle with the\nofficer to summon.
+PROG:8001c5c8	Summon whom?
+PROG:8001c5e0	There are no officers here.
+PROG:8001c5f8	There are no titles.
+PROG:8001c60c	Leave Game
+PROG:8001c620	Start Over
+PROG:8001c634	Watch the End
+PROG:8001c648	Quit Game
+PROG:8001c65c	Save the game?\n
+PROG:8001c670	What now?
+PROG:8001c68c	Rename Castle
+PROG:8001c6a0	Edit Princess
+PROG:8001c6b4	Edit Officer
+PROG:8001c6c8	Create Officer
+PROG:8001c6dc	Edit what?
+PROG:8001c6f0	Open the council.\n
+PROG:8001c708	=Cancel    =OK %3d/%3d
+PROG:8001c724	Enter the face number.
+PROG:8001c750	Gobō      Hall
+PROG:8001c760	Palace    Town
+PROG:8001c770	Choose the castle type.
+PROG:8001c78c	No more officers can\nbe added.
+PROG:8001c7b8	Choose the castle where\nthe new officer appears.
+PROG:8001c7e0	There are no officers here.
+PROG:8001c7f8	No princesses.
+PROG:8001c808	Is %s%s all right?\n
+PROG:8001c838	Please enter %s.
+PROG:8001c8cc	{C8}%s{CF}
+PROG:8001c8e4	-
+PROG:8001c8fc	-
+PROG:8001c914	-
+PROG:8001c92c	-
+PROG:8001c944	-
+PROG:8001c95c	-
+PROG:8001c974	-
+PROG:8001c98c	-
+PROG:8001c9a4	-
+PROG:8001c9bc	-
+PROG:8001c9d4	-
+PROG:8001c9ec	-
+PROG:8001ca04	-
+PROG:8001ca1c	-
+PROG:8001ca34	-
+PROG:8001ca4c	-
+PROG:8001ca64	-
+PROG:8001ca7c	-
+PROG:8001ca94	-
+PROG:8001caac	-
+PROG:8001cac4	-
+PROG:8001cadc	-
+PROG:8001caf4	-
+PROG:8001cb0c	-
+PROG:8001cb24	=Cancel{@64}=%s{@128}=OK
+PROG:8001cb44	Daimyo    Corps  Out Troops  Rice
+PROG:8001cb68	{C0}Bio{C7}
+PROG:8001cb74	{C0}AP Cost
+PROG:8001cb94	{C0}Contest
+PROG:8001cba4	{C0}Entrants
+PROG:8001cbb4	Exit Help
+PROG:8001cbc8	View Command Help
+PROG:8001cbe0	View Controls Help
+PROG:8001cbf4	{C3}Index{CF}
+PROG:8001cc00	{C6}Index{CF}
+PROG:8001cc0c	{C0}Reward Type
+PROG:8001cc1c	{C0}Target
+PROG:8001cc2c	Choose the lecture\nto give.
+PROG:8001cc48	8th Corps
+PROG:8001cc58	7th Corps
+PROG:8001cc68	6th Corps
+PROG:8001cc78	5th Corps
+PROG:8001cc88	4th Corps
+PROG:8001cc98	3rd Corps
+PROG:8001cca8	2nd Corps
+PROG:8001ccb8	1st Corps
+PROG:8001cce8	{C0}Commander
+PROG:8001cd08	{C0}Into
+PROG:8001cd14	{C0}From
+PROG:8001cd20	{C0}Unassigned
+PROG:8001cd2c	{C0}Officer
+PROG:8001cd5c	{C0}AP
+PROG:8001cd68	{C0}Total
+PROG:8001cd74	{C0}Each
+PROG:8001cd80	{C0}Castle
+PROG:8001cd8c	{C0}Rice Net
+PROG:8001cd98	{C0}Gold Net
+PROG:8001cda4	{C0}Cmdr.
+PROG:8001cdb0	{C0}Terr. Move\n\n\nAttack
+PROG:8001cdc4	{C0}Out   Idle
+PROG:8001cdd4	Change which item?
+PROG:8001cdf0	{C0}Merch.{C0}
+PROG:8001cdfc	{C0}Court{C0}
+PROG:8001ce08	{C0}Guns{C0}
+PROG:8001ce14	{C0}Stock
+PROG:8001ce20	{@16}={@48}side{@88}={@120}side{@160}=Neutral{@232}=Stay Out
+PROG:801142e8	View which officer's\ninfo?
+PROG:80114304	%s%s (%s) %s
+PROG:8012ee70	No negotiation partner chosen.
+PROG:8012ee8c	Your own castle.
+PROG:8012ee9c	No need to negotiate with them.
+PROG:8012eec0	You cannot negotiate with them.
+PROG:8012eedc	Cannot negotiate with a clan that is staying out.
+PROG:8012ef08	Cannot negotiate with a clan allied to the enemy.
+PROG:8012ef34	No one is there to negotiate with.
+PROG:8012f41e	-
+PROG:801406a0	Gobō names are limited to 3 characters.
+PROG:801406bc	Palace names are limited to 3 characters.
+PROG:8015aef4	{C0}POL
+PROG:8015aefc	WAR
+PROG:8015af04	INT
+PROG:8015af0c	CHA
+PROG:8015af14	AMB
+PROG:8015af1c	Inf.
+PROG:8015af24	Cav.
+PROG:8015af2c	Gun
+PROG:8015af34	Navy
+PROG:8015af3c	Stats
+PROG:8015af44	Good
+PROG:8015af4c	Rally
+PROG:8015af54	Kill
+PROG:8015af5c	Lure
+PROG:8015af64	Agit.
+PROG:8015af6c	Rumor
+PROG:8015af74	Eloq.
+PROG:8015af7c	Arson
+PROG:8015af84	Taunt{CF}
+PROG:8015af90	S
+PROG:8015af94	A
+PROG:8015af98	B
+PROG:8015af9c	C
+PROG:8015afa0	D
+PROG:8015afa4	E
+PROG:8015afac	Nin.
+PROG:8015afb4	Tea
+PROG:8015afbc	Swd.
+PROG:8015afc4	Monk
+PROG:8015afd4	Pr.
+PROG:8015afe4	OK
+PROG:8015afe8	No
+PROG:8015aff0	-
+PROG:8015b03c	Falcon
+PROG:8015b044	Strat.
+PROG:8015b04c	Math
+PROG:8015b054	Swim
+PROG:8015b05c	Guns
+PROG:8015b064	Riding
+PROG:8015b06c	Sumo
+PROG:8015b074	Logic
+PROG:8015b07c	Sword
+PROG:8015b084	Tea
+PROG:8015b08c	Ironclad
+PROG:8015b094	Cannon

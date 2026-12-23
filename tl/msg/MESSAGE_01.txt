@@ -1,0 +1,612 @@
+@1000
+Cultivation, I think...
+
+@1000.1
+{C6}, not clearing new land here would be sheer folly...
+
+@1000.2
+Clear land, first and foremost! Clear lots of it, and we'll eat our fill!
+
+@1000.3
+{C6}, let us clear the land and raise the harvest.
+
+@1000.4
+Farming is the foundation of the realm... Put your effort into clearing land.
+
+@1001
+Commerce, I think...
+
+@1001.1
+Make trade thrive and earn much gold... It is only common sense.
+
+@1001.2
+Let's boost trade and make a fortune! Then the {020265} clan is safe.
+
+@1001.3
+{C6}, let us develop the castle town and invite merchants.
+
+@1001.4
+If trade thrives, we will earn far more than we do now.
+
+@1002
+Building, I think...
+
+@1002.1
+With a castle like this, the {020265} clan will be mocked as country bumpkins.
+
+@1002.2
+{C6}, let's build a huge castle here and think big!
+
+@1002.3
+{C6}, build a strong castle on this land and prepare for war.
+
+@1002.4
+Let us rebuild {02010e64} into a castle worthy of the {020265} clan.
+
+@1003
+Alms, I think...
+
+@1003.1
+Giving to the people is the humane path here.
+
+@1003.2
+{C6}, give alms! Give all we have and astonish the people!
+
+@1003.3
+Give the people gold or rice, and show them your generosity, {C6}.
+
+@1003.4
+As long as we never neglect alms, the people will never rise in revolt.
+
+@1004
+Draft troops...
+
+@1004.1
+Without troops, even {020166} will struggle in battle.
+
+@1004.2
+{C6}, draft troops! More soldiers will fix most things.
+
+@1004.3
+{C6}, the castle is short of troops. Draft some quickly!
+
+@1004.4
+In an age of war, we must raise more troops and prepare.
+
+@1005
+Train troops...
+
+@1005.1
+Our troops are well trained, but training still matters.
+
+@1005.2
+If we neglect training, even {020166} will struggle in battle.
+
+@1005.3
+{C6}, training, training and more training! Do your best.
+
+@1005.4
+Training is lacking. At this rate we will be a mere rabble.
+
+@1005.5
+{C6}, the men lack spirit. They need training!
+
+@1006
+Replenish troops...
+
+@1006.1
+My troops are too few. Please replenish them.
+
+@1006.2
+I have been lonely with so few men lately. Please replenish them.
+
+@1006.3
+My troop count is too low. Please increase it.
+
+@1006.4
+I am uneasy with my present troops. Would you replenish them?
+
+@1007
+Make me a cavalry commander...
+
+@1007.1
+It is a waste not to let a skilled horseman lead cavalry.
+
+@1007.2
+I am confident leading cavalry. Please put me in command of a cavalry unit.
+
+@1007.3
+Cavalry are the stars of the battlefield. I want to lead them too...
+
+@1008
+Make me a musketeer commander...
+
+@1008.1
+Let me try the new weapons!
+
+@1008.2
+Give my unit muskets.
+
+@1008.3
+I can show my true ability with muskets. Please make me a musketeer commander.
+
+@1009
+Go to war...
+
+@1009.1
+Let us go to war and expand our domain.
+
+@1009.2
+Now is the perfect chance to seize another province.
+
+@1010
+I wish to teach...
+
+@1010.1
+I am eloquent, so a lecture from me would be highly effective.
+
+@1010.2
+Let me be the teacher and give the clan a lecture.
+
+@1010.3
+Let me pass my knowledge on to the others through a lecture.
+
+@1011
+I wish to learn...
+
+@1011.1
+I am tired of talking. For once I would like to listen to a lecture.
+
+@1011.2
+I wish to learn from someone more gifted than I.
+
+@1011.3
+I wish to improve myself further. Please hold a lecture.
+
+@1012
+Promotion...
+
+@1012.1
+Heh... I look forward to the next promotion.
+
+@1012.2
+Officers of merit should be promoted one after another.
+
+@1012.3
+Promoting officers of merit will strengthen our forces.
+
+@1012.4
+We need officers who can command large armies. Let us promote them.
+
+@1013
+Please give rewards...
+
+@1013.1
+Please reward the retainers. And me, of course...
+
+@1013.2
+Reward your retainers and show your generosity.
+
+@1013.3
+Rewarding generously is the best way to prevent rebellion.
+
+@1013.4
+{C6}... you must not be stingy with rewards.
+
+@1014
+Move to the front...
+
+@1014.1
+I wish to move to another castle to prepare for battle.
+
+@1014.2
+We cannot prepare for war in this castle. Let me go to another one...
+
+@1015
+Move to an economic centre...
+
+@1015.1
+This place cannot be made any richer. Let me go to another castle.
+
+@1015.2
+I wish to go where domestic work is more rewarding.
+
+@1016
+Buy rice...
+
+@1016.1
+Heh... buying provisions here is only natural.
+
+@1016.2
+{C6}, be prepared and fear nothing! Buy rice!
+
+@1016.3
+{C6}, an army cannot fight on an empty stomach! Buy provisions!
+
+@1016.4
+{C6}, rice is needed for many things. Buy some at once!
+
+@1017
+Muskets...
+
+@1017.1
+Heh... {C6} understands how important buying muskets is, do you not?
+
+@1017.2
+Gather many muskets and show them the might of the {020265} clan.
+
+@1017.3
+{C6}, muskets will matter most in the wars to come.
+
+@1017.4
+Buy muskets. They give great strength to a castle's defence!
+
+@1018
+Horses...
+
+@1018.1
+Heh... a true strategist would buy horses here...
+
+@1018.2
+Gather many horses, fight spectacularly and show our clan's strength!
+
+@1018.3
+{C6}, seek fine horses and form a powerful cavalry.
+
+@1018.4
+{C6}, we need cavalry... Seek horses from the merchant.
+
+@1019
+Heirlooms...
+
+@1019.1
+{C151}... buying an heirloom is an elegant strategy, if I say so myself.
+
+@1019.2
+Buy some tea ware and show your generosity.
+
+@1019.3
+{C6}, owning suitable heirlooms is a mark of a ruler of the realm...
+
+@1019.4
+Why not deepen ties with the purveyor by buying tea ware from him...
+
+@1020
+Should we sell rice...
+
+@1020.1
+Heh... if we are to sell rice, it is now or never.
+
+@1020.2
+Sell rice for profit. We can manage even with a little less.
+
+@1020.3
+{C6}, sell rice and fill our coffers!
+
+@1020.4
+{C6}, why not sell rice to raise funds?
+
+@1021
+Conclude an alliance...
+
+@1021.1
+With enemies at our back I cannot serve well. Send me as envoy.
+
+@1021.2
+Ally with a far land to attack a near one: the strategy of distant friends.
+
+@1021.3
+There is a lord I wish to ally with. Let me go as envoy.
+
+@1021.4
+Why not send me as envoy and ally with another clan?
+
+@1022
+Forge a common foe...
+
+@1022.1
+Fighting one-on-one is not the only way. Let us invite other clans.
+
+@1022.2
+With my silver tongue I can make other clans send reinforcements.
+
+@1022.3
+We should invite other clans and fight together.
+
+@1022.4
+Let us invite other clans and build a ring around the enemy.
+
+@1023
+Friendship...
+
+@1023.1
+We should befriend those we do not wish to fight.
+
+@1023.2
+With my silver tongue I will win other clans' trust in ours.
+
+@1023.3
+Why not befriend other clans as groundwork for the future?
+
+@1023.4
+I will go as envoy. Let us deepen our friendship with another clan.
+
+@1024
+Break the pact...
+
+@1024.1
+Pacts with clans that are of no use should be scrapped.
+
+@1024.2
+{C6}, let us cut ties with allies we have no use for.
+
+@1024.3
+At times we must break a pact, even at the cost of the people's and officers' resentment...
+
+@1024.4
+There are times when a pact must be broken, even at the cost of the people's hearts.
+
+@1025
+Threaten...
+
+@1025.1
+Threaten another clan. They may yield more easily than expected.
+
+@1025.2
+Let us threaten the timid daimyo.
+
+@1026
+Court affairs...
+
+@1026.1
+Send an envoy to the Court and make our aim of unifying the realm known.
+
+@1026.2
+How about court affairs, with some sightseeing in Kyōto?
+
+@1026.3
+Offer gold to the Court to gain a rank.
+
+@1026.4
+Send an envoy to the Court and win a high rank.
+
+@1027
+Collusion...
+
+@1027.1
+Winning without effort through collusion... a fine plan.
+
+@1027.2
+Let collusion bring the enemy clan down from within.
+
+@1027.3
+Let collusion win us another clan's officers.
+
+@1028
+Lure...
+
+@1028.1
+Why not use a scheme to lure away the people near the enemy castle...
+
+@1028.2
+Use a scheme to lure away the people of the enemy castle.
+
+@1029
+Agitate...
+
+@1029.1
+Agitate the enemy castle's people into an uprising!
+
+@1029.2
+Agitate an uprising and make the enemy suffer. Never underestimate the people.
+
+@1030
+Rumours...
+
+@1030.1
+Let us throw the enemy into confusion with rumours.
+
+@1030.2
+Well-spread rumours will make enemy officers doubt their daimyo.
+
+@1031
+Assassinate...
+
+@1031.1
+Let us assassinate that troublesome officer.
+
+@1031.2
+Assassinate that eyesore of an enemy officer now.
+
+@1032
+Arson...
+
+@1032.1
+Under cover of darkness, burn the enemy castle.
+
+@1032.2
+Burning the enemy castle will give us the edge in battle.
+
+@1033
+Provoke a battle...
+
+@1033.1
+Provoke a battle... deceive the enemy so they look at another castle.
+
+@1033.2
+Provoke a battle... set our enemies against each other and reap the spoils.
+
+@1034
+......
+
+@1034.1
+What to do is up to {C6}.
+
+@1034.2
+Well... what should we do now?
+
+@1035
+So it is as I thought, is that right?
+
+@1035.1
+Even a wild guess can work out.
+
+@1035.2
+I shall watch what {C6} does first.
+
+@1036
+Actually I thought so too. As expected of {C6}!
+
+@1036.1
+Hmm, so my way does not please you...
+
+@1036.2
+I see. There is still much for me to learn.
+
+@1037
+Not wanted? ... I beg your pardon.
+
+@1037.1
+How unlike me... I overstepped.
+
+@1037.2
+Forgive me! I beg your pardon!
+
+@1037.3
+Then what exactly should I do?
+
+@1038
+Recruit a ronin...
+
+@1038.1
+Someone as capable as I is hard to find, but do recruit one.
+
+@1038.2
+The more people the better. Recruit someone.
+
+@1038.3
+Talented men must lie hidden among the masses... Recruit someone.
+
+@1038.4
+Do not underestimate ronin... Recruit a rare talent.
+
+@1039
+Even {C4}, we are enemies now. Do not speak to me so casually!
+
+@1039.1
+That we met is fate... Shall I whisk you a cup of tea?
+
+@1039.2
+I am a ninja, so my lips are sealed... ah... never mind...
+
+@1039.3
+I have nothing to say... I am busy training.
+
+@1039.4
+No rumours to speak of... but I could tell you about the Buddhist way.
+
+@1039.5
+... I prefer quiet.
+
+@1039.6
+I am sorry, but I have nothing to talk about.
+
+@1039.7
+Go home! I have nothing to tell a {C8} like you!
+
+@1039.8
+... Well, rather than rumours, have some tea and rice and be on your way...
+
+@1039.9
+Gathering information yourself? Does the {020265} clan not have a single ninja?
+
+@1039.10
+The world is not so soft that information comes so easily.
+
+@1039.11
+I have a mountain to tell, but I cannot tell it...
+
+@1039.12
+As for rumours, they say the {020265} daimyo wanders the castle town...
+
+@1039.13
+I have nothing to say... Please leave...
+
+@1039.14
+Strolling into enemy land and demanding information... how presumptuous.
+
+@1039.15
+What do you want...? Answer carefully, or your head will fly.
+
+@1040
+They say {020364} of {02030e64} is a mighty warrior.
+
+@1041
+
+
+@1042
+They say {020364} governs {02030e64} well.
+
+@1043
+They say a ronin skilled in arms, {020365} {020366}, lives in {02030e64}.
+
+@1044
+They say a wise man named {020364} lives in the town of {02030e64}.
+
+@1045
+They say {020364}, who lives in the town of {02030e64}, has views on nation-building.
+
+@1046
+I am good at {021a}.
+
+@1047
+The lord is very fond of me...
+
+@1048
+My lord is cold to me... I want to serve another clan.
+
+@1049
+They say the port near {021a} is very lively.
+
+@1050
+They say {021a} is rich because of the mines nearby.
+
+@1051
+They say muskets are made in the town of {021a}.
+
+@1052
+They say Southern Barbarian ships come to the port near {021a}.
+
+@1053
+They say {020364} holds {021a}.
+
+@1054
+You cannot befriend merchants by being stingy with coin.
+
+@1055
+They say you learn more from a master with a skill.
+
+@1056
+They say agitating on the battlefield can keep you there longer than usual.
+
+@1057
+They say spring and summer wars affect autumn income; autumn and winter wars, spring income.
+
+@1058
+Some officers are loyal and some are not... what, me?
+
+@1059
+Drafting in a horse-producing land also gets you horses with the troops.
+
+@1060
+A province hit by disaster will suffer a poor harvest.
+
+@1061
+They say drafting in a musket-producing land brings some men with muskets.
+
+@1062
+They say cannon, being foreign, sometimes break when fired.
+
+@1063
+They say you can get iron-clad ships with cannon at ports where Southern Barbarian ships call.
+

@@ -1,0 +1,300 @@
+@3000
+No negotiation partner has been chosen.
+
+@3001
+That is your own castle.
+
+@3002
+There is no need to negotiate with that clan.
+
+@3003
+You cannot negotiate with that clan.
+
+@3004
+You cannot negotiate with a clan that has declared neutrality.
+
+@3005
+You cannot negotiate with a clan allied to the enemy.
+
+@3006
+Call off the pre-battle diplomacy this time?
+
+@3007
+Lord {020164}, {021a} has been drawn into the battle too.
+
+@3008
+As both sides are allies, we shall watch from the sidelines.
+
+@3009
+Lord {020164}, an envoy from the {020265} clan has arrived.
+
+@3010
+Lord {020164}, an envoy from the {020265} clan has come to {020364}.
+
+@3011
+There is no officer to act as envoy.
+
+@3012
+Leave negotiations to me.
+
+@3013
+Leave it to {020164}?
+
+@3014
+There is no one at the negotiation site.
+
+@3015
+Oh, {C7}! What brings you here at such a critical time...?
+
+@3015.1
+As I thought... I expected an envoy soon.
+
+@3015.2
+Ah, {C7}! What business brings you here?
+
+@3016
+{C7}, I beg you... join us and fight at our side.
+
+@3016.1
+In this war, fight on our side.
+
+@3016.2
+To win, we need your help at all costs.
+
+@3017
+{C7}... please stay out of this war.
+
+@3017.1
+I ask that you keep your hands out of this war.
+
+@3017.2
+I ask that you take neither side and merely watch this war.
+
+@3018
+{C151} I accept this request from {C7}.
+
+@3018.1
+No objection. We shall fight side by side.
+
+@3019
+Understood. I shall watch this war at my leisure.
+
+@3019.1
+Then I shall watch this war for a while.
+
+@3020
+I cannot grant such a request.
+
+@3020.1
+Is this war not your own fault...? I cannot agree.
+
+@3021
+Accept the offer from %s?
+
+@3022
+%s is now
+
+@3022.1
+\son our side!
+
+@3022.2
+\son our side.
+
+@3023
+%s will now
+
+@3023.1
+\sstay neutral!
+
+@3023.2
+\sstay neutral.
+
+@3024
+Sadly, %s could not be
+
+@3024.1
+\smoved.
+
+@3024.2
+\smoved.
+
+@3025
+The talks succeeded. %s has changed its policy to %s.
+
+@3026
+Capturing a woman and gloating... what a petty person you are.
+
+@3026.1
+To be taken prisoner by the likes of the {020265} clan... the shame of my life.
+
+@3026.2
+I have nothing to say now...
+
+@3026.3
+What is it, {020266}? Boil me or roast me as you please!
+
+@3026.4
+So this is the {020265} castle... quite magnificent.
+
+@3026.5
+To suffer the shame of the rope... I am both angry and sad.
+
+@3027
+To think I would face {C7} like this...
+
+@3027.1
+{C7}... if you think me a disgrace to the {020265} clan, cut me down...
+
+@3027.2
+What is it, {C7}...? Did you not come to laugh at me...?
+
+@3028
+Though born a woman, I have decided to die as a warrior.
+
+@3028.1
+I could never accept a stipend from the {020265} clan...
+
+@3028.2
+They say a loyal retainer does not serve two lords...
+
+@3028.3
+What nonsense, {C8}! I will not serve the likes of you.
+
+@3028.4
+I refuse... I have my pride too.
+
+@3029
+{C7}... did you think I would serve you...?
+
+@3029.1
+Ha ha ha, {C7}, you are as soft as ever... you will never rule the realm that way.
+
+@3029.2
+{C7}, why do you hesitate...? No mercy. Cut me down!
+
+@3030
+I am a warrior's woman... I cannot change lords.
+
+@3030.1
+As there are not two suns in the sky, I have only one lord.
+
+@3030.2
+I will not live to suffer the shame of captivity... cut me down at once...
+
+@3030.3
+How could I alone survive and face those who fell in battle?
+
+@3030.4
+I wish to be Japan's Boyi and Shuqi...
+
+@3030.5
+The warrior's flower is most beautiful as it falls.
+
+@3030.6
+{020266}, you are a warrior too. Let me keep my loyalty.
+
+@3031
+That {C4} and I cannot share the same sky is Heaven's will...
+
+@3031.1
+This is your {C1}'s last request... cut me down with your own hand.
+
+@3031.2
+How could I now show my face and serve {C4}...?
+
+@3032
+I am grateful for today. Farewell...
+
+@3032.1
+Much obliged... by the way, could you spare a horse for my return?
+
+@3032.2
+{020264}... you are not the outlaw the rumours say.
+
+@3032.3
+Lord {020265} seems to understand a warrior's heart. My thanks... farewell!
+
+@3032.4
+Lord {020265} is quite a figure after all... farewell!
+
+@3033
+{C7}, you are soft too... ha ha... I seem to have tears in my eyes...
+
+@3033.1
+{C7}... my thanks. But I shall show no mercy hereafter!
+
+@3033.2
+Bitter as it is, I lose this time... but next time I shall not!
+
+@3034
+When I am born again, I want to be born a woman... ah...
+
+@3034.1
+The scenery has grown strangely clear... how odd... ah!
+
+@3034.2
+Paradise or hell... which will it be...? Ah!
+
+@3034.3
+Behold the death of a true warrior! Ugh... gah!
+
+@3034.4
+Even the insect on my face seems strangely dear now... ugh!
+
+@3035
+{C7}! I shall wait for you in the netherworld... ugh!
+
+@3035.1
+I am grateful that {C7} cuts me down with your own hand... gah!
+
+@3035.2
+... It was a path stained in blood after all... and now it ends... ugh!
+
+@3036
+... Very well... there is no helping it now...
+
+@3036.1
+I shall cast off the past and serve the {020265} clan...
+
+@3036.2
+I had thrown away this life once... so I shall entrust it to the lord of the {020265}.
+
+@3036.3
+I worry about my family back home, but there is no helping it now.
+
+@3036.4
+Very well... now that it is settled, some food... I am starving...
+
+@3036.5
+If this near-corpse will do, I shall gladly be of use.
+
+@3036.6
+... Even if I am branded a traitor, I shall live on for now...
+
+@3037
+Oh, {C7}... you forgive all that has passed...
+
+@3037.1
+{C7}, from now on I am your loyal retainer...
+
+@3037.2
+I seem to have misjudged {C7}. I am ashamed of my own blindness.
+
+@3038
+From now on, {021a} is under my direct control! Is that understood, all?
+
+@3039
+Officers of {021a} have been placed in Corps 1.
+
+@3040
+{020164} has been released and returned to {021a}.
+
+@3041
+{020164} has been released.
+
+@3042
+{020164} has been beheaded.
+
+@3043
+{020164} has been recruited by {021a}.
+

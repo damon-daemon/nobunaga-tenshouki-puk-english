@@ -1,0 +1,963 @@
+@11000
+In the end, on the battlefield, it comes down to... bare-handed fighting...
+
+@11000.1
+Sumo was once an offering to the gods, a sacred rite. Show proper courtesy.
+
+@11000.2
+Come at me with all you have. I will throw you across the ring!
+
+@11000.3
+Getting covered in sweat and dirt is not to my liking, but it is for the clan. Here I come!
+
+@11000.4
+Prepare yourself to get dirty from now on.
+
+@11000.5
+Body against body, strength against strength: that is how a feel for battle is built.
+
+@11000.6
+Throws, pushes, holds, all 48 of my winning moves. I shall teach you every one.
+
+@11000.7
+Learn through sumo what an ashigaru needs.
+
+@11000.8
+Come at me as if you were a mere ashigaru.
+
+@11000.9
+Sumo is like war: strength alone does not win.
+
+@11001
+Once on the ring there is no lord or vassal. Do not hold back. Come at me!
+
+@11001.1
+I will lend you my chest myself, so train hard.
+
+@11001.2
+Learn sumo, and you need not fear even when your sword breaks and your arrows run out.
+
+@11002
+I shall face you myself. Come, now!
+
+@11002.1
+If it is {C4} I face, I will not go easy. Here I come!
+
+@11002.2
+Even you will get no mercy. Prepare yourself.
+
+@11003
+Ho ho ho... I will show no mercy... Come at me...
+
+@11003.1
+Immovable as a mountain. Try to knock me down.
+
+@11003.2
+Defeat me, and I guarantee you will shine on the battlefield!
+
+@11003.3
+Topple the best sumo wrestler in the clan, if you can!
+
+@11004
+...Huff... huff... Well done... I pushed you out...
+
+@11004.1
+Oh my... I won... No, that bout was too good to be true...
+
+@11004.2
+Ha ha ha! How about that? I put you in the dirt!
+
+@11004.3
+Ha ha, I won. I am drenched in sweat, but there is no dirt on me!
+
+@11004.4
+Child's play. I could go another hundred bouts and not lose.
+
+@11004.5
+Winning this bout proves that mind, technique and body were all in full strength.
+
+@11004.6
+What a fine bout! It might be sung of as a famous match.
+
+@11004.7
+That was an overarm throw. Let me remember the feeling and go again.
+
+@11004.8
+Fight on the ring as if it were a battlefield, and strength will rise by itself.
+
+@11004.9
+Winning this bout is not the end. Come, another!
+
+@11005
+Do not hold back just because it is me. This is training.
+
+@11005.1
+Hah! How was that underarm throw? Magnificent, was it not?
+
+@11005.2
+I am still full of spirit. Ten more bouts, twenty more, I can take them all.
+
+@11006
+What... I never thought I could beat {C4}...
+
+@11006.1
+Not yet... One more bout... {C4}, here I come!
+
+@11006.2
+How was that? You must admit that move of mine was splendid.
+
+@11007
+...Ugh... Mortifying... My... my body...
+
+@11007.1
+Huff, huff, huff... Please... let me rest a little...
+
+@11007.2
+Ow, damn it! I am covered in mud!
+
+@11007.3
+...Ow, ow, ow... Please go a little easier on me...
+
+@11007.4
+Ow... That... that move... is a dirty trick!
+
+@11007.5
+I... I was beaten... Grr... I let my guard down...
+
+@11007.6
+Ow, ow, ow... My legs... my back... my arms... my head...
+
+@11007.7
+I was so close, and I fell short... How pathetic...
+
+@11007.8
+Ugh... ptoo, ptoo... I have a mouthful of dirt...
+
+@11007.9
+Ow, ow... {C7} is rather
+
+@11007.10
+\sheavy, I must say...
+
+@11007.11
+\sheavy, I see...
+
+@11008
+Ow... {C5}! What would I do if anything happened to me?
+
+@11008.1
+I try to fight as a mere ashigaru, but I cannot quite manage it...
+
+@11008.2
+I do not want my own retainers to see me like this, covered in mud...
+
+@11009
+Training with {C4}... I am grateful, and it hurts... ow...
+
+@11009.1
+{C4}... let me rest a while... My body will not obey me.
+
+@11010
+...Now I need not worry on the battlefield either...
+
+@11010.1
+That was good training. Do give me another hard lesson some day.
+
+@11010.2
+Ha ha, I have grown stronger. In the next battle I shall take at least one enemy general's head!
+
+@11010.3
+I feel it has been of some use in leading ashigaru.
+
+@11010.4
+It seems that after this training I am the best sumo wrestler in the clan.
+
+@11010.5
+I think I have grasped what mind, technique and body mean. I shall use it on the battlefield at once.
+
+@11010.6
+From throwing an opponent to falling safely, it truly was useful.
+
+@11010.7
+I feel I now know about ashigaru on the field. Time to rethink how I fight.
+
+@11010.8
+I should be calmer when I go to battle now. Thank you.
+
+@11010.9
+Covered in mud and sweat, but I gained a
+
+@11010.10
+\slot from it.
+
+@11011
+Now I am safe from harm on the battlefield, and can fight with confidence.
+
+@11011.1
+It will help my bearing when I lead ashigaru in battle. Thank you.
+
+@11012
+...The pain in my body... remains... but nothing else...
+
+@11012.1
+Hardly any of it will help in service...
+
+@11012.2
+Damn it, how infuriating! The ashigaru will laugh at this for years.
+
+@11012.3
+I am soaked in sweat and mud. I long for a hot bath...
+
+@11012.4
+Learning how not to break my sword matters more than training for when it breaks.
+
+@11012.5
+With a commander in this state, I cannot face my own troops...
+
+@11012.6
+All I seem to have improved is falling safely. What use is that...
+
+@11012.7
+Having to fight bare-handed means the battle is already lost... Sumo is training for defeat.
+
+@11012.8
+I have learnt that losing hurts, but nothing else...
+
+@11012.9
+If this is all my self-defence amounts to, I cannot go to battle with peace of mind...
+
+@11013
+At this rate the ashigaru will look down on me...
+
+@11013.1
+Had this been a battlefield, I would have lost my life.
+
+@11014
+Ran, I shall teach you all 48 of my moves.
+
+@11014.1
+Through sumo I can feel the warmth of your skin.
+
+@11015
+Ah... My lord, your beard... your beard hurts...
+
+@11015.1
+Oh, my lord! Not there, that is a forbidden move!
+
+@11016
+Masanobu, I swear I will never wrestle with anyone but you again.
+
+@11016.1
+Ah, if only we could stay locked in this grip, together, forever...
+
+@11017
+My lord, the sun is still high. Let us continue tonight...
+
+@11017.1
+My lord... Masanobu is nearly melting. I am utterly smitten with you.
+
+@11018
+...First, mount up.
+
+@11018.1
+Do not treat the horse roughly. Even a horse understands. Let us begin.
+
+@11018.2
+This is the wildest horse in the castle town... Please ride it.
+
+@11018.3
+Ride the horse with elegance. That is the road to improvement.
+
+@11018.4
+I shall make an exception and teach you the secrets of horsemanship.
+
+@11018.5
+On the battlefield, man and horse are one. Riding exists to achieve that.
+
+@11018.6
+Do as I say, and your riding will improve in no time.
+
+@11018.7
+I will show you how to handle the reins and place your feet in the stirrups.
+
+@11018.8
+Knowing horsemanship is useful in many ways on the battlefield.
+
+@11018.9
+The basics of riding are the basics of commanding troops...
+
+@11019
+{C7}, it has been a long time since we rode out together!
+
+@11019.1
+{C7}, first, a gallop to that hill! Now!
+
+@11020
+I shall teach you with my own hands. It may be a little harsh...
+
+@11020.1
+I cannot give troops to one who cannot even ride. Learn well!
+
+@11020.2
+I shall teach you riding on a ride out. Follow me.
+
+@11021
+...Say nothing... Leave it all to me...
+
+@11021.1
+I, among the best in the {020365} clan, shall instruct you properly.
+
+@11021.2
+Learn from me and you will become a good rider faster than the others.
+
+@11021.3
+Even I was not born a master of horses.
+
+@11022
+Whoa, whoa... Hmm... This is good...
+
+@11022.1
+Reins... stirrups... What a difference in how they are used...
+
+@11022.2
+{C151}! It runs, it runs! Like the wind!
+
+@11022.3
+A horse is far better than an ox-cart.
+
+@11022.4
+{C151}, my talent for riding seems to have blossomed.
+
+@11022.5
+I see... Man and horse as one means exactly this...
+
+@11022.6
+Hyah, hyah! {C151}, this is such fun... No, it runs deep.
+
+@11022.7
+Oh, I see! I can handle the reins as I wish.
+
+@11022.8
+{C151}, it is uncanny how the horse listens to me.
+
+@11022.9
+Oh, so fast! It is just as {C7} said!
+
+@11023
+How about that, {C7}? Splendid handling of the reins, is it not?
+
+@11023.1
+The horse listens so well. Your teaching must be good, {C7}.
+
+@11024
+It is like cutting through the wind... This is thanks to {C7}'s teaching.
+
+@11024.1
+How is it? Riding with the dignity of a daimyo, I trust?
+
+@11025
+Whoa... Eek...
+
+@11025.1
+Oh dear... Manners are lost on a horse... Truly, words in a horse's ear...
+
+@11025.2
+Hey, hey, do not go that way... Hey, this way!
+
+@11025.3
+Well, let us take it slowly... Oh, {C7} is already so far ahead...
+
+@11025.4
+The horse seems out of sorts... Let us stop here for today...
+
+@11025.5
+Oh dear... Not a shred of dignity in the way I ride...
+
+@11025.6
+Hey, {C7}! Do not leave me behind!
+
+@11025.7
+The horse will not move again... Why will it not listen?
+
+@11025.8
+Ow, ow... Fallen off again. How pitiful...
+
+@11025.9
+Huff, huff... The horse will not do as I wish... Huff, huff...
+
+@11026
+...If one can understand a horse, or a man, words are not needed...
+
+@11026.1
+Thanks to your precise guidance, {C7}, I have come this far.
+
+@11026.2
+I have come to love horses even more... What lovable creatures...
+
+@11026.3
+I never knew a horse was such a noble animal.
+
+@11026.4
+I think I could now be a rider worthy of any famous horse.
+
+@11026.5
+A horse that shares the battlefield is a comrade. I shall remember that.
+
+@11026.6
+I hurt my back a little, but it is nothing next to the joy of riding better.
+
+@11026.7
+I shall surely put what I learnt today to use on the battlefield.
+
+@11026.8
+I am ashamed that I used to blame the horse and curse it for everything.
+
+@11026.9
+Horsemanship taught me how hard it is to control, and how hard it is to move.
+
+@11027
+...The horse seems to dislike me...
+
+@11027.1
+I am ashamed, {C7}. I have only improved a little.
+
+@11027.2
+Even a horse mocks me! I cannot swallow my anger!
+
+@11027.3
+I hurt my back... Now I can only walk like a horse. Ow, ow...
+
+@11027.4
+Bad horse, bad ground... Nothing can be learnt like this.
+
+@11027.5
+Poor riding is a samurai's shame... Please instruct me again.
+
+@11027.6
+Well, I fall less often now. Let us be content with that.
+
+@11027.7
+A horse will not move as you wish by force alone...
+
+@11027.8
+...I cannot see how riding helps in war...
+
+@11027.9
+I can control a horse now, but leading cavalry is a long way off...
+
+@11028
+I never imagined I was this poor a rider.
+
+@11028.1
+Neither horse nor man does what I want, it seems...
+
+@11029
+...Then... let us begin...
+
+@11029.1
+The basics are what matter. Let me explain how each part of the matchlock works.
+
+@11029.2
+First of all, just fire it. Technique can come later.
+
+@11029.3
+Stance is vital with a matchlock... Learning the form matters too.
+
+@11029.4
+First, let me show you my hundred-shots-hundred-hits skill.
+
+@11029.5
+Master not only accuracy but also the skill of firing quickly.
+
+@11029.6
+Shooting only at targets is dull... Next, perhaps a hunt.
+
+@11029.7
+Battles to come will be changed utterly by the matchlock... A good attitude.
+
+@11029.8
+First, ram powder and ball down the barrel with the rod, then open the pan cover...
+
+@11029.9
+What fine weather. Perfect for shooting at targets.
+
+@11030
+The future of the {020365} clan lies in the matchlock. Learn it well.
+
+@11030.1
+{C7} learning the matchlock... I hope it does not rain...
+
+@11030.2
+It may not suit {C7}, but please teach me.
+
+@11031
+{C5}, rejoice! I, {020166}, shall teach you in person!
+
+@11031.1
+Listen, {C5}: the matchlock will change war. Learn it with that in mind.
+
+@11031.2
+This is the matchlock I have always spoken of. Its power is tremendous.
+
+@11032
+...First, behold my skill...
+
+@11032.1
+I learnt directly from the Southern Barbarians, so I know more than the others.
+
+@11032.2
+The key to matchlocks is organised use. Take that to heart.
+
+@11032.3
+I love new things, so I know my way around the matchlock too.
+
+@11033
+{C154}... A hit again...
+
+@11033.1
+Hm, hm... I see... The strengths and weaknesses of the matchlock are clear...
+
+@11033.2
+This sound... this recoil... the smell of powder... It is quite something.
+
+@11033.3
+A matchlock is surprisingly elegant... I never tire of it...
+
+@11033.4
+Heh, a hit again. Talent for the matchlock too... I frighten even myself.
+
+@11033.5
+Amazing... But using it skilfully in battle needs more ingenuity.
+
+@11033.6
+Ha, it hit, it hit! The matchlock is quite thrilling, {C151}.
+
+@11033.7
+What power... No wonder the daimyo compete to buy them.
+
+@11033.8
+{C151}, I can hit from this far away... I have improved.
+
+@11033.9
+Right, this time I will hit it. First, powder and ball...
+
+@11034
+{C154}, another hit... How about that, {C7}? Rather good, is it not?
+
+@11034.1
+{C7}, let us have a match. The loser buys the sake.
+
+@11034.2
+From now on, let us make this matchlock our clan's speciality.
+
+@11035
+Amazing... With this, war will surely change...
+
+@11035.1
+{C151}, next I shall hit that target with my eyes closed...
+
+@11035.2
+This is good... Later I shall have the merchants gather more matchlocks.
+
+@11036
+Cough, cough.
+
+@11036.1
+Hack, hack.
+
+@11037
+Missed... It just will not hit...
+
+@11037.1
+Please speak louder. The roar makes it hard to hear.
+
+@11037.2
+Pour in powder... load the ball... Bah, what a bother...
+
+@11037.3
+A noisy, vulgar weapon... It does not suit me...
+
+@11037.4
+Make a racket like that in battle and the enemy will find you at once.
+
+@11037.5
+If it is such trouble to handle, the ashigaru will not manage it...
+
+@11037.6
+What? Sorry, it is so loud I cannot hear you...
+
+@11037.7
+After all these shots, I did not even graze the target...
+
+@11037.8
+I keep thinking it may explode in my hands, and cannot aim...
+
+@11037.9
+I have not got the hang of it... Ouch, ouch, ouch... The fuse is on my hand...
+
+@11038
+{C11036}, {C11036}... With this much smoke, it is hard to see ahead...
+
+@11038.1
+If it takes this long to load a single ball, it is useless in real battle...
+
+@11038.2
+Missed again... A matchlock would be an expensive purchase for me...
+
+@11039
+Missed again... Perhaps I cannot entrust my family's future to the matchlock...
+
+@11039.1
+...A matchlock is useless in the rain, is it not? Is there any point learning it?
+
+@11039.2
+Such a complicated procedure... A matchlock is not for a {C1}, after all...
+
+@11040
+...I want to try this power soon...
+
+@11040.1
+It seems I will not become an outdated commander. Thank you.
+
+@11040.2
+A truly fearsome weapon. With this, we have no need of bows.
+
+@11040.3
+A weapon fit for me, usable even by the weak.
+
+@11040.4
+I have mastered it. Now, how do we get a great many of them?
+
+@11040.5
+I long to make this roar echo on the battlefield. {C151}
+
+@11040.6
+The matchlock is wonderful! I must tell the others in the clan at once.
+
+@11040.7
+We can wipe out the enemy before they ever reach us.
+
+@11040.8
+Leading a matchlock corps, I could shine on both attack and defence.
+
+@11040.9
+Leading matchlock troops, or facing them, I have no more fear.
+
+@11041
+This will decide wars. I shall buy them in bulk at once.
+
+@11041.1
+Beyond the gunsmoke I can see the realm... I feel that way.
+
+@11042
+...Useless if it does not hit...
+
+@11042.1
+Am I a commander left behind by the times...?
+
+@11042.2
+Such a bothersome contraption can never be of use on a battlefield where every moment counts.
+
+@11042.3
+Between the noise and the smoke, Southern Barbarian goods are truly vulgar.
+
+@11042.4
+It goes bang and makes smoke. It is only good for scaring off beasts.
+
+@11042.5
+I cannot fathom why every daimyo in the land buys these things.
+
+@11042.6
+Not being able to use a matchlock does not matter... does not matter... Still, it is galling.
+
+@11042.7
+At this rate, I will become a commander left behind by the times...
+
+@11042.8
+It is expensive and out of reach anyway... There is no point in mastering it.
+
+@11042.9
+It seems I have no choice but to fight as I always have...
+
+@11043
+At this rate, the future of the {020165} clan looks bleak.
+
+@11043.1
+The {020165} clan has its own traditional way of fighting.
+
+@11044
+We do not need it in our land now, but we will to take the realm.
+
+@11044.1
+Without the ability to lead a navy, we cannot shine in this land.
+
+@11044.2
+We do not need it right away, but someday we will.
+
+@11045
+A winter swim is a pleasure too, and good training for body and patience.
+
+@11045.1
+Perfect weather for swimming practice. It will be rewarding.
+
+@11045.2
+A little cold for swimming, but one must endure. Hurry and get ready.
+
+@11046
+Wanting to swim in this mountain land is rare... Well, no matter. Let us go.
+
+@11046.1
+This is a skill we cannot do without here, so train hard.
+
+@11046.2
+Japan is an island nation, so there will be seas to cross.
+
+@11047
+In this mountain land where none have it, gaining navy skills is a step towards the clan's future.
+
+@11047.1
+To be called a great house here, one must be able to lead a navy.
+
+@11047.2
+Watch how your {C1} does it, and you will soon be able to as well.
+
+@11048
+...Without swimming, one cannot board a ship...
+
+@11048.1
+To lead a navy, you must learn what to do when a ship sinks.
+
+@11048.2
+If you fear water, you cannot board a ship. First get used to the water.
+
+@11048.3
+A naval battle without swimming is ten years too early. Remember that.
+
+@11048.4
+If you do not wish to suffer as the Taira did at Dan-no-ura, learn well.
+
+@11048.5
+Fighting at sea without swimming is like reading without knowing letters.
+
+@11048.6
+First, get used to the water, then teach me how to lead a navy.
+
+@11048.7
+If you cannot swim, even the rowers will laugh. Let us go.
+
+@11048.8
+To move freely on a ship, the confidence of being able to swim is vital.
+
+@11049
+Japan has many islands. Without leading a navy, one cannot take the realm.
+
+@11050
+Naval battle is our clan's speciality. Being unable to swim would be a family disgrace.
+
+@11050.1
+{C4}, let us have a swimming race, you and I, to see who is better.
+
+@11051
+...Do not worry. Leave it all to me...
+
+@11051.1
+I shall pass on the {020165} style of swimming specially. Navy lessons come after.
+
+@11051.2
+If you wish to learn the secrets of the {020165} navy, start with swimming.
+
+@11052
+Cold this harsh is better suited to training.
+
+@11052.1
+On a day like this, even training feels good.
+
+@11052.2
+Would I slack on swimming for a little cold? Not me.
+
+@11053
+...Swimming is... easy...
+
+@11053.1
+I see... This way I can swim a long time without tiring.
+
+@11053.2
+Would I fear water? Look at how I swim!
+
+@11053.3
+How about it? Is my swimming not full of grace?
+
+@11053.4
+{C151}, I can swim ten leagues, twenty leagues, and more!
+
+@11053.5
+I have improved a lot. I can even look at the scenery as I swim.
+
+@11053.6
+{C151}, I am not called the kappa of {020365} for nothing.
+
+@11053.7
+{C151}, I seem to be faster.
+
+@11053.8
+I never thought swimming practice could be so enjoyable...
+
+@11054
+Enough of swimming. Teach me about the navy at once.
+
+@11054.1
+Swimming braces both mind and body... I would like to do it every day.
+
+@11054.2
+Are you slower than me? Swim faster and come along.
+
+@11055
+It seems I have {C4}'s blood in me. Swimming is easy, easy.
+
+@11055.1
+How about that? I stayed under longer than {C4}!
+
+@11055.2
+Do not tell {C4}, but I can actually swim.
+
+@11056
+Water this cold is hardly training.
+
+@11056.1
+The weather is fine, but the water is quite cold.
+
+@11056.2
+The water is... cold... I will catch a cold... Ah... ah... ahchoo!
+
+@11057
+...My body... will not obey...
+
+@11057.1
+Ow, ow, ow! A cramp in my leg! Ow, ow...
+
+@11057.2
+This is my first time in water except for baths... let alone swimming...
+
+@11057.3
+Gah... cough... Water... in my lungs...
+
+@11057.4
+Ugh... my feet... I cannot touch the bottom... I cannot...
+
+@11057.5
+W-wait! I cannot swim that fast!
+
+@11057.6
+I would like a rest, but how can one rest on the water...
+
+@11057.7
+How far have I swum? What, only this much...
+
+@11058
+Is {C5} a kappa? I could never swim like that...
+
+@11058.1
+Can we not go back soon? I am cold and will catch a chill...
+
+@11058.2
+The fishermen are laughing... Is my swimming so strange...
+
+@11059
+I do not wish to shame my family, but I cannot swim well...
+
+@11059.1
+Knowing {C4} would rescue me if I drowned, I cannot put my heart into it.
+
+@11060
+I long to rule a land with a sea soon.
+
+@11060.1
+I am now confident I can manage in a land where a navy is essential.
+
+@11060.2
+Now I can cross the sea and attack whenever I wish.
+
+@11061
+Even in a land with a sea, I think I can manage without worry.
+
+@11061.1
+It seems I will now be accepted as a commander of this land.
+
+@11061.2
+I look forward to naval battles.
+
+@11062
+Thank you for choosing such a mild day. I learnt in comfort.
+
+@11062.1
+Thank you for going into such cold water with me to teach me.
+
+@11063
+...Naval battles... I look forward to them...
+
+@11063.1
+If water holds no fear, naval battle is as good as won.
+
+@11063.2
+Now we can cross to Ming and Korea too. I would like to go.
+
+@11063.3
+I have become so skilled at naval battle that some call it the {020165} navy.
+
+@11063.4
+Now I have no worries about leading a navy.
+
+@11063.5
+I can board a ship feeling as safe as on a great ship. How odd, {C151}.
+
+@11063.6
+Now I can move about a ship's deck with confidence.
+
+@11063.7
+Swimming is no problem now. I am fully ready for navy lessons.
+
+@11064
+Now there is no place in Japan we cannot attack.
+
+@11065
+In this mountain land, there is surely no problem if we cannot lead a navy...
+
+@11065.1
+Could we survive in this land without leading a navy?
+
+@11065.2
+We will not need it soon, so it does not matter...
+
+@11066
+...The water... does not suit me...
+
+@11066.1
+Thinking of a ship sinking worries me. I cannot lead a navy.
+
+@11066.2
+This is merely an endurance contest.
+
+@11066.3
+Bathing in a bath is water enough.
+
+@11066.4
+If the ship does not sink, there is no problem even if we cannot swim...
+
+@11066.5
+My battlefield is only on land... That is that...
+
+@11066.6
+All I did was drink my fill of water and bloat my belly.
+
+@11066.7
+I seem to suit dry land better.
+
+@11066.8
+If I must wear armour on top of this, I have no confidence I could swim.
+
+@11066.9
+I cannot stay calm on a ship like this.
+
+@11067
+Even if I fail, {C5} can lead the navy, and that will do.
+
