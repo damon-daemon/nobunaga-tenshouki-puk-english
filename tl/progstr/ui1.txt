@@ -302,10 +302,10 @@ PROG:800193e4	{C0}Rice{CF}{@32}%ld
 PROG:800193f4	{C0}{@12}R.Net{CF}{@48}%ld
 PROG:80019404	{C0}{@12}R.Net{C3}{@48}%ld{CF}
 PROG:80019418	{C0}{@4}Guns{CF}{@40}%ld
-PROG:80019478	{C0}POL{CF}%3d {C0}PolT{CF}%3d {C0}CHA{CF}%3d
-PROG:800194a4	{C0}WAR{CF}%3d {C0}WarT{CF}%3d {C0}AMB{CF}%3d
-PROG:800194d0	{C0}INT{CF}%3d {C0}IntT{CF}%3d
-PROG:800194ec	Release   Behead
+PROG:80019478	{C0}POL{CF}{@40}%2d{@64}{C0}PolT{CF}{@104}%2d{@128}{C0}CHA{CF}{@168}%2d
+PROG:800194a4	{C0}WAR{CF}{@40}%2d{@64}{C0}WarT{CF}{@104}%2d{@128}{C0}AMB{CF}{@168}%2d
+PROG:800194d0	{C0}INT{CF}{@40}%2d{@64}{C0}IntT{CF}{@104}%2d
+PROG:800194ec	=Release{@88}=Behead
 PROG:80019500	%s was captured
 PROG:80019540	Sortie against\nthem.\nAll right?\n{@16}=Sortie\n{@16}=Cancel\n{@16}=Castle Info
 PROG:80019588	{@16}={@48}side{@88}={@120}side{@160}=Neutral{@232}=Stay Out

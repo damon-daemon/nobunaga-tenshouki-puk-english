@@ -98,7 +98,7 @@ Lord {020166}...
 Lord {020166}, today you will hear what {020366} has to say.
 
 @12033
-Hear {020364}'s words, is it?
+Listen to {020364}?
 
 @12034
 ...Very well. I will listen.

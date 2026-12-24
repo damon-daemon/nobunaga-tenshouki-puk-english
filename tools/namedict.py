@@ -69,6 +69,7 @@ class Dict:
 
     def expand(self, s, nocol=False, cap=CAP_P):
         out, i, start, esc = bytearray(), 0, 0, nocol
+        glued = -1                                      # end of the last 2-byte unit (kanji / name)
 
         def tab(px):
             out.extend([TAB, TAB_BASE + (px >> 6), TAB_BASE + (px & 63)])
@@ -110,11 +111,12 @@ class Dict:
                 i += 1
                 continue
             hit = self.lookup(s, i, F_ANY)
-            if not hit and i == start and (i + 2 == len(s) or s[i + 2] in (0x0A, 0x1B)):
-                hit = self.lookup(s, i, F_ALL)          # a whole line: any name
+            if not hit and i != glued and (i + 2 == len(s) or s[i + 2] < 0x80):
+                hit = self.lookup(s, i, F_ALL)          # one kanji alone in English text: any name
             if not hit:
                 out += s[i:i + 2]
                 i += 2
+                glued = i
                 continue
             out += hit[0]
             i += hit[1]
@@ -123,6 +125,7 @@ class Dict:
                 if g:
                     out += b' ' + g[0]
                     i += g[1]
+            glued = i
             if i < len(s) and s[i] == 0x20:
                 i, _ = spaces(i, True)
         return bytes(out[:cap - 4])
@@ -134,8 +137,8 @@ def build(pairs, surnames, givens, not_alone=(), alone_ok=()):
     names that match anywhere."""
     d = Dict()
     enc = {names.jb(j): pixfont.encode(e) for j, e in pairs.items()}
-    # a one-kanji name (family 陶 北, given 市 松) never matches on its own: alone it is far more
-    # often part of a Japanese word; full names with such a part are stored whole (the check
+    # a one-kanji name (family 陶 北, given 市 松) never matches next to other kanji: there it is far more
+    # often part of a Japanese word (alone in English text expand takes it: "The 陶 army", issue #3); full names with such a part are stored whole (the check
     # below), a one-kanji given name still composes after a family name
     after_only = {k for k in enc if (len(names.jp(k)) == 1 and names.jp(k) not in alone_ok)
                   or names.jp(k) in not_alone}
@@ -190,7 +193,7 @@ def lines(idx, blob):
         ('sw', 's3', 32, 'sp'),
         ('sw', 's4', 36, 'sp'),
         ('sw', 'a1', 40, 'sp'),
-        ('sw', 'a3', 44, 'sp'),
+        ('sw', 'zero', 44, 'sp'),             # end of the last 2-byte unit (kanji / name)
         ('addu', 's0', 'a0', 'zero'),
         ('addu', 's3', 'a0', 'zero'),         # start of the source line
         ('addu', 's4', 'a3', 'zero'),         # 1: no columns (box text)
@@ -236,16 +239,12 @@ def lines(idx, blob):
         ('addiu', 'a1', 'zero', F_ANY),
         ('bnez', 'v0', 'hit'),
         ('nop',),
-        ('bne', 's0', 's3', 'raw2'),          # a whole line (one-kanji names; ends at NUL, LF, ESC): any flag
-        ('lbu', 't0', 2, 's0'),
-        ('addiu', 'at', 'zero', 0x0A),
-        ('beqz', 't0', 'whole'),
+        ('lw', 't1', 44, 'sp'),               # one kanji alone (no kanji before it, ASCII / control /
+        ('lbu', 't0', 2, 's0'),               # NUL after it: "The 陶 army", "ESC C8 福 ESC CF"): any flag
+        ('beq', 's0', 't1', 'raw2'),
+        ('sltiu', 'at', 't0', 0x80),
+        ('beqz', 'at', 'raw2'),
         ('nop',),
-        ('beq', 't0', 'at', 'whole'),
-        ('addiu', 'at', 'zero', 0x1B),        # (delay) a colour code ends the line too ("ESC C8 福 ESC CF")
-        ('bne', 't0', 'at', 'raw2'),
-        ('nop',),
-        'whole:',
         ('addu', 'a0', 's0', 'zero'),
         ('jal', 'lookup'),
         ('addiu', 'a1', 'zero', F_ALL),
@@ -278,6 +277,7 @@ def lines(idx, blob):
         ('b', 'copy'),
         ('addiu', 's1', 's1', 1),
         'after:',                             # a name ends here
+        ('sw', 's0', 44, 'sp'),
         ('lbu', 't0', 0, 's0'),
         ('addiu', 'at', 'zero', 0x20),
         ('bne', 't0', 'at', 'exp'),
@@ -375,8 +375,9 @@ def lines(idx, blob):
         ('addiu', 's1', 's1', 1),
         ('sb', 't1', 0, 's1'),
         ('addiu', 's1', 's1', 1),
-        ('b', 'exp'),
         ('addiu', 's0', 's0', 2),
+        ('b', 'exp'),
+        ('sw', 's0', 44, 'sp'),
         'expdone:',
         ('sb', 'zero', 0, 's1'),
         ('lw', 'v0', 40, 'sp'),
