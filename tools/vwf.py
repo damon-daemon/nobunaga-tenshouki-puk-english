@@ -17,7 +17,8 @@ x or odd width (8bpp: 2 pixels per VRAM halfword). The single-byte advance is 8 
   - print_str 0x800bca18 (print_at's drawing loop; width >= 0 cut the string after `width`
     BYTES) jumps to print_px: the cut is in pixels (x0 + width * 8), checked before each
     character with its own width (2-byte code 16 px; control bytes and bytes inside an
-    escape / 2-byte code are not checked);
+    escape / 2-byte code are not checked); the escapes after the cut are still sent to putc
+    (a lost closing ESC CF left the pen black for every later text: issue #3);
   - the text box widget 0x800c2728 (x, y, w, h in 8-px cells; flags +0xe & 3: 1 right, 2 centre)
     measures each line with 0x800bcae0 (columns = bytes, cut at w); its call goes to
     box_measure: pixels (width table), word wrap at the last space, columns = ceil(px / 8).
@@ -51,8 +52,10 @@ BOX_COPY_CALL, MEMCPY = 0x800c27d0, 0x800f4c88     # the box's line copy (dst, s
 BOX_TERM = 0x800c27e8                              # its terminator store (sb zero, (v0))
 LINE_END = 0x8008549c                              # window line measure: "end at 0x0A" (5 words)
 LINE_END_ORIG = (0x92040000, 0x2402000a, 0x308300ff, 0x1462ffe2, 0x00000000)
-WIN_RET, WIN_COLS = 0x80085554, 36                # window size (0x800854d0, max line cols): move v0, s0
-                                                   # -> clamped (centred windows of cols*8+16 px)
+WIN_RET, WIN_COLS = 0x80085554, 34                # window size (0x800854d0, max line cols): move v0, s0
+                                                   # -> clamped (centred windows of cols*8+16 px); 34 =
+                                                   # 288 px = the map area x 16-304: a 304-px window left
+                                                   # garbage on the screen border when it closed (issue #1)
 CELL, CELL_BASE = 0x1E, 0x40                       # table cell position (tools/cells.py)
 SOFT = 0x0d                                        # soft line break (tools/text.py wraps with it)
 EXPAND_CTRL, EXPAND_EMIT, EXPAND_DROP = 0x80018e64, 0x80082da4, 0x80082e88  # message expander:
@@ -379,7 +382,7 @@ def print_px(at, widths, names=None, pads=None):
         ('nop',),
         ('addu', 't0', 't0', 't4'),
         ('slt', 't1', 's2', 't0'),
-        ('bnez', 't1', 'done'),
+        ('bnez', 't1', 'cut'),
         ('nop',),
         'put:',
         ('jal', PUTC),
@@ -453,6 +456,37 @@ def print_px(at, widths, names=None, pads=None):
         ('nop',),
         ('b', 'tcmp'),
         ('addiu', 't2', 't2', pixfont.SPACE_ADV),
+        'cut:',                               # past the limit: only the escapes still count (colours)
+        ('lbu', 'a0', 0, 's1'),
+        ('addiu', 't0', 'zero', 0x1b),
+        ('beqz', 'a0', 'done'),
+        ('nop',),
+        ('beq', 'a0', 't0', 'cesc2'),
+        ('addiu', 't2', 'a0', -0x81),
+        ('sltiu', 't1', 't2', 0x1f),
+        ('bnez', 't1', 'clead'),
+        ('addiu', 't2', 'a0', -0xe0),
+        ('sltiu', 't1', 't2', 0x1d),
+        ('bnez', 't1', 'clead'),
+        ('nop',),
+        ('b', 'cut'),
+        ('addiu', 's1', 's1', 1),
+        'clead:',
+        ('lbu', 't0', 1, 's1'),
+        ('nop',),
+        ('beqz', 't0', 'done'),
+        ('nop',),
+        ('b', 'cut'),
+        ('addiu', 's1', 's1', 2),
+        'cesc2:',                             # ESC and its arguments: until putc's state is 0 again
+        ('jal', PUTC),
+        ('addiu', 's1', 's1', 1),
+        ('lh', 't0', GP_STATE, 'gp'),
+        ('lbu', 'a0', 0, 's1'),
+        ('beqz', 't0', 'cut'),
+        ('nop',),
+        ('bnez', 'a0', 'cesc2'),
+        ('nop',),
         'done:',
     ] + pad + [
         'ret:',

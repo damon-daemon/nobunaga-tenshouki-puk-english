@@ -25,9 +25,9 @@ PAGED = set()                          # (file, block) whose box pages (none kno
                                        # cuts lines past 3, so every box counts as one page until measured)
 BIO_BOX = (240, 5)                     # BFILE odd records: 5 lines x 15 full-width chars (Japanese breaks
                                        # mid-word at 15, G: fixed frame, no paging)
-SCREEN_PX = 288                        # widest guessed box: message windows (0x800854d0 callers) size
+SCREEN_PX = 272                        # widest guessed box: message windows (0x800854d0 callers) size
                                        # themselves from the longest line in BYTES (cols*8+16, centred);
-                                       # vwf.py clamps that to 36 cols = 288 px inside (msg 4100: a 47-col
+                                       # vwf.py clamps that to 34 cols = 272 px inside (msg 4100: a 47-col
                                        # window at x < 0 crashed the game, session 14)
 SPEECH_BOX = (160, 3)                  # officer speech bubble next to a portrait (measured, session 9)
 INDENT = '\x7f'                        # one full-width space (16 px) at a line start, see encode
@@ -281,6 +281,14 @@ def encode(en, box=(256, 3)):
     out += pixfont.encode(s[pos:])
     out = bytes(out).replace(INDENT.encode(), b'\x81\x40')
     return out
+
+
+def button_line(tokens):
+    """True when the Japanese ends with an empty line ("...?\\n "): the Yes/No windows (0x800b5060,
+    0x800b5118) draw their buttons on it (window height = its line count)."""
+    v = b''.join(v for _, v in tokens)
+    s = v.replace(b'\x81\x40', b' ').rstrip(b' ')
+    return s.endswith(b'\n') and not v.endswith(b'\n')
 
 
 def check(tokens, en):

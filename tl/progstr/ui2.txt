@@ -5,7 +5,7 @@ PROG:8001a940	No more can be selected.
 PROG:8001aa70	Strategist's advice. Proceed?
 PROG:8001aa8c	Final
 PROG:8001aa98	Match %s
-PROG:8001aaa4	The remaining entrants\nare chosen automatically.\n
+PROG:8001aaa4	The remaining entrants\nare chosen automatically.\n 
 PROG:8001aacc	%s %s  Prize: %s
 PROG:8001aae0	Swordplay
 PROG:8001ab34	\n%s VS %s
@@ -31,7 +31,7 @@ PROG:8001ada4	{C0}%-8sWhich castle?{CF}
 PROG:8001adc0	{C0}Seats cannot be allotted{CF}
 PROG:8001adf4	-
 PROG:8001ae0c	Zero-player game?
-PROG:8001ae20	Is that all right?
+PROG:8001ae20	Are you sure?
 PROG:8001ae34	The typhoon seems to\nhave finally passed.
 PROG:8001ae58	The typhoon weakened\nand dissipated.
 PROG:8001aed4	-
@@ -40,7 +40,7 @@ PROG:8001af0c	Titles
 PROG:8001af1c	Treasures
 PROG:8001af2c	Corps
 PROG:8001af3c	Officers
-PROG:8001af88	Is that all right?
+PROG:8001af88	Are you sure?
 PROG:8001af9c	Honnōji Incident (1582)
 PROG:8001afbc	Anti-Nobunaga Net (1571)
 PROG:8001afdc	Battle of Okehazama (1560)
@@ -233,10 +233,10 @@ PROG:8001bfd0	{C0}Refuse
 PROG:8001bfdc	{C0}Accept
 PROG:8001bfe8	{C0}Clan List
 PROG:8001bff4	{C0}Overview
-PROG:8001c000	Make a counter-proposal.\n
-PROG:8001c018	Poach the envoy.\n
-PROG:8001c034	Refuse.\n
-PROG:8001c04c	Accept.\n
+PROG:8001c000	Make a counter-proposal.\n 
+PROG:8001c018	Poach the envoy.\n 
+PROG:8001c034	Refuse.\n 
+PROG:8001c04c	Accept.\n 
 PROG:8001c064	\nChoose a reply.
 PROG:8001c07c	Same as their offer.
 PROG:8001c090	{C2}Cancel
@@ -301,15 +301,15 @@ PROG:8001c60c	Leave Game
 PROG:8001c620	Start Over
 PROG:8001c634	Watch the End
 PROG:8001c648	Quit Game
-PROG:8001c65c	Save the game?\n
+PROG:8001c65c	Save the game?\n 
 PROG:8001c670	What now?
 PROG:8001c68c	Rename Castle
 PROG:8001c6a0	Edit Princess
 PROG:8001c6b4	Edit Officer
 PROG:8001c6c8	Create Officer
 PROG:8001c6dc	Edit what?
-PROG:8001c6f0	Open the council.\n
-PROG:8001c708	=Cancel    =OK %3d/%3d
+PROG:8001c6f0	Open the council.\n 
+PROG:8001c708	=Cancel{@80}=OK{@136}%3d/%3d
 PROG:8001c724	Enter the face number.
 PROG:8001c750	Gobō      Hall
 PROG:8001c760	Palace    Town
@@ -318,7 +318,7 @@ PROG:8001c78c	No more officers can\nbe added.
 PROG:8001c7b8	Choose the castle where\nthe new officer appears.
 PROG:8001c7e0	There are no officers here.
 PROG:8001c7f8	No princesses.
-PROG:8001c808	Is %s%s all right?\n
+PROG:8001c808	Is %s%s all right?\n 
 PROG:8001c838	Please enter %s.
 PROG:8001c8cc	{C8}%s{CF}
 PROG:8001c8e4	-

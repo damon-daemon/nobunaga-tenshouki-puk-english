@@ -180,7 +180,7 @@ def english_blocks(which, tls=None):
                 if es:
                     errs += ['%s @%d.%d: %s' % (which, *k, e) for e in es]
                     continue
-                its[j] = ('code', text.encode(en, box(which, b, i)))
+                its[j] = ('code', text.encode(en, box(which, b, i)) + (b'\n ' if text.button_line(v) else b''))
                 done += 1
             new.append(text.join(its))
         out.append(new)
