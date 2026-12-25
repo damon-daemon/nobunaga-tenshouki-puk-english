@@ -26,8 +26,9 @@ def build_files(disc, recs):
     except ValueError as e:
         sys.exit('tl/names (tools/names.py check):\n%s' % e)
     print('names: %d dictionary entries' % len(d.ent))
-    vwf.apply(exe, heap, namedict.apply(exe, heap, d))
-    print('uipatch: %d layout pokes' % uipatch.apply(exe, heap))
+    expander = namedict.apply(exe, heap, d)
+    vwf.apply(exe, heap, expander)
+    print('uipatch: %d layout pokes' % uipatch.apply(exe, heap, expander))
     print('cells: %d list sites' % cells.apply(exe, heap))
     print('nameentry: %d grid rows (Latin)' % nameentry.apply(exe, heap))
     try:

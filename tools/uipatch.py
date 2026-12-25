@@ -84,11 +84,75 @@ def princess_name(at, title, latin):
     ])
 
 
+# Yes/No prompt 0x800c5b00 (x, y, buttons below?; text pointer 0x8015c838): its label width and the
+# place of the buttons right of it are strlen(text) cells: "Take this person into your service?"
+# (35 letters, 171 px) put them outside the screen (issue #5). The strlen call goes to prompt_cells:
+# the width of the widest line in px, names expanded, as cells.
+PROMPT_STRLEN, STRLEN = 0x800c5cac, 0x800e6d4c
+
+
+def prompt_cells(at, widths, expand, buf, size):
+    """prompt_cells(a0 text) -> v0 = 8-px cells of its widest line (at least 4)"""
+    return asm.assemble(at, [
+        ('addiu', 'sp', 'sp', -0x18),
+        ('sw', 'ra', 0x10, 'sp'),
+        ('lui', 'a1', asm.hi(buf)),
+        ('addiu', 'a1', 'a1', asm.lo(buf)),
+        ('addiu', 'a2', 'a1', size),
+        ('jal', expand),
+        ('addiu', 'a3', 'zero', 1),
+        ('lui', 't8', asm.hi(widths)),
+        ('addiu', 't8', 't8', asm.lo(widths)),
+        ('addiu', 't1', 'zero', 25),          # widest px so far (>= 4 cells)
+        'line:',
+        ('addu', 't0', 'zero', 'zero'),
+        'loop:',
+        ('lbu', 't2', 0, 'v0'),
+        ('nop',),
+        ('beqz', 't2', 'done'),
+        ('addiu', 'v0', 'v0', 1),
+        ('addiu', 't3', 't2', -0x0a),
+        ('beqz', 't3', 'line'),
+        ('addiu', 't3', 't2', -0x1b),         # ESC C/B/M x: no width
+        ('beqz', 't3', 'skip2'),
+        ('addiu', 't3', 't2', -0x81),
+        ('sltiu', 't3', 't3', 0x1f),
+        ('bnez', 't3', 'kanji'),
+        ('addiu', 't3', 't2', -0xe0),
+        ('sltiu', 't3', 't3', 0x1d),
+        ('bnez', 't3', 'kanji'),
+        ('addu', 't3', 't8', 't2'),
+        ('lbu', 't3', 0, 't3'),
+        ('b', 'add'),
+        ('nop',),
+        'kanji:',
+        ('addiu', 'v0', 'v0', 1),
+        ('addiu', 't3', 'zero', 16),
+        'add:',
+        ('addu', 't0', 't0', 't3'),
+        ('slt', 't3', 't1', 't0'),
+        ('beqz', 't3', 'loop'),
+        ('nop',),
+        ('b', 'loop'),
+        ('addu', 't1', 't0', 'zero'),
+        'skip2:',
+        ('b', 'loop'),
+        ('addiu', 'v0', 'v0', 2),
+        'done:',
+        ('lw', 'ra', 0x10, 'sp'),
+        ('addiu', 'v0', 't1', 7),
+        ('srl', 'v0', 'v0', 3),
+        ('jr', 'ra'),
+        ('addiu', 'sp', 'sp', 0x18),
+    ])
+
+
 def word(exe, va):
     return struct.unpack_from('<I', exe, va - EXE_BASE)[0]
 
 
-def apply(exe, heap):
+def apply(exe, heap, expander):
+    """expander: (expand, buffer, size) of tools/namedict.apply"""
     for va, old, new, why in LAYOUT:
         o = va - EXE_BASE
         if exe[o:o + len(old)] != old:
@@ -99,4 +163,7 @@ def apply(exe, heap):
     latin = heap.put(PRINCESS.encode() + b'\0')
     stub = heap.code(princess_name, title, latin)
     exe[NAME_WOMAN - EXE_BASE:NAME_WOMAN - EXE_BASE + 8] = asm.assemble(NAME_WOMAN, [('j', stub), ('nop',)])
-    return len(LAYOUT) + 1
+    assert word(exe, PROMPT_STRLEN) == 0x0c000000 | STRLEN >> 2 & 0x3FFFFFF
+    stub = heap.code(prompt_cells, heap.widths, *expander)
+    exe[PROMPT_STRLEN - EXE_BASE:PROMPT_STRLEN - EXE_BASE + 4] = asm.assemble(PROMPT_STRLEN, [('jal', stub)])
+    return len(LAYOUT) + 2

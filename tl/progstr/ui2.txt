@@ -346,7 +346,7 @@ PROG:8001cadc	-
 PROG:8001caf4	-
 PROG:8001cb0c	-
 PROG:8001cb24	=Cancel{@64}=%s{@128}=OK
-PROG:8001cb44	Daimyo    Corps  Out Troops  Rice
+PROG:8001cb44	{@15}Daimyo{@90}Corps{@152}Out{@190}Men{@239}Rice
 PROG:8001cb68	{C0}Bio{C7}
 PROG:8001cb74	{C0}AP Cost
 PROG:8001cb94	{C0}Contest
