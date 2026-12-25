@@ -47,6 +47,7 @@ CAP_B = 1024                             # box text (messages <= 254 bytes befor
 BOX_TEXT = 0x800c2794                    # lw s1, 8(s0): the box widget's text
 F_ANY, F_G, F_S = 0x20, 0x40, 0x80
 F_ALL = F_ANY | F_G | F_S
+FWSPACE = b'\x81\x40'                    # full-width space
 TAB, TAB_BASE = 0x1F, 0x20
 DIGIT_ADV = pixfont.DIGIT_W + pixfont.SPACING
 
@@ -111,12 +112,13 @@ class Dict:
                 i += 1
                 continue
             hit = self.lookup(s, i, F_ANY)
-            if not hit and i != glued and (i + 2 == len(s) or s[i + 2] < 0x80):
+            if not hit and i != glued and (i + 2 == len(s) or s[i + 2] < 0x80 or s[i + 2:i + 4] == FWSPACE):
                 hit = self.lookup(s, i, F_ALL)          # one kanji alone in English text: any name
             if not hit:
                 out += s[i:i + 2]
                 i += 2
-                glued = i
+                if s[i - 2:i] != FWSPACE:           # "　陶" (clan list crest gap): still alone
+                    glued = i
                 continue
             out += hit[0]
             i += hit[1]
@@ -243,8 +245,14 @@ def lines(idx, blob):
         ('lbu', 't0', 2, 's0'),               # NUL after it: "The 陶 army", "ESC C8 福 ESC CF"): any flag
         ('beq', 's0', 't1', 'raw2'),
         ('sltiu', 'at', 't0', 0x80),
-        ('beqz', 'at', 'raw2'),
+        ('bnez', 'at', 'alone'),
+        ('addiu', 't0', 't0', -FWSPACE[0]),   # or a full-width space after it
+        ('bnez', 't0', 'raw2'),
+        ('lbu', 't0', 3, 's0'),
+        ('addiu', 'at', 'zero', FWSPACE[1]),
+        ('bne', 't0', 'at', 'raw2'),
         ('nop',),
+        'alone:',
         ('addu', 'a0', 's0', 'zero'),
         ('jal', 'lookup'),
         ('addiu', 'a1', 'zero', F_ALL),
@@ -376,6 +384,11 @@ def lines(idx, blob):
         ('sb', 't1', 0, 's1'),
         ('addiu', 's1', 's1', 1),
         ('addiu', 's0', 's0', 2),
+        ('addiu', 't0', 't0', -FWSPACE[0]),
+        ('addiu', 't1', 't1', -FWSPACE[1]),
+        ('or', 't0', 't0', 't1'),
+        ('beqz', 't0', 'exp'),                # a full-width space: the next kanji may be a name alone
+        ('nop',),
         ('b', 'exp'),
         ('sw', 's0', 44, 'sp'),
         'expdone:',
