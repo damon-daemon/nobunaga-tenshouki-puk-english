@@ -1,5 +1,5 @@
 PROG:80016184	-
-PROG:8001618c	-
+PROG:8001618c	Agit.{@48}Rumor{@96}Eloq.{@144}Arson{@192}Taunt
 PROG:800161ac	Search by which item?
 PROG:800161c8	Please choose.
 PROG:80016228	-
@@ -8,12 +8,12 @@ PROG:800162c4	Choose the trait rank to search.
 PROG:800162f4	No officers match.
 PROG:8001630c	Choose an officer.
 PROG:80016324	Choose a princess.
-PROG:80016338	-
-PROG:8001635c	-
-PROG:8001637c	-
-PROG:80016398	-
-PROG:800163bc	-
-PROG:800163d8	Choose the first letter of the name.
+PROG:80016338	{CF}A{@24}Ka{@48}Sa{@72}Ta{@96}Na{@120}Ha{@144}Ma{@168}Ya{@192}Ra{@216}Wa
+PROG:8001635c	I{@24}Ki{@48}Shi{@72}Chi{@96}Ni{@120}Hi{@144}Mi{@192}Ri{@216}Pr.
+PROG:8001637c	U{@24}Ku{@48}Su{@72}Tsu{@96}Nu{@120}Fu{@144}Mu{@168}Yu{@192}Ru
+PROG:80016398	E{@24}{C2}Ke{CF}{@48}Se{@72}Te{@96}Ne{@120}He{@144}Me{@192}Re
+PROG:800163bc	O{@24}Ko{@48}So{@72}To{@96}No{@120}Ho{@144}Mo{@168}Yo{@192}Ro
+PROG:800163d8	Choose the first sound of the name.\n(G: K row, Z/J: S, D: T, B: H)
 PROG:80016400	Choose a search method.
 PROG:80016420	Name   Stat
 PROG:80016474	\nThe Court lets you\ninherit %s
@@ -244,7 +244,7 @@ PROG:80018d30	How much will you give?
 PROG:80018d44	%s will\nsucceed as head.\n 
 PROG:80018d84	%s %s\nrenamed to\n%s %s
 PROG:80018da0	{C0}%4d %s{CF} 
-PROG:80018dc0	{C0}AP:%3d{CF} 
+PROG:80018dc0	{C0}AP: %d{CF} 
 PROG:80018dcc	{C0}Guns{CF}%2d
 PROG:80018e00	There is no castle here.
 PROG:80018f78	-

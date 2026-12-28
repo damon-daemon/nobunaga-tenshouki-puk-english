@@ -12,8 +12,9 @@ x or odd width (8bpp: 2 pixels per VRAM halfword). The single-byte advance is 8 
   - putc's single-byte draw (PUTC_HALF .. PUTC_STORE) calls half_char: draw, then
     v0 = x + width (stored by putc's common sh at PUTC_STORE);
   - draw_char's two blit calls go through vblit: even x and width -> the original blit;
-    else read back the halfword-aligned rectangle that covers the glyph (StoreImage),
-    merge the glyph into it (opaque: every byte; mode 3: non-zero bytes) and LoadImage it.
+    else merge the glyph into the halfword-aligned rectangle that covers it and LoadImage that:
+    its left edge comes from the letter drawn before (opaque), or the rectangle is read back
+    (StoreImage: first letter of a string at an odd x, and mode 3 as in the original);
   - print_str 0x800bca18 (print_at's drawing loop; width >= 0 cut the string after `width`
     BYTES) jumps to print_px: the cut is in pixels (x0 + width * 8), checked before each
     character with its own width (2-byte code 16 px; control bytes and bytes inside an
@@ -44,6 +45,7 @@ BLIT_O, BLIT_T = 0x800bf7c8, 0x800bfa7c
 LOAD_IMAGE, STORE_IMAGE, DRAW_SYNC = 0x800f165c, 0x800f16c0, 0x800f1398
 LAYER_X, LAYER_W = 0x2A0, 320
 TMP_SIZE = 18 * 16                                 # widest merge: 16 + 2 px, 16 rows
+GP_BG = 0x1b82                                     # background colour (draw_char's 8bpp expansion)
 PUTC, GP_STATE = 0x800bccc8, 0x1b7e                # putc state: lead byte / escape
 PRINT_STR = 0x800bca18
 BOX_MEASURE_CALL, MEASURE = 0x800c27b8, 0x800bcae0
@@ -56,6 +58,8 @@ WIN_RET, WIN_COLS = 0x80085554, 34                # window size (0x800854d0, max
                                                    # -> clamped (centred windows of cols*8+16 px); 34 =
                                                    # 288 px = the map area x 16-304: a 304-px window left
                                                    # garbage on the screen border when it closed (issue #1)
+WIN_SIZE = 0x800854d0
+WIN_CALLS = (0x800654cc, 0x80065600, 0x800657ac, 0x800b5874)
 CELL, CELL_BASE = 0x1E, 0x40                       # table cell position (tools/cells.py)
 SOFT = 0x0d                                        # soft line break (tools/text.py wraps with it)
 EXPAND_CTRL, EXPAND_EMIT, EXPAND_DROP = 0x80018e64, 0x80082da4, 0x80082e88  # message expander:
@@ -94,24 +98,113 @@ def half_char(at, widths):
     ])
 
 
-def vblit(at, tmp):
-    """Two entries (opaque at +0, mode 3 at +0x18) with blit's arguments:
-    a0 8bpp buffer, a1 x, a2 y, a3 width, 0x10(sp) height."""
+def vblit(at, tmp, cache):
+    """Two entries (opaque at +0, mode 3 at +8) with blit's arguments:
+    a0 8bpp buffer, a1 x, a2 y, a3 width, 0x10(sp) height.
+    cache = the last opaque glyph (s16 x, y, w, -; its pixels at +8): at an odd x the pixel column left of
+    the glyph is taken from it, so a string needs no VRAM readback per letter (StoreImage + 2 DrawSync
+    each: slow, and in an emulator every one stalls the GPU thread -> audio crackle, issue #8); the
+    column right of the glyph becomes background (the next letter covers it)."""
     hi, lo = asm.hi, asm.lo
+
+    def remember(tag):                        # cache = this glyph (t0-t3, t8)
+        return [
+            ('lui', 't0', hi(cache)),
+            ('addiu', 't0', 't0', lo(cache)),
+            ('sh', 'a1', 0, 't0'),
+            ('sh', 'a2', 2, 't0'),
+            ('sh', 'a3', 4, 't0'),
+            ('sll', 't1', 'a3', 4),           # w * 16 rows
+            ('addu', 't2', 'a0', 'zero'),
+            tag + ':',
+            ('lw', 't3', 0, 't2'),
+            ('addiu', 't2', 't2', 4),
+            ('sw', 't3', 8, 't0'),
+            ('addiu', 't1', 't1', -4),
+            ('bgtz', 't1', tag),
+            ('addiu', 't0', 't0', 4),
+        ]
     return asm.assemble(at, [
-        ('or', 'at', 'a1', 'a3'),
-        ('andi', 'at', 'at', 1),
-        ('bnez', 'at', 'slow'),
-        ('addiu', 't9', 'zero', 0),
-        ('j', BLIT_O),
+        ('b', 'opaque'),
         ('nop',),
-        # +0x18: mode 3 (transparent)
+        # +8: mode 3 (transparent)
+        ('lui', 'at', hi(cache)),
+        ('sh', 'zero', lo(cache) + 4, 'at'),  # what is on screen is no longer the cached glyph
         ('or', 'at', 'a1', 'a3'),
         ('andi', 'at', 'at', 1),
         ('bnez', 'at', 'slow'),
         ('addiu', 't9', 'zero', 1),
         ('j', BLIT_T),
         ('nop',),
+        'opaque:',
+        ('or', 'at', 'a1', 'a3'),
+        ('andi', 'at', 'at', 1),
+        ('bnez', 'at', 'odd'),
+        ('nop',),
+    ] + remember('evcopy') + [
+        ('j', BLIT_O),
+        ('nop',),
+        'odd:',
+        ('lui', 't0', hi(cache)),
+        ('addiu', 't0', 't0', lo(cache)),
+        ('lh', 't1', 0, 't0'),
+        ('lh', 't2', 2, 't0'),
+        ('lh', 't3', 4, 't0'),
+        ('bne', 't2', 'a2', 'miss'),
+        ('subu', 't1', 'a1', 't1'),
+        ('addiu', 't1', 't1', -1),            # column of x - 1 in the cached glyph
+        ('sltu', 'at', 't1', 't3'),
+        ('beqz', 'at', 'miss'),
+        ('addu', 't2', 'a1', 'a3'),
+        ('slti', 'at', 't2', LAYER_W),
+        ('beqz', 'at', 'miss'),               # (the slow path skips what passes the layer)
+        ('addu', 't0', 't0', 't1'),           # -> cache + 8 + column + row * w
+        ('lui', 't4', hi(tmp)),
+        ('addiu', 't4', 't4', lo(tmp)),
+        ('addu', 't5', 'a0', 'zero'),
+        ('addiu', 't6', 'zero', 16),
+        'frow:',
+        ('lbu', 't7', 8, 't0'),
+        ('addu', 't0', 't0', 't3'),
+        ('sb', 't7', 0, 't4'),
+        ('addu', 't8', 'a3', 'zero'),
+        'fcol:',
+        ('lbu', 't7', 0, 't5'),
+        ('addiu', 't5', 't5', 1),
+        ('addiu', 't8', 't8', -1),
+        ('sb', 't7', 1, 't4'),
+        ('bnez', 't8', 'fcol'),
+        ('addiu', 't4', 't4', 1),
+        ('lbu', 't7', GP_BG, 'gp'),
+        ('addiu', 't6', 't6', -1),
+        ('sb', 't7', 1, 't4'),
+        ('bnez', 't6', 'frow'),
+        ('addiu', 't4', 't4', 2),
+    ] + remember('odcopy') + [
+        ('addiu', 'sp', 'sp', -0x20),
+        ('sw', 'ra', 0x18, 'sp'),
+        ('sra', 't0', 'a1', 1),               # x is odd: (x - 1) / 2
+        ('addiu', 't0', 't0', LAYER_X),
+        ('sh', 't0', 0x10, 'sp'),
+        ('sh', 'a2', 0x12, 'sp'),
+        ('addiu', 't0', 'a3', 2),
+        ('sra', 't0', 't0', 1),
+        ('sh', 't0', 0x14, 'sp'),
+        ('addiu', 't0', 'zero', 16),
+        ('sh', 't0', 0x16, 'sp'),
+        ('addiu', 'a0', 'sp', 0x10),
+        ('lui', 'a1', hi(tmp)),
+        ('jal', LOAD_IMAGE),
+        ('addiu', 'a1', 'a1', lo(tmp)),
+        ('jal', DRAW_SYNC),
+        ('addu', 'a0', 'zero', 'zero'),
+        ('lw', 'ra', 0x18, 'sp'),
+        ('nop',),
+        ('jr', 'ra'),
+        ('addiu', 'sp', 'sp', 0x20),
+        'miss:',
+    ] + remember('mscopy') + [
+        ('addiu', 't9', 'zero', 0),
         'slow:',
         ('lw', 't8', 0x10, 'sp'),             # height
         ('addiu', 'sp', 'sp', -0x38),
@@ -197,7 +290,89 @@ def vblit(at, tmp):
 PAD_SLOTS = 8                            # print_px: remembered right edges of padded fields
 
 
-def print_px(at, widths, names=None, pads=None):
+def fill_px(at, tmp, cache):
+    """fill(a0 x, a1 x end): background from x to x end on the pen's text row (nothing in mode 3, where a
+    space paints nothing either). Exact to the pixel pair: 8-px space glyphs stopped up to 7 px short of the
+    limit and left the end of a longer text there. Remembered as the last glyph (vblit)."""
+    hi, lo = asm.hi, asm.lo
+    return asm.assemble(at, [
+        ('lhu', 't0', GP_MODE, 'gp'),
+        ('addiu', 't1', 'zero', 3),
+        ('beq', 't0', 't1', 'none'),
+        ('addiu', 'a0', 'a0', 1),
+        ('addiu', 'a1', 'a1', 1),
+        ('sra', 'a0', 'a0', 1),               # pairs of pixels (VRAM halfwords), rounded up
+        ('sra', 'a1', 'a1', 1),
+        ('slti', 'at', 'a1', LAYER_W // 2 + 1),
+        ('bnez', 'at', 'clip'),
+        ('slt', 'at', 'a0', 'a1'),
+        ('addiu', 'a1', 'zero', LAYER_W // 2),
+        ('slt', 'at', 'a0', 'a1'),
+        'clip:',
+        ('beqz', 'at', 'none'),
+        ('lbu', 't0', GP_BG, 'gp'),
+        ('addiu', 'sp', 'sp', -0x28),
+        ('sw', 'ra', 0x20, 'sp'),
+        ('sw', 's0', 0x18, 'sp'),
+        ('sw', 's1', 0x1c, 'sp'),
+        ('addu', 's0', 'a0', 'zero'),
+        ('addu', 's1', 'a1', 'zero'),
+        ('sll', 't1', 't0', 8),
+        ('or', 't0', 't0', 't1'),
+        ('sll', 't1', 't0', 16),
+        ('or', 't0', 't0', 't1'),
+        ('lui', 't2', hi(tmp)),
+        ('addiu', 't2', 't2', lo(tmp)),
+        ('lui', 't3', hi(cache)),
+        ('addiu', 't3', 't3', lo(cache)),
+        ('sll', 't4', 's1', 1),
+        ('addiu', 't4', 't4', -16),
+        ('sh', 't4', 0, 't3'),
+        ('lhu', 't5', GP_Y, 'gp'),
+        ('addiu', 't4', 'zero', 16),
+        ('sh', 't4', 4, 't3'),
+        ('sh', 't5', 2, 't3'),
+        ('addiu', 't4', 'zero', 64),
+        'words:',
+        ('sw', 't0', 0, 't2'),
+        ('sw', 't0', 8, 't3'),
+        ('addiu', 't4', 't4', -1),
+        ('addiu', 't2', 't2', 4),
+        ('bnez', 't4', 'words'),
+        ('addiu', 't3', 't3', 4),
+        'chunk:',                             # 16 px at a time
+        ('subu', 't0', 's1', 's0'),
+        ('slti', 'at', 't0', 9),
+        ('bnez', 'at', 'width'),
+        ('addiu', 't1', 's0', LAYER_X),
+        ('addiu', 't0', 'zero', 8),
+        'width:',
+        ('sh', 't1', 0x10, 'sp'),
+        ('lhu', 't1', GP_Y, 'gp'),
+        ('sh', 't0', 0x14, 'sp'),
+        ('sh', 't1', 0x12, 'sp'),
+        ('addiu', 't1', 'zero', 16),
+        ('sh', 't1', 0x16, 'sp'),
+        ('addu', 's0', 's0', 't0'),
+        ('addiu', 'a0', 'sp', 0x10),
+        ('lui', 'a1', hi(tmp)),
+        ('jal', LOAD_IMAGE),
+        ('addiu', 'a1', 'a1', lo(tmp)),
+        ('jal', DRAW_SYNC),
+        ('addu', 'a0', 'zero', 'zero'),
+        ('bne', 's0', 's1', 'chunk'),
+        ('nop',),
+        ('lw', 'ra', 0x20, 'sp'),
+        ('lw', 's0', 0x18, 'sp'),
+        ('lw', 's1', 0x1c, 'sp'),
+        ('addiu', 'sp', 'sp', 0x28),
+        'none:',
+        ('jr', 'ra'),
+        ('nop',),
+    ])
+
+
+def print_px(at, widths, names, pads, cache, fill):
     """print_str(a0 str, a1 width in 8-px units, < 0 = no limit), cut in pixels.
     names = (expand, buffer, size) of tools/namedict.py: the string is expanded first (names
     in English, column TABs); TAB 0x1F hi lo: x = max(x + space, line start + px), the line
@@ -292,7 +467,7 @@ def print_px(at, widths, names=None, pads=None):
             ('addiu', 't6', 't6', 8),
             ('bne', 't6', 't7', 'pfind'),
             ('nop',),
-            ('lw', 't2', 8 * PAD_SLOTS, 't7'),  # not found: the next slot round robin
+            ('lw', 't2', 0, 't7'),            # not found: the next slot round robin
             ('nop',),                         # (t7 = pads + 8 * PAD_SLOTS = the counter)
             ('addiu', 't3', 't2', 1),
             ('sw', 't3', 0, 't7'),
@@ -318,27 +493,14 @@ def print_px(at, widths, names=None, pads=None):
             ('sh', 't5', 2, 't6'),
             ('sh', 't3', 4, 't6'),
             ('sw', 't0', 0x28, 'sp'),         # target
-            'pblank:',                        # spaces paint 8 px: the last one ends at target
-            ('lh', 't2', GP_X, 'gp'),
-            ('lw', 't0', 0x28, 'sp'),
-            ('nop',),
             ('slt', 'at', 't2', 't0'),
             ('beqz', 'at', 'ret'),
-            ('addiu', 't3', 't2', 8),
-            ('slt', 'at', 't0', 't3'),
-            ('beqz', 'at', 'pput'),
-            ('addiu', 't3', 't0', -8),
-            ('sh', 't3', GP_X, 'gp'),         # last blank: x = target - 8
-            ('jal', PUTC),
-            ('addiu', 'a0', 'zero', 0x20),
+            ('addu', 'a0', 't2', 'zero'),
+            ('jal', fill),
+            ('addu', 'a1', 't0', 'zero'),
             ('lw', 't0', 0x28, 'sp'),
             ('b', 'ret'),
             ('sh', 't0', GP_X, 'gp'),
-            'pput:',
-            ('jal', PUTC),
-            ('addiu', 'a0', 'zero', 0x20),
-            ('b', 'pblank'),
-            ('nop',),
         ]
     return asm.assemble(at, [
         ('addiu', 'sp', 'sp', -0x40),
@@ -348,7 +510,7 @@ def print_px(at, widths, names=None, pads=None):
         ('sw', 's1', 0x18, 'sp'),
         ('sw', 's0', 0x14, 'sp'),
         ('addu', 's0', 'a1', 'zero'),
-    ] + count + head + [
+    ] + [('lui', 'at', hi(cache)), ('sh', 'zero', lo(cache) + 4, 'at')] + count + head + [
         ('lh', 's3', GP_X, 'gp'),             # line start
         ('nop',),
         ('sw', 's3', 0x30, 'sp'),             # x0
@@ -425,18 +587,13 @@ def print_px(at, widths, names=None, pads=None):
         ('addu', 't2', 't0', 'zero'),
         'tmax:',
         ('sw', 't2', 0x28, 'sp'),             # the x after the tab
-        'tsp:',
-        ('lh', 't2', GP_X, 'gp'),
-        ('lw', 't0', 0x28, 'sp'),
-        ('addiu', 't3', 't2', 8),             # a space glyph paints 8 px: not past the limit
-        ('slt', 'at', 's2', 't3'),
-        ('bnez', 'at', 'tset'),
-        ('slt', 'at', 't2', 't0'),
-        ('beqz', 'at', 'tset'),
-        ('nop',),
-        ('jal', PUTC),
-        ('addiu', 'a0', 'zero', 0x20),
-        ('b', 'tsp'),
+        ('lh', 'a0', GP_X, 'gp'),
+        ('slt', 'at', 's2', 't2'),            # painted up to the limit
+        ('beqz', 'at', 'tfill'),
+        ('addu', 'a1', 't2', 'zero'),
+        ('addu', 'a1', 's2', 'zero'),
+        'tfill:',
+        ('jal', fill),
         ('nop',),
         'tset:',
         ('lw', 't0', 0x28, 'sp'),
@@ -517,6 +674,75 @@ def win_clamp(at):
         ('lw', 's0', 0x18, 'sp'),
         ('jr', 'ra'),
         ('addiu', 'sp', 'sp', 0x28),
+    ])
+
+
+def win_size(at, expand, buf, size, measure, fake):
+    """win_size(a0 text, a1 &u16 lines, a2) -> columns: the size routine 0x800854d0 counts bytes, and a
+    Japanese name (2 bytes a kanji) is wider in English: "%s was captured" lost its last word (issue #7).
+    Returns the wider of its count and the text's px (names expanded, wrapped as the box will at WIN_COLS
+    columns), lines the larger of both. fake = a box struct (+8 text) and a u16 + pointer for box_measure."""
+    hi, lo = asm.hi, asm.lo
+    return asm.assemble(at, [
+        ('addiu', 'sp', 'sp', -0x30),
+        ('sw', 'ra', 0x28, 'sp'),
+        ('sw', 's0', 0x10, 'sp'),
+        ('sw', 's1', 0x14, 'sp'),
+        ('sw', 's2', 0x18, 'sp'),
+        ('sw', 's3', 0x1c, 'sp'),
+        ('sw', 's4', 0x20, 'sp'),
+        ('addu', 's4', 'a0', 'zero'),
+        ('jal', WIN_SIZE),
+        ('addu', 's2', 'a1', 'zero'),
+        ('andi', 's3', 'v0', 0xffff),         # columns
+        ('lbu', 't0', 0, 's4'),
+        ('addu', 'a0', 's4', 'zero'),
+        ('beqz', 't0', 'out'),
+        ('addu', 's4', 'zero', 'zero'),       # lines
+        ('lui', 'a1', hi(buf)),
+        ('addiu', 'a1', 'a1', lo(buf)),
+        ('addiu', 'a2', 'a1', size),
+        ('jal', expand),
+        ('addiu', 'a3', 'zero', 1),
+        ('lui', 's0', hi(fake)),
+        ('addiu', 's0', 's0', lo(fake)),
+        ('sw', 'v0', 8, 's0'),
+        ('addu', 'a0', 'v0', 'zero'),
+        'line:',
+        ('addu', 's1', 'a0', 'zero'),
+        ('addiu', 'a1', 's0', 12),
+        ('addiu', 'a2', 's0', 16),
+        ('jal', measure),
+        ('addiu', 'a3', 'zero', WIN_COLS),
+        ('lhu', 't0', 12, 's0'),
+        ('addiu', 's4', 's4', 1),
+        ('slt', 'at', 's3', 't0'),
+        ('beqz', 'at', 'next'),
+        ('lw', 'a0', 16, 's0'),
+        ('addu', 's3', 't0', 'zero'),
+        'next:',
+        ('lbu', 't0', 0, 'a0'),
+        ('beqz', 'v0', 'end'),
+        ('nop',),
+        ('bnez', 't0', 'line'),
+        ('nop',),
+        'end:',
+        ('lhu', 't0', 0, 's2'),
+        ('nop',),
+        ('slt', 'at', 't0', 's4'),
+        ('beqz', 'at', 'out'),
+        ('nop',),
+        ('sh', 's4', 0, 's2'),
+        'out:',
+        ('addu', 'v0', 's3', 'zero'),
+        ('lw', 'ra', 0x28, 'sp'),
+        ('lw', 's0', 0x10, 'sp'),
+        ('lw', 's1', 0x14, 'sp'),
+        ('lw', 's2', 0x18, 'sp'),
+        ('lw', 's3', 0x1c, 'sp'),
+        ('lw', 's4', 0x20, 'sp'),
+        ('jr', 'ra'),
+        ('addiu', 'sp', 'sp', 0x30),
     ])
 
 
@@ -801,7 +1027,9 @@ def apply(exe, heap, names=None):
     wtab = heap.put(widths())
     tmp = heap.alloc(TMP_SIZE)
     half = heap.code(half_char, wtab)
-    blit = heap.code(vblit, tmp)
+    cache = heap.alloc(8 + 16 * 16)
+    put(exe, cache, bytes(8))
+    blit = heap.code(vblit, tmp, cache)
     code = asm.assemble(PUTC_HALF, [
         ('lh', 'a0', GP_X, 'gp'),
         ('lh', 'a1', GP_Y, 'gp'),
@@ -810,16 +1038,17 @@ def apply(exe, heap, names=None):
     ])
     put(exe, PUTC_HALF, code + bytes(PUTC_STORE - PUTC_HALF - len(code)))
     put(exe, CALL_O, struct.pack('<I', jal(blit)))
-    put(exe, CALL_T, struct.pack('<I', jal(blit + 0x18)))
+    put(exe, CALL_T, struct.pack('<I', jal(blit + 8)))
     pads = heap.alloc(8 * PAD_SLOTS + 4)
     put(exe, pads, bytes(8 * PAD_SLOTS + 4))
-    pstr = heap.code(print_px, wtab, names, pads)
+    pstr = heap.code(print_px, wtab, names, pads, cache, heap.code(fill_px, tmp, cache))
     put(exe, PRINT_STR, asm.assemble(PRINT_STR, [('j', pstr), ('nop',)]))
     reflow = heap.alloc(4)
     put(exe, reflow, bytes(4))
     lastpx = heap.alloc(4)
     put(exe, lastpx, bytes(4))
-    put(exe, BOX_MEASURE_CALL, struct.pack('<I', jal(heap.code(box_measure, wtab, reflow, lastpx))))
+    measure = heap.code(box_measure, wtab, reflow, lastpx)
+    put(exe, BOX_MEASURE_CALL, struct.pack('<I', jal(measure)))
     soft_slot = EXPAND_CTRL + 4 * (SOFT - 1)       # the expander copies soft breaks (as 08-0A)
     assert word(exe, soft_slot) == EXPAND_DROP and word(exe, soft_slot - 4 * 3) == EXPAND_EMIT
     put(exe, soft_slot, struct.pack('<I', EXPAND_EMIT))
@@ -838,6 +1067,11 @@ def apply(exe, heap, names=None):
     assert [word(exe, WIN_RET + 4 * i) for i in range(7)] == [
         0x02001021, 0x8fbf0024, 0x8fb20020, 0x8fb1001c, 0x8fb00018, 0x27bd0028, 0x03e00008]
     put(exe, WIN_RET, asm.assemble(WIN_RET, [('j', heap.code(win_clamp))]))
+    if names:
+        stub = heap.code(win_size, *names, measure, heap.alloc(20))
+        for va in WIN_CALLS:
+            assert word(exe, va) == jal(WIN_SIZE)
+            put(exe, va, struct.pack('<I', jal(stub)))
     put(exe, CURSOR_CELL_ROUND, bytes(4))
     heap.widths = wtab
 

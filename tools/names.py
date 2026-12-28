@@ -281,6 +281,24 @@ def princess_pairs(disc, recs, rows):
     return out
 
 
+# The officer directory draws the names of the program's reading table (POOL_TABLE), which spells some of
+# them unlike the scenario files (ordinary kanji for the gaiji 宗我部, other characters): issue #8.
+# (family, given or None, scenario family, scenario given)
+POOL_SPELLINGS = [('長宗我部', None, '[ec8c][ec8d][ec8e]', None), ('香宗我部', None, '[ec8f][ec8d][ec8e]', None),
+                  ('仁賀保', '拳誠', '仁賀保', '挙誠'), ('本田', '兼親', '本田', '薫親')]
+
+
+def pool_pairs(out):
+    """the table's spellings with the English of the scenario spelling"""
+    new = {}
+    for fam, giv, sfam, sgiv in POOL_SPELLINGS:
+        if giv is None:
+            new[fam] = out[sfam]
+        else:
+            new[fam + giv] = '%s %s' % (out[sfam], out[sgiv])
+    return new
+
+
 def pairs(disc, recs=None, quiet=True):
     """{japanese str: english str}; raises ValueError on conflicts and missing rows."""
     jpn = officers(disc, recs)
@@ -311,6 +329,8 @@ def pairs(disc, recs=None, quiet=True):
                 soft.append('%s: %s kept, %s whole names' % (j, c[0][0], ', '.join(e for e, _ in c[1:])))
         out[j] = c[0][0]
     castle_literals(disc, recs, out)
+    for j, e in pool_pairs(out).items():
+        out.setdefault(j, e)
     for j, e in princess_pairs(disc, recs, rows):
         out.setdefault(j, e)
     if errs:
@@ -385,6 +405,7 @@ def compose_sets(disc, recs=None):
             giv.add(parts[1])
         elif len(parts) == 1 and r.get('kind') != 'place':
             giv.add(parts[0])
+    fam |= {f for f, g, _, _ in POOL_SPELLINGS if g is None}
     return fam, giv
 
 
