@@ -28,6 +28,11 @@ LAYOUT = [
     # -> cut at 17 cols (x 264)
     (0x8007f544, struct.pack('<I', 0x2407ffff), struct.pack('<I', 0x24070011), 'turn header corps name'),
     (0x8007f5b8, struct.pack('<I', 0x2407ffff), struct.pack('<I', 0x24070011), 'turn header corps name 2'),
+    # officer directory rows: name (12 bytes, padded) + its reading in half-width katakana -> the name only
+    (0x800162e8, b'%s        \0\0', b'%.12s      \0', 'directory row without the kana reading'),
+    # its format: "風魔小太郎 Corps" fills %-16s, no trailing space = print_px saw no padded field and left
+    # the tail of the longer name before it ("Fūma Kotarō Corps j Corps", issue #7); 32-byte buffer
+    (0x80018db4, b'\x1bC0%-16s\x1bCF\0', b'\x1bC0%-23s\x1bCF\0', 'turn header corps name padding'),
 ] + [
     # command menu (the cross's 4 menus share these 7 text records, texts set at run time): 2-kanji
     # words in 4-cell buttons -> centred (flags +0xe = 2; the box centres in px, tools/vwf.py box_copy)
@@ -147,6 +152,14 @@ def prompt_cells(at, widths, expand, buf, size):
     ])
 
 
+# Officer directory, "Search by which item?" 0x8001eb74: two of its three label rows lie before the
+# strings progstr scans (0x80016180): 48-px columns (progstr's CELL tag), lui/addiu pairs repointed
+SEARCH_ROWS = (
+    (0x8001eb88, 0x80016144, 'POL{@48}WAR{@96}INT{@144}CHA{@192}AMB{@240}Inf.'),
+    (0x8001eb94, 0x80016168, 'Cav.{@48}Gun{@96}Navy{@144}Rally{@192}Kill{@240}Lure'),
+)
+
+
 def word(exe, va):
     return struct.unpack_from('<I', exe, va - EXE_BASE)[0]
 
@@ -159,6 +172,12 @@ def apply(exe, heap, expander):
             raise ValueError('uipatch %x (%s): not the clean bytes' % (va, why))
         exe[o:o + len(new)] = new
     assert (word(exe, NAME_WOMAN), word(exe, NAME_WOMAN + 4)) == NAME_WOMAN_ORIG
+    import progstr
+    for va, old, text in SEARCH_ROWS:
+        assert (word(exe, va), word(exe, va + 4)) == (0x3c020000 | asm.hi(old), 0x24420000 | asm.lo(old) & 0xFFFF)
+        new = heap.put(progstr.encode(text) + b'\0')
+        exe[va - EXE_BASE:va - EXE_BASE + 8] = asm.assemble(va, [
+            ('lui', 'v0', asm.hi(new)), ('addiu', 'v0', 'v0', asm.lo(new))])
     title = heap.put(HIME.encode('cp932') + b'\0')
     latin = heap.put(PRINCESS.encode() + b'\0')
     stub = heap.code(princess_name, title, latin)
@@ -166,4 +185,4 @@ def apply(exe, heap, expander):
     assert word(exe, PROMPT_STRLEN) == 0x0c000000 | STRLEN >> 2 & 0x3FFFFFF
     stub = heap.code(prompt_cells, heap.widths, *expander)
     exe[PROMPT_STRLEN - EXE_BASE:PROMPT_STRLEN - EXE_BASE + 4] = asm.assemble(PROMPT_STRLEN, [('jal', stub)])
-    return len(LAYOUT) + 2
+    return len(LAYOUT) + 2 + len(SEARCH_ROWS)

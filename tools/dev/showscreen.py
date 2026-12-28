@@ -10,8 +10,9 @@ replaced in RAM by a call of the game's own function. Run it on the player's tur
   showscreen.py warpanel           header row of the battle's troop panel (window 0x24, records 1-6: its
                                    buttons and labels, drawn on the map)
   showscreen.py text STRING        a literal string in the news window (\\n = line break)
-  showscreen.py header NAME        the turn header's corps name print (17 columns, black, NAME may be
-                                   Japanese) and then a news window: the window's text must stay white
+  showscreen.py header NAME...     the turn header's corps name print (17 columns, black, NAME may be
+                                   Japanese; several: one over the other, no rest of the one before may
+                                   stay) and then a news window: the window's text must stay white
 """
 import os, struct, sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
@@ -23,6 +24,7 @@ MSG, YESNO, CONFIRM, NEWS = 0x800830e8, 0x800b5060, 0x800b5118, 0x800b4f20
 POW, PRINT_AT = 0x8008fa4c, 0x800bc984
 WINDOW, WAR_PANEL = 0x800c3dcc, 0x24          # draw records of a window: (id, {first, count, 0})
 WAR_RECS, PEN = 0x80140824, 0x800bc8ec          # its records (x, y, w, h, ..); text colour
+SPRINTF, HEAD_FMT, BUF = 0x800e7ca4, 0x80018db4, 0x80129800
 PROMPT, PROMPT_TEXT = 0x800c5b00, 0x8015c838
 
 
@@ -59,10 +61,14 @@ def main():
                         for c in args[0].replace('\\n', '\n')) + b'\0'
         body = call(NEWS, DATA, 0xffff, 0xffff, 0xffff) if mode == 'text' else call(CONFIRM, DATA)
     elif mode == 'header':
-        head = b'\x1bC0' + args[0].encode('cp932') + b' Corps  \x1bCF\0'
-        data = head + b'The army attacked\nTakada Castle.\0'
-        body = li('t0', 1) + [('sw', 't0', 0x10, 'sp')] + call(PRINT_AT, DATA, 16, 2, 17)
-        body += call(NEWS, DATA + len(head), 0xffff, 0xffff, 0xffff)
+        body, news = [], b'The army attacked\nTakada Castle.\0'
+        for n in args:                          # one after the other, as the turns do (game's own format)
+            s = n.encode('cp932') + b' Corps\0'
+            body += call(SPRINTF, BUF, HEAD_FMT, DATA + len(data)) + li('t0', 1) + [('sw', 't0', 0x10, 'sp')]
+            body += call(PRINT_AT, BUF, 16, 2, 17)
+            data += s
+        body += call(NEWS, DATA + len(data), 0xffff, 0xffff, 0xffff)
+        data += news
     else:
         sys.exit(__doc__)
     code = asm.assemble(STUB, [('addiu', 'sp', 'sp', -32), ('sw', 'ra', 28, 'sp')] + body +
